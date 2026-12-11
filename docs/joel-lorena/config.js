@@ -266,8 +266,8 @@ window.TDN = {
       "clasificacion": "TP",
       "top10": true,
       "imagen": "assets/fotos/portada-02.webp",
-      "musica": "assets/audio/cancion-02.mp3",
-      "cancion": "Otra como tú — Eros Ramazzotti",
+      "musica": "assets/audio/cancion-04.mp3",
+      "cancion": "Ojos marrones — Lasso",
       "creditos": [
         [
           "De",
@@ -282,8 +282,8 @@ window.TDN = {
         {
           "titulo": "Ojos marrones",
           "descripcion": "Una canción elegida para ti.",
-          "musica": "assets/audio/cancion-02.mp3",
-          "cancion": "Otra como tú — Eros Ramazzotti",
+          "musica": "assets/audio/cancion-04.mp3",
+          "cancion": "Ojos marrones — Lasso",
           "escenas": [
             {
               "img": "assets/fotos/foto-04.webp",
@@ -430,8 +430,8 @@ window.TDN = {
       "clasificacion": "TP",
       "top10": true,
       "imagen": "assets/fotos/portada-04.webp",
-      "musica": "assets/audio/cancion-04.mp3",
-      "cancion": "Ojos marrones — Lasso",
+      "musica": "assets/audio/cancion-02.mp3",
+      "cancion": "Otra como tú — Eros Ramazzotti",
       "creditos": [
         [
           "De",
@@ -446,8 +446,8 @@ window.TDN = {
         {
           "titulo": "Nadie como tú",
           "descripcion": "El valor de ser tú misma.",
-          "musica": "assets/audio/cancion-04.mp3",
-          "cancion": "Ojos marrones — Lasso",
+          "musica": "assets/audio/cancion-02.mp3",
+          "cancion": "Otra como tú — Eros Ramazzotti",
           "escenas": [
             {
               "img": "assets/fotos/foto-08.webp",
