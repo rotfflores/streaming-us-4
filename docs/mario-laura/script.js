@@ -89,7 +89,7 @@
     return ep.imagen || scene?.poster || scene?.img || ep.season.imagen || "";
   };
   const epUrl = (ep) => `episodio.html?t=${ep.t}&e=${ep.e}`;
-  const epMin = (ep) => `${Math.max(1, Math.round((ep.duracion || 75) / 60))} min`;
+  const epMin = (ep) => `${Math.max(1, Math.round((ep.videoCompleto?.duracion || ep.duracion || 75) / 60))} min`;
 
   const KEY = "mario-laura_v1";
   const S = Object.assign({ done: {}, watch: {}, inter: {}, list: [], liked: {}, final: null, draft: [], sent: false, notifSeen: "" }, ls.get(KEY, {}));
@@ -760,9 +760,10 @@
           <div class="meta season-meta"><span class="match">${C.sitio.coincidencia}% para ti</span><span>${s.anio}</span><span class="age-box">${esc(s.clasificacion || C.sitio.clasificacion)}</span><span>${countLabel(s)}</span><span class="hd">HD</span><span class="hd">5.1</span></div>
           ${s.top10 ? `<div class="hero-tags"><span class="top10-mini">TOP<b>10</b></span><span>Top 10 en momentos inolvidables</span></div>` : ""}
           <p class="hero-synopsis">${esc(s.sinopsis)}</p>
-          <p class="season-song">♫ Banda sonora: <strong>${esc(s.cancion || s.titulo)}</strong></p>
+          <p class="season-song">♫ ${nx.videoCompleto ? 'Música de la dedicatoria' : 'Banda sonora'}: <strong>${esc(s.cancion || s.titulo)}</strong></p>
           <div class="hero-btns">
             <button class="btn btn-play" id="sPlay" ${lock ? "disabled" : ""}>${lock ? I.lock : I.play} ${lock ? "Bloqueada" : S.watch[nx.id] ? "Reanudar" : isDone(nx.id) ? "Volver a ver" : "Reproducir"}</button>
+            ${nx.videoCompleto ? `<a class="btn btn-gray" href="${epUrl(nx)}&dedicatoria=1">Ver dedicatoria</a>` : ''}
             <button class="btn btn-gray" id="sList">${inL ? I.check : I.plus} Mi lista</button>
           </div>
           ${!isMovie(s) ? `<p style="color:var(--netflix-gray);margin:.8rem 0 0;font-size:.9rem">E${nx.e} «${esc(nx.titulo)}»</p>` : ""}
@@ -814,12 +815,36 @@
   }
 
   /* ================= 10. REPRODUCTOR ================= */
+  function pageFullVideo(ep) {
+    const data = ep.videoCompleto;
+    $("#app").innerHTML = `<main class="full-recording">
+      <header class="recording-header"><a class="recording-back" href="temporada.html?t=${ep.t}" aria-label="Volver a la película">${I.back}</a><div><small>VIDEO COMPLETO</small><h1>${esc(ep.season.titulo)}</h1></div><a class="btn btn-gray" href="${epUrl(ep)}&dedicatoria=1">Ver dedicatoria</a></header>
+      <video id="fullRecording" src="${esc(data.src)}" poster="${esc(data.poster)}" controls playsinline preload="metadata" aria-label="${esc(ep.season.titulo)}: video completo"></video>
+      <p class="recording-note">Video completo con su audio original.</p>
+      <nav class="recording-links"><a href="temporada.html?t=${ep.t}">Volver a la película</a><a href="index.html">Inicio</a></nav>
+    </main>`;
+    const video = $("#fullRecording");
+    S.fullWatch ||= {};
+    let lastSaved = -1;
+    video.addEventListener('loadedmetadata', () => {
+      const at = S.fullWatch[ep.id] || 0;
+      if (at > 0 && at < video.duration - 3) video.currentTime = at;
+    });
+    video.addEventListener('timeupdate', () => {
+      const tick = Math.floor(video.currentTime / 3);
+      if (tick !== lastSaved) { lastSaved = tick; S.fullWatch[ep.id] = video.currentTime; save(); }
+    });
+    video.addEventListener('ended', () => { S.fullWatch[ep.id] = 0; S.done[ep.id] = true; save(); });
+    addEventListener('pagehide', () => { if (!video.ended) S.fullWatch[ep.id] = video.currentTime; save(); });
+  }
+
   function pagePlayer() {
     document.body.classList.add("player-page");
     const ep = epById(`${param("t")}-${param("e")}`);
     if (!ep) return location.replace("index.html");
     if (!unlocked(ep)) { ss.set("mario-laura_toast", "🔒 Ese episodio aún está bloqueado"); return location.replace(`temporada.html?t=${ep.t}`); }
     document.title = `${epFull(ep)} | Temporadas de Nosotros`;
+    if (ep.videoCompleto && param('dedicatoria') !== '1') return pageFullVideo(ep);
 
     const D = ep.duracion || 75, INTRO = 6;
     let t = !isDone(ep.id) && S.watch[ep.id] ? S.watch[ep.id] * D : 0;

@@ -85,6 +85,9 @@
  text('Quiero estar a tu lado para siempre.','Y cuidar con hechos el lugar que tengo en tu vida.'),
  text('Laura, eres el amor de mi vida.','Con todo mi amor, Mario.')]) ]}
  ];
+ c.temporadas[0].episodios[0].videoCompleto={src:'assets/video/pedida-completa.mp4',poster:vp(1),duracion:188.290612};
+ c.temporadas[2].episodios[0].videoCompleto={src:'assets/video/vacaciones-completas.mp4',poster:vp(10),duracion:356.403878};
+ c.media.videoFinal='assets/video/pedida-completa.mp4';
  c.extras=[{titulo:'Una promesa',img:vp(1),texto:'La pedida de mano y mis ganas de compartir la vida contigo.'},{titulo:'Nuestra boda',img:vp(2),texto:'El compromiso que deseo cuidar todos los días.'},{titulo:'Nuestros viajes',img:f(7),texto:'Los recuerdos de nuestras vacaciones.'},{titulo:'Celebrarte',img:vp(17),texto:'Tu vida merece todo mi cariño.'}];
  const carta=['Laura:',
  'Quise reunir nuestra pedida de mano, la boda, las vacaciones y esos recuerdos que nos devuelven un pedacito de nuestra historia. Al verlos, hay algo que siento con mucha claridad: te amo muchísimo. Eres el amor de mi vida y quiero estar contigo para siempre.',

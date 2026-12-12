@@ -10,3 +10,10 @@
 .password-visibility{display:block;width:100%;min-height:44px;margin-top:.6rem;color:#fff;background:transparent;border:1px solid #777;border-radius:4px;font:inherit;cursor:pointer}.password-visibility:focus-visible{outline:2px solid white;outline-offset:3px}
 
 .scene-card p{white-space:pre-line}.scene.text-only .media-wrap{display:none}
+.full-recording{min-height:100svh;background:#080808;padding:16px 24px;color:#fff}
+.recording-header{display:flex;align-items:center;gap:16px;max-width:1280px;margin:0 auto 16px}
+.recording-back{display:flex;align-items:center;justify-content:center;width:44px;height:44px;flex-shrink:0;color:#fff}.recording-back svg{width:26px;height:26px}
+.recording-header>div{flex:1;min-width:0}.recording-header small{font-size:11px;letter-spacing:.12em;color:#aaa}.recording-header h1{font-size:clamp(18px,3vw,26px);line-height:1.2;margin:4px 0 0}
+#fullRecording{display:block;width:100%;height:calc(100svh - 190px);max-width:1280px;margin:auto;background:#000;object-fit:contain}
+.recording-note{text-align:center;color:#aaa;font-size:14px;margin:14px 0}.recording-links{display:flex;justify-content:center;gap:24px;font-size:14px}.recording-links a{color:#ddd;text-decoration:underline}
+@media(max-width:600px){.full-recording{padding:14px 10px}.recording-header{gap:8px;flex-wrap:wrap}.recording-header .btn{margin-left:52px;font-size:14px;padding:9px 14px}#fullRecording{height:calc(100svh - 230px)}}
