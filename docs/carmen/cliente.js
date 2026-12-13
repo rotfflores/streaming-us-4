@@ -136,12 +136,7 @@ window.TDN={
               "poster": "assets/fotos/foto-01.webp",
               "texto": [
                 "En algún punto de nuestras vidas, tú y yo coincidimos.",
-                "Y de ese encuentro nació una historia que llevo conmigo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Y de ese encuentro nació una historia que llevo conmigo.",
                 "No sabía todo lo que iba a sentir contigo.",
                 "Lo fui descubriendo al compartir nuestra vida."
               ]
@@ -151,13 +146,7 @@ window.TDN={
               "poster": "assets/fotos/foto-02.webp",
               "texto": [
                 "Contigo viví cosas extraordinarias.",
-                "Momentos que hoy miro con gratitud y mucho amor."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Momentos que hoy miro con gratitud y mucho amor.",
                 "Hubo sentimientos que fueron mi primera vez.",
                 "Sentirme amado. Sentirme feliz. Sentir que lo tenía todo."
               ]
@@ -167,12 +156,7 @@ window.TDN={
               "poster": "assets/fotos/foto-03.webp",
               "texto": [
                 "Estas fotografías guardan una parte de lo que vivimos.",
-                "Hoy las reúno porque nuestra historia me importa."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Hoy las reúno porque nuestra historia me importa.",
                 "Gracias por lo bonito que compartiste conmigo.",
                 "Por lo que me hiciste sentir al estar a mi lado."
               ]
@@ -182,13 +166,7 @@ window.TDN={
               "poster": "assets/fotos/foto-04.webp",
               "texto": [
                 "Carmen, coincidimos y mi vida sintió algo distinto.",
-                "Por eso quise dedicarte este pequeño refugio de recuerdos."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Por eso quise dedicarte este pequeño refugio de recuerdos.",
                 "Aquí empieza lo que quiero decirte.",
                 "Con el corazón abierto y sin esconder lo que siento."
               ]
@@ -237,12 +215,7 @@ window.TDN={
               "poster": "assets/fotos/foto-05.webp",
               "texto": [
                 "Hoy siento que te estoy perdiendo.",
-                "Y me duele reconocer que ha sido mi culpa."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Y me duele reconocer que ha sido mi culpa.",
                 "No quiero pasar por alto lo que te hizo daño.",
                 "Quiero asumir mi responsabilidad y aprender de ella."
               ]
@@ -252,13 +225,7 @@ window.TDN={
               "poster": "assets/fotos/foto-06.webp",
               "texto": [
                 "Dicen que no valoras lo que tienes hasta que lo pierdes.",
-                "Hoy entiendo el peso de esas palabras."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Hoy entiendo el peso de esas palabras.",
                 "Me gustaría haber cuidado mejor lo nuestro.",
                 "No puedo cambiar lo vivido; sí puedo cambiar mis acciones."
               ]
@@ -268,12 +235,7 @@ window.TDN={
               "poster": "assets/fotos/foto-07.webp",
               "texto": [
                 "Miro estas imágenes y recuerdo cuánto significas para mí.",
-                "No quiero que mis errores borren lo importante que has sido."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "No quiero que mis errores borren lo importante que has sido.",
                 "Sé que una canción no resuelve lo que nos pasa.",
                 "Mis ganas de cambiar necesitan convertirse en hechos."
               ]
@@ -283,13 +245,7 @@ window.TDN={
               "poster": "assets/fotos/foto-08.webp",
               "texto": [
                 "Carmen, te pido perdón por lo que no supe cuidar.",
-                "Quiero aprender a escucharte sin justificar mis errores."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Quiero aprender a escucharte sin justificar mis errores.",
                 "Este capítulo nace de hacerme responsable.",
                 "Y de reconocer que tus sentimientos merecen mi respeto."
               ]
@@ -338,12 +294,7 @@ window.TDN={
               "poster": "assets/fotos/foto-09.webp",
               "texto": [
                 "Solo te pido una oportunidad más.",
-                "La posibilidad de volver a hacerte feliz, si tú también lo deseas."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "La posibilidad de volver a hacerte feliz, si tú también lo deseas.",
                 "Quiero mantener unida nuestra vida.",
                 "Encontrar una manera más honesta de cuidarnos."
               ]
@@ -353,13 +304,7 @@ window.TDN={
               "poster": "assets/fotos/foto-10.webp",
               "texto": [
                 "Déjame enamorarte de nuevo.",
-                "Que puedas ver en mis acciones que voy en serio."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Que puedas ver en mis acciones que voy en serio.",
                 "Quiero escuchar lo que necesitas de mí.",
                 "Y dejar espacio para lo que tengas que decir."
               ]
@@ -369,12 +314,7 @@ window.TDN={
               "poster": "assets/fotos/foto-11.webp",
               "texto": [
                 "No espero que la confianza vuelva de golpe.",
-                "Quiero aprender a merecerla, un día a la vez."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Quiero aprender a merecerla, un día a la vez.",
                 "Hacer que esto funcione requiere más que promesas.",
                 "Requiere tiempo, constancia y voluntad de cambiar."
               ]
@@ -384,13 +324,7 @@ window.TDN={
               "poster": "assets/fotos/foto-12.webp",
               "texto": [
                 "Carmen, me gustaría intentarlo contigo.",
-                "Con más atención, más sinceridad y más cuidado."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Con más atención, más sinceridad y más cuidado.",
                 "Esta es mi petición, dicha desde el corazón.",
                 "Mi deseo es que podamos escribir un capítulo distinto."
               ]
@@ -439,12 +373,7 @@ window.TDN={
               "poster": "assets/fotos/foto-13.webp",
               "texto": [
                 "Estoy seguro de que quiero compartir mi vida contigo.",
-                "Y quiero aprender a hacerlo mejor."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Y quiero aprender a hacerlo mejor.",
                 "Mi primera meta es escucharte de verdad.",
                 "Entender tus sentimientos sin querer apresurar tus respuestas."
               ]
@@ -454,13 +383,7 @@ window.TDN={
               "poster": "assets/fotos/foto-14.webp",
               "texto": [
                 "Quiero cuidar las pequeñas cosas.",
-                "La forma de hablarte, la atención y los detalles cotidianos."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "La forma de hablarte, la atención y los detalles cotidianos.",
                 "Que mis palabras tengan el respaldo de mis acciones.",
                 "Que puedas encontrar constancia donde antes te faltó."
               ]
@@ -470,12 +393,7 @@ window.TDN={
               "poster": "assets/fotos/foto-15.webp",
               "texto": [
                 "Me ilusiona volver a disfrutar de nuestra compañía.",
-                "Crear nuevos recuerdos, si elegimos hacerlo juntos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Crear nuevos recuerdos, si elegimos hacerlo juntos.",
                 "Deseo acompañar tus sueños y tus metas.",
                 "Que haya lugar para lo que cada uno necesita."
               ]
@@ -485,13 +403,7 @@ window.TDN={
               "poster": "assets/fotos/foto-16.webp",
               "texto": [
                 "No tengo resuelto cada paso del futuro.",
-                "Tengo la intención de aprender, cambiar y hacer mi parte."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Tengo la intención de aprender, cambiar y hacer mi parte.",
                 "Carmen, eso es lo que sueño para nosotros.",
                 "Una vida que se cuide con respeto, paciencia y amor."
               ]
@@ -535,12 +447,7 @@ window.TDN={
               "poster": "assets/fotos/foto-17.webp",
               "texto": [
                 "Gracias por hacerme sentir amado.",
-                "Hay sentimientos que conocí por primera vez contigo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Hay sentimientos que conocí por primera vez contigo.",
                 "Gracias por la felicidad que vivimos.",
                 "Por esos instantes en que sentí que lo tenía todo."
               ]
@@ -550,13 +457,7 @@ window.TDN={
               "poster": "assets/fotos/foto-18.webp",
               "texto": [
                 "Me gusta volver a mirar nuestras sonrisas.",
-                "Recordar que lo extraordinario también vivía en nosotros."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Recordar que lo extraordinario también vivía en nosotros.",
                 "No quiero dar por hecho lo que me diste.",
                 "Hoy quiero detenerme y agradecerlo con sinceridad."
               ]
@@ -566,12 +467,7 @@ window.TDN={
               "poster": "assets/fotos/foto-19.webp",
               "texto": [
                 "Gracias por haber coincidido conmigo.",
-                "Por ser parte de una historia que me cambió por dentro."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Por ser parte de una historia que me cambió por dentro.",
                 "Quiero que ese agradecimiento se vuelva cuidado.",
                 "Más atención a lo que sientes y más respeto por tu voz."
               ]
@@ -581,13 +477,7 @@ window.TDN={
               "poster": "assets/fotos/foto-20.webp",
               "texto": [
                 "Carmen, lo compartido tiene un lugar en mí.",
-                "Estas imágenes son mi manera de decirte que lo valoro."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Estas imágenes son mi manera de decirte que lo valoro.",
                 "Quiero aprender a agradecerte también con hechos.",
                 "Y no dejar las palabras importantes para después."
               ]
@@ -608,12 +498,7 @@ window.TDN={
               "poster": "assets/fotos/foto-21.webp",
               "texto": [
                 "Te estaré esperando porque te amo demasiado.",
-                "Y también quiero darte el tiempo que necesitas."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Y también quiero darte el tiempo que necesitas.",
                 "Sé que tienes cosas que sentir y pensar.",
                 "Quiero escucharlas cuando tú decidas compartirlas."
               ]
@@ -623,13 +508,7 @@ window.TDN={
               "poster": "assets/fotos/foto-22.webp",
               "texto": [
                 "Esperaré tu mensaje.",
-                "Sin pedirte que encuentres una respuesta antes de estar lista."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Sin pedirte que encuentres una respuesta antes de estar lista.",
                 "Mi deseo de volver a acercarnos es grande.",
                 "Quiero expresarlo con cariño y con respeto por ti."
               ]
@@ -639,12 +518,7 @@ window.TDN={
               "poster": "assets/fotos/foto-23.webp",
               "texto": [
                 "Mientras pasa el tiempo, sigo queriéndote.",
-                "Y sigo pensando en lo que necesito mejorar."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Y sigo pensando en lo que necesito mejorar.",
                 "No quiero que estas palabras se queden en una pantalla.",
                 "Quiero trabajar en mis errores, también durante la espera."
               ]
@@ -654,13 +528,7 @@ window.TDN={
               "poster": "assets/fotos/foto-24.webp",
               "texto": [
                 "Carmen, aquí está lo que siento.",
-                "Puedes volver a estas palabras cuando te nazca hacerlo."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Puedes volver a estas palabras cuando te nazca hacerlo.",
                 "Mi amor quiere aprender a tener paciencia.",
                 "A darte espacio sin dejar de hacer mi parte."
               ]
@@ -681,12 +549,7 @@ window.TDN={
               "poster": "assets/fotos/foto-25.webp",
               "texto": [
                 "Entre más pase el tiempo, más te seguiré amando.",
-                "Así de profundo es lo que hoy quiero decirte."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Así de profundo es lo que hoy quiero decirte.",
                 "Me gustaría que esta historia tuviera más capítulos.",
                 "Que pudiéramos reencontrarnos desde un lugar mejor."
               ]
@@ -696,13 +559,7 @@ window.TDN={
               "poster": "assets/fotos/foto-26.webp",
               "texto": [
                 "Quiero pasar mi vida contigo.",
-                "Y sé que para acercarme a ese sueño debo cuidar lo que hago."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
+                "Y sé que para acercarme a ese sueño debo cuidar lo que hago.",
                 "Si hay una nueva oportunidad, quiero honrarla.",
                 "Con sinceridad para hablar y constancia para cambiar."
               ]
@@ -712,27 +569,11 @@ window.TDN={
               "poster": "assets/fotos/foto-27.webp",
               "texto": [
                 "Carmen, déjame enamorarte de nuevo.",
-                "Esta petición lleva mis recuerdos, mi amor y mis ganas de hacerlo bien."
-              ]
-            },
-            {
-              "img": "assets/ambiente/mar.webp",
-              "texto": [
+                "Esta petición lleva mis recuerdos, mi amor y mis ganas de hacerlo bien.",
                 "Gracias por tomarte el tiempo de escucharme.",
-                "Por recorrer conmigo estas fotografías y estas palabras."
-              ]
-            },
-            {
-              "img": "assets/ambiente/atardecer.webp",
-              "texto": [
+                "Por recorrer conmigo estas fotografías y estas palabras.",
                 "Mi historia contigo sigue siendo muy importante para mí.",
-                "Lo que venga merece respeto y una decisión compartida."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
+                "Lo que venga merece respeto y una decisión compartida.",
                 "Aquí te dejo mi corazón y una canción.",
                 "Te amo. Y cuando quieras hablar, estaré para escucharte."
               ]
