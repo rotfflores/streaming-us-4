@@ -7,8 +7,8 @@
    montaña y bosque, fiestas, en familia).
    33 fotos del cliente + 10 clips Ken Burns de sus fotos + animaciones hechas para este pedido
    + clips de stock (en vertical).
-   Canciones, cada una desde su punto alto: Desde Que Llegaste (Reyli Barba, del cliente),
-   Creo en Ti (Reik), Favorito (Camilo), Desde Que Te Tengo (Carín León).
+   Canción del cliente: Desde Que Llegaste (Reyli Barba). Relleno: 3 canciones en inglés del
+   proyecto original (Elvis, Bruno Mars, Taylor Swift), cada una desde su clímax.
    ===================================================================== */
 window.TDN = (function () {
 
@@ -57,16 +57,16 @@ window.TDN = (function () {
     intro: "assets/audio/intro.mp3",
     temporadas: [
       "assets/audio/desdeque.mp3",
-      "assets/audio/creoenti.mp3",
-      "assets/audio/favorito.mp3",
-      "assets/audio/desdequetetengo.mp3",
+      "assets/audio/falling.mp3",
+      "assets/audio/justway.mp3",
+      "assets/audio/lover.mp3",
       "assets/audio/desdeque2.mp3"
     ],
     canciones: [
       "Desde Que Llegaste · Reyli Barba",
-      "Creo en Ti · Reik",
-      "Favorito · Camilo",
-      "Desde Que Te Tengo · Carín León",
+      "Can't Help Falling in Love · Elvis Presley",
+      "Just the Way You Are · Bruno Mars",
+      "Lover · Taylor Swift",
       "Desde Que Llegaste · Reyli Barba"
     ],
     musica: "",
@@ -178,12 +178,12 @@ window.TDN = (function () {
       }]
     },
     {
-      num: 3, tipo: "pelicula", titulo: "Desde Que Te Tengo", anio: 2026, clasificacion: "TP",
+      num: 3, tipo: "pelicula", titulo: "Nuestra Familia", anio: 2026, clasificacion: "TP",
       imagen: F.t3, ...son(3), top10: true,
       sinopsis: "Una familia, un hogar y muchos sueños por cumplir. Gracias por todo lo que hemos construido juntos.",
       creditos: cred(["Guion", "Familia, gratitud y sueños"], ["Banda sonora", M.canciones[3]]),
       episodios: [{
-        titulo: "Desde Que Te Tengo", duracion: 110,
+        titulo: "Nuestra Familia", duracion: 110,
         descripcion: "Nuestra familia y nuestros sueños.",
         escenas: [
           V("familia", "Nuestra familia,", "mi mayor tesoro."),
@@ -255,7 +255,7 @@ window.TDN = (function () {
   const extras = [
     { titulo: "Casting", img: fo("p06"), texto: "El papel principal siempre fue tuyo, Kenia." },
     { titulo: "Locaciones", img: fo("p07"), texto: "Isla Mujeres, Ik Kil, Chichén Itzá, Progreso, Campeche, Xochimilco… y todos los lugares que nos faltan." },
-    { titulo: "Banda sonora", img: fo("p26"), texto: "Desde Que Llegaste · Creo en Ti · Favorito · Desde Que Te Tengo" },
+    { titulo: "Banda sonora", img: fo("p26"), texto: "Desde Que Llegaste · Can't Help Falling in Love · Just the Way You Are · Lover" },
     { titulo: "Escenas eliminadas", img: fo("p24"), texto: "Ninguna. Cada momento contigo vale la pena. ✨" }
   ];
 
@@ -296,7 +296,7 @@ Quien te ama`
     ["Protagonizada por", "Kenia"],
     ["Dirección", "Quien te ama"],
     ["Guion", "Desde que llegaste"],
-    ["Banda sonora", "Desde Que Llegaste · Creo en Ti · Favorito · Desde Que Te Tengo"],
+    ["Banda sonora", "Desde Que Llegaste · Can't Help Falling in Love · Just the Way You Are · Lover"],
     ["Locaciones", "Cada lugar donde fuimos felices"],
     ["Efectos especiales", "Tu sonrisa"],
     ["Iluminación", "Tu mirada"],
