@@ -833,7 +833,7 @@
     const sceneHtml = (sc, i) => {
       const textOnly = !("img" in sc) && !sc.video;
       return `<div class="scene ${textOnly ? "text-only" : ""}" data-i="${i}">
-        <div class="media-wrap">${sc.video ? `<video src="${esc(sc.video)}" playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
+        <div class="media-wrap">${(sc.poster || (sc.img && !isVideo(sc.img))) ? `<div class="bg-blur" style="background-image:url('${esc(sc.poster || sc.img)}')"></div>` : ""}${sc.video ? `<video src="${esc(sc.video)}" playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
         ${textOnly ? `<div class="scene-card"><p>${esc(sc.texto)}</p></div>` : ""}</div>`;
     };
     $("#app").innerHTML = `<div class="player controls-on" id="player">
@@ -880,6 +880,38 @@
       volR.value = vol;
     };
     applyVol();
+    // Música: los navegadores del celular bloquean el audio sin un toque.
+    // Se intenta sola; si se bloquea, el primer toque en cualquier parte la inicia.
+    let musicOk = false, soundTip = null;
+    const hideTip = () => { soundTip?.remove(); soundTip = null; };
+    const showTip = () => {
+      if (soundTip || musicOk || Sound.muted || vol === 0) return;
+      soundTip = document.createElement("button");
+      soundTip.className = "sound-tip"; soundTip.type = "button";
+      soundTip.textContent = "🔊 Toca para activar la música";
+      soundTip.addEventListener("pointerup", (e) => e.stopPropagation());
+      soundTip.onclick = (e) => { e.stopPropagation(); unlock(); };
+      player.append(soundTip);
+    };
+    const tryMusic = () => {
+      if (!music) return;
+      const pr = music.play();
+      if (pr && pr.then) pr.then(() => { musicOk = true; hideTip(); }).catch(showTip); else musicOk = true;
+    };
+    function unlock() {
+      if (!music) return;
+      if (playing && t >= INTRO) { tryMusic(); return; }
+      if (musicOk) return;
+      music.muted = true;
+      const pr = music.play();
+      const done = () => { if (!(playing && t >= INTRO)) { music.pause(); music.currentTime = 0; } music.muted = false; };
+      if (pr && pr.then) pr.then(() => { musicOk = true; hideTip(); done(); }).catch(() => { music.muted = false; }); else done();
+      if (!playing) play();
+    }
+    ["pointerdown", "touchend", "keydown"].forEach((ev) => document.addEventListener(ev, () => { if (!musicOk) unlock(); }, { capture: true, passive: true }));
+    // Si el aviso está visible, ese toque solo activa la música (no pausa el video)
+    document.addEventListener("pointerup", (e) => { if (soundTip && !e.target.closest(".p-btn, .bar, #back")) { e.stopPropagation(); unlock(); } }, { capture: true });
+    if (music) music.addEventListener("playing", () => { musicOk = true; hideTip(); });
     volR.addEventListener("input", () => { vol = +volR.value; ls.set("tdn_vol", vol); if (vol > 0) Sound.muted = false; applyVol(); });
 
     const subsOn = () => ls.get("tdn_subs", true);
@@ -890,7 +922,7 @@
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
       if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      if (t >= INTRO) tryMusic();
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
     }
@@ -940,7 +972,7 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
+      if (playing && t >= INTRO && music?.paused && !soundTip) { Sound.introAudio?.pause(); tryMusic(); }
       if (playing) saveWatch();
     }
 

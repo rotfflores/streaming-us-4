@@ -956,3 +956,18 @@ body.searching .hero, body.searching main.rows { display: none; }
 .movie-about p { margin: .35rem 0; color: #fff; }
 .movie-about p > span:first-child { color: var(--netflix-gray); }
 .endscreen .end-back, .title-credits .end-back { position: absolute; z-index: 6; top: 1rem; left: var(--gutter); background: none; border: 0; color: #fff; cursor: pointer; }
+
+/* Aviso discreto cuando el celular bloquea la música */
+.sound-tip { position: absolute; left: 50%; top: calc(env(safe-area-inset-top, 0px) + 64px); transform: translateX(-50%); z-index: 30;
+  background: rgba(20,20,20,.78); color: #fff; border: 1px solid rgba(255,255,255,.35); border-radius: 999px;
+  padding: .55rem 1.1rem; font: 600 .9rem/1.2 inherit; font-family: inherit; cursor: pointer; backdrop-filter: blur(6px);
+  animation: tipIn .5s ease both, tipPulse 2.2s 1s ease-in-out infinite; white-space: nowrap; }
+@keyframes tipIn { from { opacity: 0; transform: translate(-50%, -8px); } to { opacity: 1; transform: translate(-50%, 0); } }
+@keyframes tipPulse { 50% { box-shadow: 0 0 0 6px rgba(229,9,20,.25); } }
+/* Fotos completas, sin recortes: la foto entera sobre un fondo difuminado de sí misma */
+.scene .media-wrap { background: #000; }
+.scene.on .media-wrap { animation: none; }
+.scene .media-wrap .bg-blur { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: blur(28px) brightness(.5); }
+.scene .media-wrap img.media-img, .scene .media-wrap video.media-img, .scene .media-wrap video { object-fit: contain; }
+.scene.on .media-wrap img.media-img { animation: fotoIn 9s ease-out both; }
+@keyframes fotoIn { from { transform: scale(.94); } to { transform: scale(1); } }

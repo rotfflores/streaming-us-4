@@ -4,8 +4,7 @@
    Envía: n/a ("Quien te ama", su esposo). Recibe: Silvia. 32 aniversario de bodas: 16 de diciembre.
    Contraseña: 1612. Sin historia escrita: textos de amor, gratitud, la vida construida y metas,
    a partir de sus fotos (sesión de estudio, playa al atardecer, foto antigua, familia).
-   16 fotos del cliente + 12 clips Ken Burns de sus fotos + 26 animaciones hechas para este pedido
-   + 6 clips de stock (en vertical).
+   36 fotos del cliente (completas, sin recortes) + animaciones hechas para este pedido.
    Canciones del cliente, cada una desde su punto alto:
    Te Amo (Franco De Vita), Te Amaré (Miguel Bosé, MTV Unplugged), Tú de Que Vas (Franco De Vita).
    ===================================================================== */
@@ -36,15 +35,15 @@ window.TDN = (function () {
   P.apodo = P.apodos[0];
 
   /* 2. FOTOS */
-  const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
+  const fo = (n) => "assets/fotos/" + n + ".webp?v=2";
   const F = {
     hero: "assets/fotos/hero.webp?v=1",
     perfilB: fo("perfil-silvia"),
     perfilPareja: fo("perfil-pareja"),
     // t0..t5 también son las cartas del memorama de fotos
-    t0: fo("p03"), t1: fo("p04"), t2: fo("p11"),
-    t3: fo("p06"), t4: fo("p05"), t5: fo("p13"),
-    t6: fo("p02"), t7: fo("p14"),
+    t0: fo("q02"), t1: fo("p04"), t2: fo("p11"),
+    t3: fo("q17"), t4: fo("p05"), t5: fo("p13"),
+    t6: fo("q01"), t7: fo("q14"),
     final: fo("p12"),
     puzzle: fo("p01"),
     puzzle2: "",
@@ -101,7 +100,7 @@ window.TDN = (function () {
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o clip vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/v/
   const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/v/" + n + ".webp?v=1", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
   const cred = (...extra) => [["Protagonizada por", "Silvia"], ...extra, ["Dirección", "Quien te ama"]];
 
@@ -110,21 +109,21 @@ window.TDN = (function () {
     {
       num: 0, tipo: "pelicula", titulo: "Treinta y Dos Años", anio: 2026, clasificacion: "TP",
       imagen: F.t0, ...son(0), top10: true,
-      sinopsis: "Un 16 de diciembre nos dijimos que sí. 32 años después, te lo sigo diciendo cada día. Basada en una historia real.",
+      sinopsis: "El 16 de diciembre de 1994 nos dijimos que sí. 32 años después, te lo sigo diciendo cada día. Basada en una historia real.",
       creditos: cred(["Guion", "32 años de amor"], ["Banda sonora", M.canciones[0]]),
       episodios: [{
         titulo: "Treinta y Dos Años", duracion: 106,
         descripcion: "Nuestro aniversario de bodas.",
         escenas: [
           V("titulo", "Silvia,", "esta historia es para ti."),
-          V("treinta", "Hoy cumplimos 32 años", "de casados."),
+          Fv("q02", "Así iniciamos", "hace 32 años."),
+          Fv("q01", "16 de diciembre de 1994:", "el día que dijimos sí."),
           Fv("p02", "Han pasado los años", "y te sigo mirando igual."),
-          V("anillos", "Un 16 de diciembre", "unimos nuestras vidas."),
           Fv("p03", "Y desde ese día", "mi lugar es a tu lado."),
           V("promesa", "Te prometí amarte", "y lo sigo cumpliendo."),
-          V("kb12", "32 años de risas, de retos,", "de caminar juntos."),
-          V("vida", "Una vida", "escrita entre los dos."),
-          Fv("p04", "Gracias por elegirme", "todos los días."),
+          Fv("q06", "32 años de risas, de retos,", "de caminar juntos."),
+          V("treinta", "Hoy cumplimos 32 años", "de casados."),
+          Fv("q13", "Gracias por elegirme", "todos los días."),
           V("teamo", "Te amo.", "Feliz aniversario.")
         ],
         recompensa: "Cupón: una cena de aniversario, tú eliges el lugar 🥂"
@@ -140,15 +139,14 @@ window.TDN = (function () {
         descripcion: "Lo que amo de ti.",
         escenas: [
           V("teamare", "Te amé ayer, te amo hoy", "y te amaré siempre."),
-          V("kb01", "Después de tantos años,", "me sigues enamorando."),
-          V("sonrisa", "Tu sonrisa", "sigue siendo mi alegría."),
-          V("kb04", "Un beso en la frente", "para decirte: aquí estoy."),
-          V("mirada", "Tu mirada", "me sigue robando el corazón."),
-          Fv("p05", "Brindo por ti,", "por nosotros y por lo que viene."),
+          Fv("p01", "Después de tantos años,", "me sigues enamorando."),
+          Fv("q03", "Tu sonrisa", "sigue siendo mi alegría."),
+          Fv("p04", "Un beso en la frente", "para decirte: aquí estoy."),
+          Fv("q11", "Brindo por ti,", "por nosotros y por lo que viene."),
+          Fv("p05", "Cada brindis contigo", "es una celebración."),
           V("reina", "Para mí siempre serás", "la reina de esta historia."),
-          V("kb03", "Abrazarte sigue siendo", "mi lugar favorito."),
-          V("companera", "Mi esposa, mi compañera,", "mi mejor decisión."),
-          Fv("p01", "Así, tal como eres,", "te amaré toda la vida.")
+          Fv("p06", "Mi esposa, mi compañera,", "mi mejor decisión."),
+          V("elegiria", "Te volvería a elegir", "mil veces más.")
         ],
         recompensa: "Cupón: un día de consentirte, sin pretextos 👑"
       }]
@@ -163,15 +161,15 @@ window.TDN = (function () {
         descripcion: "De tu mano, frente al mar.",
         escenas: [
           V("camino", "Un largo camino", "de tu mano."),
-          V("kb11", "Contigo, caminar descalzos", "es el mejor plan."),
+          Fv("p11", "Contigo, caminar descalzos", "es el mejor plan."),
           Fv("p15", "Paso a paso,", "siempre juntos."),
-          V("kb13", "Contigo me siento libre,", "como si pudiera volar."),
+          Fv("p13", "Contigo me siento libre,", "como si pudiera volar."),
           Fv("p12", "Mis manos en tus hombros:", "aquí estoy, siempre."),
-          V("kb14", "Aunque llegue la marea,", "seguimos de pie, juntos."),
-          V("flores", "Contigo todo", "florece."),
-          V("kb16", "El sol se esconde,", "pero tú sigues brillando."),
-          V("luna", "Y cuando llega la noche,", "te sigo queriendo más."),
-          V("kb15", "Quiero muchos atardeceres más", "a tu lado.")
+          Fv("q14", "Aunque llegue la marea,", "seguimos de pie, juntos."),
+          Fv("q15", "El sol se esconde,", "pero tú sigues brillando."),
+          Fv("q10", "Cualquier lugar es bonito", "si estoy contigo."),
+          Fv("p16", "Quiero muchos atardeceres más", "a tu lado."),
+          V("luna", "Y cuando llega la noche,", "te sigo queriendo más.")
         ],
         recompensa: "Cupón: un viaje juntos a la playa 🌅"
       }]
@@ -186,15 +184,14 @@ window.TDN = (function () {
         descripcion: "Familia, gratitud y sueños.",
         escenas: [
           V("hogar", "El hogar", "que construimos juntos."),
-          Fv("p10", "Lo más bonito que tenemos", "es nuestra familia."),
+          Fv("q17", "Lo más bonito que tenemos", "es nuestra familia."),
+          Fv("p10", "Cada momento en familia", "es un tesoro."),
+          Fv("q19", "Celebrando juntos", "los días importantes."),
+          Fv("q20", "Siempre unidos,", "siempre juntos."),
+          Fv("q18", "Una mesa llena", "es nuestra mayor riqueza."),
           Fv("p09", "Y la familia sigue creciendo", "con amor."),
           V("gracias", "Gracias por tu paciencia,", "tu cariño y tu fuerza."),
-          Fv("p06", "Gracias por estar en cada etapa,", "en las buenas y en las difíciles."),
-          V("kb08", "Hasta un viaje en carretera", "es mejor contigo."),
-          Fv("p07", "Y en la fiesta,", "la que más brilla eres tú."),
-          V("metas", "Todavía nos quedan muchos sueños", "por cumplir."),
-          V("envejecer", "Mi meta más bonita:", "seguir envejeciendo a tu lado."),
-          V("elegiria", "Te volvería a elegir", "mil veces más.")
+          V("envejecer", "Mi meta más bonita:", "seguir envejeciendo a tu lado.")
         ],
         recompensa: "Cupón: un día en familia, tú eliges el plan 🏡"
       }]
@@ -212,10 +209,10 @@ window.TDN = (function () {
           descripcion: "Lo que provocas en mí.",
           escenas: [
             V("tuyyo", "Tú y yo,", "desde hace 32 años."),
-            V("kb05", "Cada brindis contigo", "es una celebración."),
-            V("beso", "Tus besos", "siguen siendo mis favoritos."),
+            Fv("q09", "Hasta un viaje en carretera", "es mejor contigo."),
             Fv("p08", "Contigo me siento", "el hombre más afortunado."),
-            V("manos", "Tu mano en la mía", "es todo lo que necesito."),
+            Fv("q12", "A donde vayamos,", "contigo es una aventura."),
+            Fv("q04", "Cada salida contigo", "es un buen recuerdo."),
             V("bodas", "32 años", "de amor y complicidad.")
           ],
           recompensa: "Cupón: un abrazo largo, sin prisa 🤗"
@@ -225,10 +222,10 @@ window.TDN = (function () {
           descripcion: "La vida que compartimos.",
           escenas: [
             V("fecha", "16 de diciembre,", "nuestro día."),
-            V("kb06", "Compartiendo la vida,", "día tras día."),
-            V("cena", "Cenas, risas", "y pláticas sin fin."),
-            V("mesa", "Un café contigo", "sabe a hogar."),
-            V("paseo", "Caminando de tu mano,", "sin prisa."),
+            Fv("q05", "Compartiendo la vida,", "día tras día."),
+            Fv("p07", "En la fiesta,", "la que más brilla eres tú."),
+            Fv("q07", "Contigo la risa", "nunca falta."),
+            Fv("q08", "Cada momento a tu lado", "es especial."),
             V("regalo", "Cada día a tu lado", "es un regalo.")
           ],
           recompensa: "Cupón: una tarde de café y plática ☕"
@@ -237,11 +234,10 @@ window.TDN = (function () {
           titulo: "Para Siempre", duracion: 80,
           descripcion: "Mi promesa para ti.",
           escenas: [
-            V("siluetas", "Lo que hemos construido", "vale la pena."),
-            Fv("p16", "Te prometo seguir cuidándote", "y haciéndote sonreír."),
+            Fv("q16", "Lo que hemos construido", "vale la pena."),
             V("festejo", "Por muchos aniversarios más", "juntos."),
-            V("siempre", "Contigo,", "hoy, mañana y siempre."),
             Fv("p14", "Mi lugar favorito en el mundo", "es a tu lado."),
+            V("siempre", "Contigo,", "hoy, mañana y siempre."),
             V("teamo", "Te amo, Silvia.", "❤ Ahora ve a El Final.")
           ],
           recompensa: "Ya puedes ver: EL FINAL 🔴"
@@ -252,7 +248,7 @@ window.TDN = (function () {
 
   /* 6. DETRÁS DE CÁMARAS */
   const extras = [
-    { titulo: "Casting", img: fo("p02"), texto: "El papel principal siempre fue tuyo, Silvia. Desde hace 32 años." },
+    { titulo: "Casting", img: fo("q02"), texto: "El papel principal siempre fue tuyo, Silvia. Desde el 16 de diciembre de 1994." },
     { titulo: "Locación", img: fo("p13"), texto: "Cada lugar donde hemos sido felices juntos." },
     { titulo: "Banda sonora", img: fo("p01"), texto: "Te Amo · Te Amaré · Tú de Que Vas" },
     { titulo: "Escenas eliminadas", img: fo("p04"), texto: "Ninguna. Cada momento contigo vale la pena. ✨" }
