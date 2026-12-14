@@ -1,89 +1,731 @@
-(() => {
-const c=window.TDN, foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
-const tracks=[['Eres mi oración contestada — Edson Nuñez','oracion'],['Enamorados — Tercer Cielo','enamorados'],['Le pido a Dios más vida — Herlinda Baten','mas-vida'],['Siempre te voy a querer — Navita y su violín','siempre'],['Sonrisa del Cielo','sonrisa'],['Tu canción especial · I','dedicatoria-1'],['Tu canción especial · II','dedicatoria-2'],['Tu canción especial · III','dedicatoria-3']].map(([titulo,id])=>({titulo,src:`assets/audio/${id}-climax.mp3`}));
-Object.assign(c.pareja,{nombreA:'Con amor',nombreB:'MI BONITO ❣️',nombreCompletoA:'Con amor',nombreCompletoB:'MI BONITO ❣️',apodos:['Mi bonito','Mi amor'],apodo:'Mi bonito',fechaInicio:'',anioInicio:2026,aniosManual:0,fechaCodigo:'',ciudad:'',primeraCita:'',cancion:'Eres mi oración contestada',artista:'Edson Nuñez',viajes:[],dificiles:[],anecdota:'Un regalo para agradecer tu compañía y celebrar lo bonito de quererte.',culpableAnecdota:2,gustosB:['Amor','Ternura','Compañía','Gratitud','Esperanza'],suenos:['Cuidar nuestro cariño','Apoyar nuestros sueños','Compartir más momentos'],mensajeFinal:'Mi bonito, gracias por inspirarme tanto cariño. Le pido a Dios más vida para seguir compartiendo contigo, cuidarnos y construir nuevos sueños. Te quiero muchísimo.'});
-Object.assign(c.fotos,{hero:'assets/fotos/hero.webp',perfilB:foto(5),perfilPareja:foto(15),t0:foto(1),t1:foto(6),t2:foto(10),t3:foto(14),t4:foto(18),t5:foto(22),t6:foto(26),t7:foto(30),final:foto(16),puzzle:foto(15),puzzle2:foto(5),postCreditos:foto(30)});
-Object.assign(c.media,{intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),canciones:tracks.map(t=>t.titulo),musica:tracks[0].src,videoFinal:'assets/video/mi-bonito.mp4',audioRemitente:''});
-Object.assign(c.acceso,{demo:false,password:'bonito',passwordAliases:[],pistaPassword:'La palabra cariñosa que va después de «mi».',estreno:''});
-Object.assign(c.notificacion,{whatsapp:'528122112564',email:'',endpoint:''});
-Object.assign(c.sitio,{titulo:'Mi bonito, mi oración contestada',url:'https://streaming-us-4.rotfstudio.com/mi-bonito/splash.html',coincidencia:100,clasificacion:'TP',clasificacionTexto:'Amor, gratitud y esperanza',heroTag:'UN REGALO SOLO PARA TI',heroTop:'MI BONITO ❣️',sinopsis:'Hay canciones que dicen lo que siente el corazón y fotografías que invitan a detener el tiempo. Mi bonito, estas cuatro películas y esta serie son una manera de agradecerte, quererte y soñar contigo.',generos:['Romance','Gratitud','Nuestros sueños'],filaRecomendada:'Todo lo bonito que me inspiras'});
-const scene=([n,...texto])=>({img:typeof n==='number'?foto(n):`assets/ambiente/${n}.webp`,texto});
-const ep=(titulo,descripcion,track,rows)=>({titulo,descripcion,duracion:104,musica:track.src,cancion:track.titulo,escenas:rows.map(scene),interaccion:null,recompensa:''});
-const film=(num,titulo,n,track,sinopsis,rows)=>({num,tipo:'pelicula',titulo,anio:2026,clasificacion:'TP',imagen:foto(n),musica:track.src,cancion:track.titulo,top10:num===0,sinopsis,creditos:[['Para','MI BONITO ❣️'],['Hecho con','Mucho amor'],['Banda sonora',track.titulo]],episodios:[ep(titulo,sinopsis,track,rows)]});
-const medley={titulo:'Sonrisa del Cielo · Tu canción especial I',src:'assets/audio/cielo-medley.mp3'};
-c.temporadas=[
-film(0,'Mi oración más bonita',1,tracks[0],'Una dedicatoria para decirte cuánto agradezco que formes parte de mi vida.',[
-[1,'Mi bonito, este pequeño mundo es para ti.','Para que puedas mirar cuánto cariño me inspiras.'],
-['lago','Hay sentimientos que merecen tiempo.','Hoy quiero regalarte el mío, convertido en palabras.'],
-[2,'Me gusta detenerme en nuestras fotografías.','Volver a encontrar esa cercanía entre los dos.'],
-[3,'En esta imagen compartimos el horizonte.','Así me gusta imaginar lo que viene: acompañándonos.'],
-['estrellas','Le doy gracias a Dios por tu vida.','Por la oportunidad de quererte y desearte cosas buenas.'],
-[4,'No necesito una fecha especial','para recordarte el lugar que tienes en mi corazón.'],
-['cumbre','Si esta película pudiera guardar una sola frase,','sería esta: qué bonito que seas tú.']]),
-film(1,'Gracias por ser tú',6,tracks[1],'Las palabras que quiero dedicarte: gratitud por tu compañía y cariño por quien eres.',[
-[5,'Me gusta vernos así, cerquita.','Esta fotografía merece un lugar entre mis favoritas.'],
-[6,'Quiero agradecer lo que compartimos.','Y aprender a cuidar mejor cada detalle.'],
-['bosque','Gracias por inspirarme ternura.','Por despertar estas ganas de hacerte sonreír.'],
-[7,'No hace falta que todo sea perfecto','para que un momento tenga un valor enorme.'],
-['cascada','Deseo que te sientas escuchado.','Que mis palabras también se conviertan en atención.'],
-[8,'Mi bonito, me alegra guardar estas imágenes.','Hay mucho cariño detrás de este regalo.'],
-['niebla','Quiero seguir encontrando maneras sencillas','de decirte gracias y demostrarte que te quiero.']]),
-film(2,'Le pido a Dios más vida contigo',10,tracks[2],'Una película de esperanza: más tiempo para querernos, cuidarnos y construir.',[
-[9,'Cuando pienso en lo que viene,','me ilusiona compartir más momentos contigo.'],
-['montanas','Le pido a Dios que cuide tu camino.','Que tengas paz, salud y motivos para sonreír.'],
-[10,'Deseo que nuestros sueños tengan espacio.','Los tuyos, los míos y los que imaginemos juntos.'],
-[11,'Que sepamos apoyarnos con respeto.','Celebrar lo que a cada uno le haga feliz.'],
-['lago','Quiero hacer tiempo para escucharte.','Para saber qué necesitas y qué te ilusiona.'],
-[12,'Que haya más fotografías por tomar,','más conversaciones y más ganas de coincidir.'],
-['estrellas','Más vida para agradecer. Más vida para aprender.','Más vida para seguir queriéndote, mi bonito.']]),
-film(3,'Siempre te voy a querer',14,tracks[3],'El cariño también se escribe en deseos: presencia, paciencia y ganas de seguir eligiéndonos.',[
-[13,'Me gusta esta imagen de los dos.','La cercanía que guarda, la calma que me inspira.'],
-['bosque','Quiero que nuestro cariño encuentre','un lugar tranquilo donde seguir creciendo.'],
-[14,'Deseo acompañarte sin apagar tus sueños.','Que puedas ser tú y sentirte querido.'],
-[15,'Hay fotografías que invitan a sonreír.','Esta es una de las que quiero guardar contigo.'],
-['cumbre','Que tengamos paciencia para entendernos.','Y humildad para aprender a cuidarnos mejor.'],
-[16,'Tomarnos de la mano también puede ser un deseo:','seguir acompañándonos con ternura.'],
-['estrellas','Mi bonito, hoy te dedico estas palabras','y las ganas de demostrarte mi cariño cada día.']]),
-{num:4,tipo:'serie',titulo:'Lo bonito de compartir contigo',anio:2026,clasificacion:'TP',imagen:foto(18),musica:medley.src,cancion:medley.titulo,sinopsis:'Tres episodios para detenernos en las sonrisas, cuidar los detalles e imaginar nuevos sueños.',creditos:[['Para','MI BONITO ❣️'],['Con','Todo mi cariño']],episodios:[
-ep('Tu sonrisa, mi alegría','Un episodio para dedicarte alegría, cercanía y buenos deseos.',medley,[
-[17,'Mi bonito, deseo verte sonreír.','Que tengas días con motivos para sentirte bien.'],
-[18,'Me gusta la alegría que encuentro','al volver a mirar nuestras fotografías.'],
-['lago','Quiero sumar calma a tus días.','Acompañarte con cariño y saber escucharte.'],
-[19,'Esta imagen tiene forma de corazón.','Y aquí encuentra un lugar todo lo que quiero decirte.'],
-['cascada','Deseo que haya más ratitos sin prisa,','más conversación y más tiempo para los dos.'],
-[20,'Gracias por inspirarme este regalo.','Por darle un destinatario a tantas palabras bonitas.'],
-['aurora','Ojalá estas canciones te abracen un poquito.','Ojalá te hagan sentir lo importante que eres.']]),
-ep('El amor en los detalles','Una invitación a expresar el cariño con atención y pequeños gestos.',tracks[6],[
-[21,'Hay imágenes que merecen volver a verse.','Quise reunirlas para compartirlas contigo.'],
-['bosque','Deseo cuidar los detalles pequeños:','preguntar cómo estás y escuchar la respuesta.'],
-[22,'Que encontremos tiempo para acompañarnos.','Para compartir lo que llevamos dentro.'],
-[23,'Que podamos hablar de lo que soñamos,','de lo que nos alegra y de lo que necesitamos.'],
-['niebla','Quiero que el respeto sea parte del cariño.','Y que la confianza tenga espacio para crecer.'],
-[24,'Mi bonito, cada fotografía tiene su lugar.','Como cada gesto amable puede tenerlo en el día.'],
-['estrellas','No quiero dejar todo lo bonito en palabras.','Deseo que también puedas sentirlo en mi compañía.']]),
-ep('Todo lo que nos queda por soñar','Un último episodio para imaginar más momentos, más apoyo y más vida compartida.',tracks[7],[
-[25,'Me ilusiona pensar en nuevos momentos contigo.','En las fotos que todavía no hemos tomado.'],
-[26,'Que conservemos la curiosidad','y las ganas de compartir lo que nos gusta.'],
-[27,'Deseo celebrar tus metas.','Acompañar tus pasos y alegrarme por tus logros.'],
-['montanas','Que podamos construir a nuestro ritmo.','Sin olvidar la ternura en el camino.'],
-[28,'También sueño con planes sencillos:','una conversación, una película, un rato juntos.'],
-[29,'Que sepamos agradecer lo que tenemos','mientras imaginamos lo que queremos construir.'],
-[30,'Mi bonito, aquí termina el episodio.','Mis ganas de compartir contigo siguen. ❣️']])]}];
-c.extras=[{titulo:'Mi bonito ❣️',img:foto(5),texto:'Un regalo pensado para ti.'},{titulo:'Gracias por tu compañía',img:foto(16),texto:'Cariño que quiero cuidar.'},{titulo:'Nuestra alegría',img:foto(19),texto:'Fotografías para volver a sonreír.'},{titulo:'Más vida contigo',img:foto(30),texto:'Sueños que me ilusiona compartir.'}];
-const carta=[
-'MI BONITO ❣️:',
-'Quise preparar este regalo porque a veces una sola frase se queda pequeña para todo el cariño que queremos expresar. Aquí hay fotografías, canciones y palabras que tienen un mismo destino: llegar a ti y regalarte un momento bonito.',
-'Me gusta volver a mirar nuestras fotos. Detenerme en una sonrisa, en una mirada, en nuestras manos juntas. Cada imagen tiene su propia forma de acercarme a ti. Quise darles un lugar donde podamos volver a encontrarlas con calma.',
-'Hoy quiero decirte gracias. Gracias por inspirarme ternura, por formar parte de mi vida y por despertar estas ganas de compartir. Quiero aprender a agradecer también los detalles sencillos, esos que a veces pasan de largo cuando vamos con prisa.',
-'Le doy gracias a Dios por tu vida y le pido que cuide tus pasos. Deseo que encuentres paz, salud, alegría y fuerza para tus sueños. Que siempre tengas razones para seguir adelante y personas que sepan acompañarte con respeto y cariño.',
-'Mi bonito, quiero que puedas sentirte escuchado. Que tengamos tiempo para preguntarnos cómo estamos, para hablar de lo que nos ilusiona y para decir lo que necesitamos. Deseo que la confianza y la paciencia tengan un lugar en nuestra manera de querernos.',
-'Cuando pienso en el futuro, me ilusionan los planes grandes y también los pequeños: compartir una película, conversar sin mirar el reloj, hacernos compañía y encontrar nuevas razones para sonreír. Me gustaría seguir llenando la vida de esos momentos.',
-'Deseo acompañar tus metas, celebrar lo que te haga feliz y cuidar también nuestros propios sueños. Que podamos crecer sin dejar de ser quienes somos, apoyarnos con libertad y construir algo que nos haga bien a los dos.',
-'Estas canciones son otra forma de dedicarte mi cariño. Quise que sonaran mientras miras las fotografías y lees estas palabras. Ojalá alguna te haga sonreír, alguna te abrace y alguna se quede contigo después de cerrar esta página.',
-'Le pido a Dios más vida: más oportunidades de agradecer, de aprender, de cuidarnos y de compartir. Más tiempo para demostrar con hechos sencillos todo lo bonito que hoy intento decirte.',
-'Mi bonito, gracias por inspirar este pequeño mundo. Vuelve a él cuando quieras regalarte un ratito de calma. Aquí están nuestras fotografías y una dedicatoria preparada con muchísimo cariño para ti.\n\nTe quiero muchísimo. ❣️\nCon amor'
-].join('\n\n');
-c.final={titulo:'Mi bonito, con todo mi cariño',imagen:foto(16),sinopsis:'Cinco preguntas, una carta para ti y un montaje con nuestras treinta fotografías.',preguntas:['¿Qué sentiste al ver este regalo?','¿Qué fotografía te hizo sonreír más?','¿Qué detalle te hace sentir querido?','¿Qué sueño te gustaría que compartamos?','¿Qué te gustaría decirme después de este regalo?'],carta:()=>carta};
-c.creditos=[['Para','MI BONITO ❣️'],['Preparado con','Todo mi cariño'],['Banda sonora','Tus ocho audios especiales'],['Fotografías','Treinta momentos para guardar'],['Mi deseo','Más vida para compartir contigo']];
-c.postCreditos={imagen:foto(30),etiqueta:'TODAVÍA HAY MUCHO POR SOÑAR',texto:'Mi bonito, qué alegría poder dedicarte esto.',anuncio:'Más sonrisas. Más sueños. Más vida contigo.',subtitulo:'Un regalo para volver a sentirnos cerca.',sorpresa:'Guarda este pequeño mundo y vuelve cuando quieras: nuestras fotos, tus canciones y estas palabras siempre tendrán un lugar para ti. ❣️'};
-})();
+Object.assign(window.TDN,{
+  "pareja": {
+    "nombreA": "Con amor",
+    "nombreB": "MI BONITO ❣️",
+    "nombreCompletoA": "Con amor",
+    "nombreCompletoB": "MI BONITO ❣️",
+    "apodos": [
+      "Mi bonito",
+      "Mi amor"
+    ],
+    "apodo": "Mi bonito",
+    "fechaInicio": "",
+    "anioInicio": 0,
+    "aniosManual": 0,
+    "fechaCodigo": "",
+    "ciudad": "",
+    "primeraCita": "",
+    "cancion": "Nuestra historia — canción especial",
+    "artista": "",
+    "viajes": [],
+    "dificiles": [],
+    "anecdota": "Llevamos diez meses conociéndonos. Todo empezó con un saludo y mensajes; hubo un encuentro con flores, un paseo en catamarán y una segunda cita en la que me tomaste de la mano. Ya nos declaramos nuestro amor, aunque todavía no hemos formalizado la relación.",
+    "culpableAnecdota": 2,
+    "gustosB": [
+      "Amor",
+      "Ternura",
+      "Compañía",
+      "Gratitud",
+      "Esperanza"
+    ],
+    "suenos": [
+      "Seguir conociéndonos paso a paso",
+      "Cuidar el amor que ya nos expresamos",
+      "Apoyar nuestras metas y estudios"
+    ],
+    "mensajeFinal": "Mi bonito, gracias por estos diez meses conociéndonos. Tú me declaraste tu amor y yo también te dije lo que siento por ti. Me ilusiona seguir descubriéndonos con calma y cuidar esto tan bonito que está naciendo."
+  },
+  "fotos": {
+    "hero": "assets/fotos/hero.webp",
+    "perfilB": "assets/fotos/foto-05.webp",
+    "perfilPareja": "assets/fotos/foto-15.webp",
+    "t0": "assets/fotos/foto-01.webp",
+    "t1": "assets/fotos/foto-06.webp",
+    "t2": "assets/fotos/foto-10.webp",
+    "t3": "assets/fotos/foto-14.webp",
+    "t4": "assets/fotos/foto-18.webp",
+    "t5": "assets/fotos/foto-22.webp",
+    "t6": "assets/fotos/foto-26.webp",
+    "t7": "assets/fotos/foto-30.webp",
+    "final": "assets/fotos/foto-16.webp",
+    "puzzle": "assets/fotos/foto-15.webp",
+    "puzzle2": "assets/fotos/foto-05.webp",
+    "postCreditos": "assets/fotos/foto-30.webp"
+  },
+  "media": {
+    "intro": "assets/audio/intro.mp3",
+    "temporadas": [
+      "assets/audio/oracion-climax.mp3",
+      "assets/audio/enamorados-climax.mp3",
+      "assets/audio/mas-vida-climax.mp3",
+      "assets/audio/siempre-climax.mp3",
+      "assets/audio/sonrisa-climax.mp3",
+      "assets/audio/dedicatoria-1-climax.mp3",
+      "assets/audio/dedicatoria-2-climax.mp3",
+      "assets/audio/dedicatoria-3-climax.mp3"
+    ],
+    "canciones": [
+      "Eres mi oración contestada — Edson Nuñez",
+      "Enamorados — Tercer Cielo",
+      "Le pido a Dios más vida — Herlinda Baten",
+      "Siempre te voy a querer — Navita y su violín",
+      "Sonrisa del Cielo",
+      "Nuestra historia — canción especial",
+      "Tu canción especial · II",
+      "Tu canción especial · III"
+    ],
+    "musica": "assets/audio/dedicatoria-1-climax.mp3",
+    "videoFinal": "assets/video/mi-bonito.mp4",
+    "audioRemitente": ""
+  },
+  "acceso": {
+    "demo": false,
+    "password": "bonito",
+    "passwordAliases": [],
+    "pistaPassword": "La palabra cariñosa que va después de «mi».",
+    "estreno": ""
+  },
+  "notificacion": {
+    "whatsapp": "528122112564",
+    "email": "",
+    "endpoint": ""
+  },
+  "sitio": {
+    "titulo": "Diez meses de algo bonito",
+    "url": "https://streaming-us-4.rotfstudio.com/mi-bonito/splash.html",
+    "coincidencia": 100,
+    "clasificacion": "TP",
+    "clasificacionTexto": "Amor, gratitud y esperanza",
+    "heroTag": "UN REGALO SOLO PARA TI",
+    "heroTop": "10 MESES CONOCIÉNDONOS",
+    "sinopsis": "Mi bonito: de aquel primer saludo a decirnos lo que sentimos. Diez meses de mensajes, encuentros y detalles que quiero guardar contigo. Una historia que sigue creciendo, paso a paso.",
+    "generos": [
+      "Nuestra historia",
+      "Amor correspondido",
+      "Lo que comienza"
+    ],
+    "filaRecomendada": "De un primer saludo a lo que sentimos"
+  },
+  "temporadas": [
+    {
+      "num": 0,
+      "tipo": "pelicula",
+      "titulo": "Diez meses conociéndote",
+      "anio": 2026,
+      "clasificacion": "TP",
+      "imagen": "assets/fotos/foto-01.webp",
+      "musica": "assets/audio/dedicatoria-1-climax.mp3",
+      "cancion": "Nuestra historia — canción especial",
+      "top10": true,
+      "sinopsis": "Un saludo, mensajes y una cercanía que fue creciendo: así comenzó lo que hoy sentimos.",
+      "creditos": [
+        [
+          "Para",
+          "MI BONITO ❣️"
+        ],
+        [
+          "Nuestra etapa",
+          "10 meses conociéndonos"
+        ],
+        [
+          "Banda sonora",
+          "Nuestra historia — canción especial"
+        ]
+      ],
+      "episodios": [
+        {
+          "titulo": "Diez meses conociéndote",
+          "descripcion": "Un saludo, mensajes y una cercanía que fue creciendo: así comenzó lo que hoy sentimos.",
+          "duracion": 104,
+          "musica": "assets/audio/dedicatoria-1-climax.mp3",
+          "cancion": "Nuestra historia — canción especial",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-01.webp",
+              "texto": [
+                "Mi bonito, ya son diez meses conociéndonos.",
+                "Y me alegra poder guardar esta etapa contigo."
+              ]
+            },
+            {
+              "img": "assets/ambiente/lago.webp",
+              "texto": [
+                "Todo comenzó con un saludo, un 30 de enero.",
+                "Sin saber lo que después llegaríamos a sentir."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-02.webp",
+              "texto": [
+                "Los mensajes nos fueron acercando.",
+                "Poco a poco, conversar contigo se volvió especial."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-03.webp",
+              "texto": [
+                "Entre preguntas y risas fuimos descubriéndonos.",
+                "Sin tener que saber desde el principio adónde llegaríamos."
+              ]
+            },
+            {
+              "img": "assets/ambiente/estrellas.webp",
+              "texto": [
+                "Hoy ya sabemos algo más de lo que sentimos.",
+                "Tú me declaraste tu amor y yo también a ti."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-04.webp",
+              "texto": [
+                "Todavía no hemos formalizado lo nuestro.",
+                "Quiero seguir conociéndote y cuidar lo que está naciendo."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cumbre.webp",
+              "texto": [
+                "Gracias por estos diez meses, mi bonito.",
+                "Me ilusiona seguir descubriéndote, paso a paso."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        }
+      ]
+    },
+    {
+      "num": 1,
+      "tipo": "pelicula",
+      "titulo": "Las flores y aquel encuentro",
+      "anio": 2026,
+      "clasificacion": "TP",
+      "imagen": "assets/fotos/foto-06.webp",
+      "musica": "assets/audio/oracion-climax.mp3",
+      "cancion": "Eres mi oración contestada — Edson Nuñez",
+      "top10": false,
+      "sinopsis": "Los nervios de encontrarnos, tu llegada y las flores: detalles que merecen su propia película.",
+      "creditos": [
+        [
+          "Para",
+          "MI BONITO ❣️"
+        ],
+        [
+          "Nuestra etapa",
+          "10 meses conociéndonos"
+        ],
+        [
+          "Banda sonora",
+          "Eres mi oración contestada — Edson Nuñez"
+        ]
+      ],
+      "episodios": [
+        {
+          "titulo": "Las flores y aquel encuentro",
+          "descripcion": "Los nervios de encontrarnos, tu llegada y las flores: detalles que merecen su propia película.",
+          "duracion": 104,
+          "musica": "assets/audio/oracion-climax.mp3",
+          "cancion": "Eres mi oración contestada — Edson Nuñez",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-05.webp",
+              "texto": [
+                "Hay recuerdos que empiezan antes de vernos.",
+                "Con la emoción de saber que el encuentro está cerca."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-06.webp",
+              "texto": [
+                "Llegó tu mensaje: ya estabas afuera.",
+                "Y con él, esos nervios de salir a encontrarte."
+              ]
+            },
+            {
+              "img": "assets/ambiente/bosque.webp",
+              "texto": [
+                "Respiré antes de salir.",
+                "Tenía tantas ganas de verte."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-07.webp",
+              "texto": [
+                "Ahí estabas, esperándome con flores.",
+                "Un detalle que quise guardar en estas palabras."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cascada.webp",
+              "texto": [
+                "Después vinieron las risas y el paseo.",
+                "La oportunidad de estar juntos y conocernos más."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-08.webp",
+              "texto": [
+                "También quedó ese paseo en catamarán.",
+                "Otro recuerdo de esta historia que apenas comenzaba."
+              ]
+            },
+            {
+              "img": "assets/ambiente/niebla.webp",
+              "texto": [
+                "Mi bonito, gracias por aquel encuentro.",
+                "Por los detalles que hicieron especial ese día."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        }
+      ]
+    },
+    {
+      "num": 2,
+      "tipo": "pelicula",
+      "titulo": "Cuando tomaste mi mano",
+      "anio": 2026,
+      "clasificacion": "TP",
+      "imagen": "assets/fotos/foto-10.webp",
+      "musica": "assets/audio/siempre-climax.mp3",
+      "cancion": "Siempre te voy a querer — Navita y su violín",
+      "top10": false,
+      "sinopsis": "Una segunda cita y un gesto sencillo que me hizo sentir algo difícil de explicar.",
+      "creditos": [
+        [
+          "Para",
+          "MI BONITO ❣️"
+        ],
+        [
+          "Nuestra etapa",
+          "10 meses conociéndonos"
+        ],
+        [
+          "Banda sonora",
+          "Siempre te voy a querer — Navita y su violín"
+        ]
+      ],
+      "episodios": [
+        {
+          "titulo": "Cuando tomaste mi mano",
+          "descripcion": "Una segunda cita y un gesto sencillo que me hizo sentir algo difícil de explicar.",
+          "duracion": 104,
+          "musica": "assets/audio/siempre-climax.mp3",
+          "cancion": "Siempre te voy a querer — Navita y su violín",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-09.webp",
+              "texto": [
+                "En nuestra segunda cita pasó algo especial.",
+                "Íbamos caminando y tomaste mi mano."
+              ]
+            },
+            {
+              "img": "assets/ambiente/montanas.webp",
+              "texto": [
+                "Fue un gesto sencillo.",
+                "Pero lo que sentí fue mucho más grande."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-10.webp",
+              "texto": [
+                "Hay emociones que cuesta poner en palabras.",
+                "Esta es una de las que quería guardar contigo."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-11.webp",
+              "texto": [
+                "Yo pensaba primero en la escuela.",
+                "El amor parecía un plan para después."
+              ]
+            },
+            {
+              "img": "assets/ambiente/lago.webp",
+              "texto": [
+                "Y mientras seguíamos conociéndonos,",
+                "empecé a descubrir esta conexión contigo."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-12.webp",
+              "texto": [
+                "Quiero que nuestras metas sigan teniendo espacio.",
+                "Conocernos también es aprender a acompañarlas."
+              ]
+            },
+            {
+              "img": "assets/ambiente/estrellas.webp",
+              "texto": [
+                "Hoy recuerdo aquel gesto con cariño.",
+                "Y sonrío al pensar en todo lo que fue despertando."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        }
+      ]
+    },
+    {
+      "num": 3,
+      "tipo": "pelicula",
+      "titulo": "Lo que ya nos dijimos",
+      "anio": 2026,
+      "clasificacion": "TP",
+      "imagen": "assets/fotos/foto-14.webp",
+      "musica": "assets/audio/enamorados-climax.mp3",
+      "cancion": "Enamorados — Tercer Cielo",
+      "top10": false,
+      "sinopsis": "El amor que ya expresamos y la ilusión de seguir descubriendo qué podemos construir.",
+      "creditos": [
+        [
+          "Para",
+          "MI BONITO ❣️"
+        ],
+        [
+          "Nuestra etapa",
+          "10 meses conociéndonos"
+        ],
+        [
+          "Banda sonora",
+          "Enamorados — Tercer Cielo"
+        ]
+      ],
+      "episodios": [
+        {
+          "titulo": "Lo que ya nos dijimos",
+          "descripcion": "El amor que ya expresamos y la ilusión de seguir descubriendo qué podemos construir.",
+          "duracion": 104,
+          "musica": "assets/audio/enamorados-climax.mp3",
+          "cancion": "Enamorados — Tercer Cielo",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-13.webp",
+              "texto": [
+                "Mi bonito, tú me declaraste tu amor.",
+                "Y yo también te dije lo que siento por ti."
+              ]
+            },
+            {
+              "img": "assets/ambiente/bosque.webp",
+              "texto": [
+                "Me alegra que hayamos podido hablarlo.",
+                "Que este cariño ya tenga palabras de los dos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-14.webp",
+              "texto": [
+                "Aún no hemos formalizado la relación.",
+                "Estamos en esta etapa de seguir descubriéndonos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-15.webp",
+              "texto": [
+                "Hoy quiero disfrutar lo bonito de conocerte.",
+                "De conversar y saber un poquito más de ti."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cumbre.webp",
+              "texto": [
+                "Deseo que podamos hablar con confianza.",
+                "De lo que sentimos y de lo que cada uno espera."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-16.webp",
+              "texto": [
+                "Me ilusiona seguir compartiendo contigo.",
+                "Con atención, con respeto y con ternura."
+              ]
+            },
+            {
+              "img": "assets/ambiente/estrellas.webp",
+              "texto": [
+                "Diez meses conociéndonos, mi bonito.",
+                "Y todavía tanto de ti que quiero descubrir."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        }
+      ]
+    },
+    {
+      "num": 4,
+      "tipo": "serie",
+      "titulo": "Lo que está naciendo",
+      "anio": 2026,
+      "clasificacion": "TP",
+      "imagen": "assets/fotos/foto-18.webp",
+      "musica": "assets/audio/cielo-medley.mp3",
+      "cancion": "Sonrisa del Cielo · Le pido a Dios más vida",
+      "sinopsis": "Tres episodios sobre los mensajes que nos acercan, el amor que nos expresamos y las ganas de seguir conociéndonos.",
+      "creditos": [
+        [
+          "Para",
+          "MI BONITO ❣️"
+        ],
+        [
+          "Nuestra etapa",
+          "10 meses conociéndonos"
+        ]
+      ],
+      "episodios": [
+        {
+          "titulo": "Tus mensajes en mis días",
+          "descripcion": "Del primer saludo a los mensajes que empezaron a sentirse especiales.",
+          "duracion": 104,
+          "musica": "assets/audio/cielo-medley.mp3",
+          "cancion": "Sonrisa del Cielo · Le pido a Dios más vida",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-17.webp",
+              "texto": [
+                "Mi bonito, me gusta pensar en cómo empezó todo.",
+                "Un saludo que abrió espacio para conocernos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-18.webp",
+              "texto": [
+                "Las conversaciones fueron trayendo cercanía.",
+                "Preguntas, risas y cosas nuevas que descubrir de ti."
+              ]
+            },
+            {
+              "img": "assets/ambiente/lago.webp",
+              "texto": [
+                "Tus mensajes se volvieron parte de mis días.",
+                "Una manera de encontrarnos aunque no estuviéramos cerca."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-19.webp",
+              "texto": [
+                "Hay palabras que me hacen sonreír.",
+                "Y otras que me dejan pensando en ti un ratito más."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cascada.webp",
+              "texto": [
+                "Gracias por esos detalles que me dedicas.",
+                "Por encontrar maneras de expresarme tu cariño."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-20.webp",
+              "texto": [
+                "Deseo seguir escuchando lo que tienes que contar.",
+                "Conocerte también en las cosas sencillas."
+              ]
+            },
+            {
+              "img": "assets/ambiente/aurora.webp",
+              "texto": [
+                "Le pido a Dios más tiempo para compartir.",
+                "Para seguir descubriendo lo bonito que hay entre los dos."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        },
+        {
+          "titulo": "Gracias por hablarme de amor",
+          "descripcion": "Una dedicatoria a la confianza de decir lo que sentimos.",
+          "duracion": 104,
+          "musica": "assets/audio/dedicatoria-2-climax.mp3",
+          "cancion": "Tu canción especial · II",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-21.webp",
+              "texto": [
+                "Gracias por decirme que me amas.",
+                "Por compartir conmigo algo tan importante."
+              ]
+            },
+            {
+              "img": "assets/ambiente/bosque.webp",
+              "texto": [
+                "Yo también te declaré mi amor.",
+                "Quise que supieras lo que siento por ti."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-22.webp",
+              "texto": [
+                "Lo que nos dijimos tiene un lugar en esta historia.",
+                "Me gusta recordarlo con cariño."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-23.webp",
+              "texto": [
+                "Quiero que podamos seguir hablando así.",
+                "Con sinceridad y espacio para escucharnos."
+              ]
+            },
+            {
+              "img": "assets/ambiente/niebla.webp",
+              "texto": [
+                "Que la confianza crezca al conocernos.",
+                "Que podamos decir también lo que necesitamos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-24.webp",
+              "texto": [
+                "Mi bonito, me importa saber cómo te sientes.",
+                "Y que tú también puedas conocerme un poco más."
+              ]
+            },
+            {
+              "img": "assets/ambiente/estrellas.webp",
+              "texto": [
+                "Todavía estamos descubriendo lo nuestro.",
+                "Me alegra que podamos hacerlo con el corazón abierto."
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        },
+        {
+          "titulo": "Seguir conociéndote",
+          "descripcion": "El deseo de continuar esta historia a nuestro ritmo, con cariño y respeto.",
+          "duracion": 104,
+          "musica": "assets/audio/dedicatoria-3-climax.mp3",
+          "cancion": "Tu canción especial · III",
+          "escenas": [
+            {
+              "img": "assets/fotos/foto-25.webp",
+              "texto": [
+                "Estos diez meses ya tienen su lugar en mí.",
+                "Son parte de lo que hoy quiero agradecerte."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-26.webp",
+              "texto": [
+                "Quiero seguir conociendo tus ideas y tus gustos.",
+                "Lo que te emociona y lo que te hace sonreír."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-27.webp",
+              "texto": [
+                "Me ilusiona saber de tus metas.",
+                "Y compartir contigo las cosas que también sueño."
+              ]
+            },
+            {
+              "img": "assets/ambiente/montanas.webp",
+              "texto": [
+                "Deseo que caminemos a nuestro ritmo.",
+                "Con libertad para hablar de lo que queremos."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-28.webp",
+              "texto": [
+                "Que haya más ratitos para compartir.",
+                "Conversaciones, paseos y nuevas fotografías."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-29.webp",
+              "texto": [
+                "Que sepamos cuidar lo que está naciendo.",
+                "Con detalles y con respeto por lo que cada uno siente."
+              ]
+            },
+            {
+              "img": "assets/fotos/foto-30.webp",
+              "texto": [
+                "Mi bonito, quiero seguir conociéndote.",
+                "Paso a paso, con el cariño que ya nos expresamos. ❣️"
+              ]
+            }
+          ],
+          "interaccion": null,
+          "recompensa": ""
+        }
+      ]
+    }
+  ],
+  "extras": [
+    {
+      "titulo": "Diez meses conociéndonos",
+      "img": "assets/fotos/foto-05.webp",
+      "texto": "Una etapa que quiero guardar contigo."
+    },
+    {
+      "titulo": "Aquel encuentro con flores",
+      "img": "assets/fotos/foto-06.webp",
+      "texto": "Los nervios y la alegría de verte."
+    },
+    {
+      "titulo": "Cuando tomaste mi mano",
+      "img": "assets/fotos/foto-16.webp",
+      "texto": "Un gesto especial en nuestra segunda cita."
+    },
+    {
+      "titulo": "Lo que ya sentimos",
+      "img": "assets/fotos/foto-30.webp",
+      "texto": "El amor que nos declaramos los dos."
+    }
+  ],
+  "final": {
+    "titulo": "Mi bonito, gracias por estos diez meses",
+    "imagen": "assets/fotos/foto-16.webp",
+    "sinopsis": "Cinco preguntas sobre esta etapa, una carta y nuestras treinta fotografías.",
+    "preguntas": [
+      "¿Qué sentiste al recorrer estos diez meses?",
+      "¿Qué recuerdo de cuando empezamos a conocernos guardas con más cariño?",
+      "¿Qué sentiste cuando nos declaramos nuestro amor?",
+      "¿Qué te ilusiona que sigamos descubriendo juntos?",
+      "¿Qué te gustaría decirme de esta etapa que estamos viviendo?"
+    ]
+  },
+  "creditos": [
+    [
+      "Para",
+      "MI BONITO ❣️"
+    ],
+    [
+      "Nuestra historia",
+      "10 meses conociéndonos"
+    ],
+    [
+      "Lo que ya nos dijimos",
+      "Amor correspondido"
+    ],
+    [
+      "Lo que deseo",
+      "Seguir conociéndote paso a paso"
+    ],
+    [
+      "Con",
+      "Todo mi amor"
+    ]
+  ],
+  "postCreditos": {
+    "imagen": "assets/fotos/foto-30.webp",
+    "etiqueta": "TODAVÍA HAY TANTO POR DESCUBRIR",
+    "texto": "Mi bonito, gracias por estos diez meses.",
+    "anuncio": "Quiero seguir conociéndote.",
+    "subtitulo": "Paso a paso, con el amor que ya nos expresamos.",
+    "sorpresa": "Nuestra historia sigue creciendo. Me alegra compartir esta etapa contigo y guardar aquí los detalles que nos fueron acercando. ❣️"
+  }
+});
+window.TDN.final.carta=()=>"MI BONITO ❣️:\n\nYa llevamos diez meses conociéndonos. Quise detenerme un momento para agradecer esta etapa, mirar nuestras fotografías y recordar cómo nos fuimos acercando. Hay mucho cariño detrás de este regalo, y me ilusiona que puedas sentirlo al recorrerlo.\n\nTodo empezó con un saludo, un 30 de enero. Después llegaron los mensajes, las preguntas y las risas. Al principio nos fuimos conociendo con tranquilidad, sin saber todo lo que esas conversaciones iban a despertar. Poco a poco, hablar contigo comenzó a sentirse especial.\n\nRecuerdo los nervios de aquel encuentro. Tu mensaje avisándome que estabas afuera, la emoción de salir y encontrarte ahí con flores. Quise darle un lugar a ese detalle porque forma parte de lo bonito que guardo de nosotros. También están las risas, el paseo y aquel momento en catamarán.\n\nY está nuestra segunda cita. Íbamos caminando y tomaste mi mano. Hay gestos que parecen pequeños y, sin embargo, despiertan algo difícil de explicar. Ese momento tiene su lugar en esta historia y en lo que fui sintiendo por ti.\n\nYo pensaba primero en la escuela y después, quizá, en el amor. Mientras nos conocíamos, fui descubriendo esta conexión contigo. Quiero que mis metas sigan teniendo espacio, y también las tuyas. Me gustaría aprender a acompañarnos sin dejar de cuidar lo que es importante para cada uno.\n\nHoy ya nos hemos dicho algo muy importante: tú me declaraste tu amor y yo también te declaré el mío. Gracias por abrirme tu corazón. Me alegra que hayamos podido expresarlo y que ambos conozcamos un poco más de lo que siente el otro.\n\nTodavía no hemos formalizado la relación. Quiero vivir con cariño esta etapa en la que seguimos descubriéndonos: conversar, compartir tiempo y conocer nuestras ideas, nuestros sueños y lo que cada uno espera. Deseo que podamos hablar de todo eso con confianza y respeto.\n\nLe doy gracias a Dios por tu vida y por la oportunidad de conocerte. Le pido que cuide tu camino, tus metas y tu corazón. Me ilusiona seguir compartiendo contigo y ver, paso a paso, lo que podamos construir desde lo que sentimos hoy.\n\nEsta canción cuenta parte de nuestra historia. Hoy le sumo lo que ya vivimos después: diez meses conociéndonos y el amor que nos hemos declarado. Estas fotografías y estas palabras son mi manera de agradecerte todo lo bonito que me inspira esta etapa contigo.\n\nMi bonito, quiero seguir conociéndote. Seguir descubriendo qué te alegra, qué sueñas y qué te hace sentir querido. Gracias por estos diez meses, por tus detalles y por lo que me has expresado.\n\nYo también te amo. ❣️\nCon amor";
