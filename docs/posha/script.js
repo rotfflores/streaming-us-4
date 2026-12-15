@@ -302,7 +302,7 @@
   }
 
   function renderNav(active) {
-    const links = [["home", "Inicio", "index.html"], ["movies", "Películas", "index.html?ver=peliculas"], ["series", "Series", "index.html?ver=series"], ["games", "Juegos", "juegos.html"], ["list", "Mi lista", "index.html#mi-lista"], ["new", "Novedades", "index.html#novedades"]];
+    const links = [["home", "Inicio", "index.html"], ["movies", "Películas", "index.html?ver=peliculas"], ["series", "Series", "index.html?ver=series"], ["games", "Juegos", "juegos.html"], ["list", "Mi lista", "index.html#mi-lista"], ["new", "Novedades", "index.html#novedades"], ["songs", "Canciones", "canciones.html"], ["memories", "Recuerdos", "recuerdos.html"]];
     const pr = profile(), notes = notifications();
     const sig = notes.map((n) => n.t).join("|");
     const unread = S.notifSeen === sig ? 0 : notes.length;
@@ -687,7 +687,7 @@
       row("top10", "Top series en tu corazón", series.map((x, i) => topCard(x, i + 1)).join(""));
     else rowsEl.innerHTML =
       (continuing.length ? row("continuar", `Continuar viendo como ${esc(pr.name)}`, continuing.map((e) => epCard(e, { progress: true })).join("")) : "") +
-      `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Un juego de nuestra historia</b><small>Memorama con nuestras fotos · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
+      `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Siete juegos de nuestra historia</b><small>Recuerdos y retos para compartir · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
       row("peliculas", "Películas de nosotros", SEASONS.filter(isMovie).map(seasonCard).join("")) +
       row("series", "Series de nosotros", SEASONS.filter((x) => !isMovie(x)).map(seasonCard).join("") + finalCard()) +
       row("top10", "Top 10 en tu corazón hoy", tops.map((s, i) => topCard(s, i + 1)).join("")) +
@@ -1622,6 +1622,25 @@
     return cv.toDataURL("image/jpeg", 0.85);
   }
 
+  function wireMediaList(root) {
+    const players = [...root.querySelectorAll('audio,video')];
+    players.forEach(player => player.addEventListener('play', () => players.forEach(other => { if (other !== player) other.pause(); })));
+  }
+  function pageSongs() {
+    renderNav('songs');
+    document.title = 'Nuestras canciones · Posha';
+    $('#app').innerHTML = `<main class="collection-page"><a href="index.html" class="collection-back">Volver a nuestra historia</a><span class="inter-kicker">La música de nosotros</span><h1>Nuestras canciones</h1><p>Doce canciones que también acompañan nuestras películas y series. Posha, aquí puedes volver a escuchar sus momentos especiales.</p><div class="song-grid">${C.media.temporadas.map((src,i) => `<article class="song-card"><h2>${esc(C.media.canciones[i])}</h2><p>Una canción para seguir compartiendo nuestra historia</p><audio controls preload="none" src="${esc(src)}" aria-label="${esc(C.media.canciones[i])}"></audio></article>`).join('')}</div></main>${footer()}`;
+    wireMediaList($('#app'));
+  }
+  function pageMemories() {
+    renderNav('memories');
+    document.title = 'Nuestros recuerdos · Posha';
+    const photos=Array.from({length:61},(_,i)=>`assets/fotos/foto-${String(i+1).padStart(2,'0')}.webp`);
+    const videos=[{ruta:C.media.videoFinal,poster:F.final}];
+    $('#app').innerHTML = `<main class="collection-page"><a href="index.html" class="collection-back">Volver a nuestra historia</a><span class="inter-kicker">Momentos que se quedan</span><h1>Nuestros recuerdos</h1><p>Posha, un lugar para volver a mirar lo que compartimos y recordar cuánto significa esta historia.</p><section aria-labelledby="album-title"><h2 id="album-title">Nuestras fotografías</h2><p>61 imágenes para mirar con cariño. Toca una foto para verla completa.</p><div class="photo-grid">${photos.map((src,i) => `<a href="${esc(src)}" target="_blank" rel="noopener" aria-label="Ver fotografía ${i+1}"><img src="${esc(src)}" alt="Recuerdo de nuestra historia ${i+1}" loading="lazy" decoding="async"></a>`).join('')}</div></section><section aria-labelledby="videos-title"><h2 id="videos-title">Momentos en movimiento</h2><p>Nuestro montaje con las 61 fotografías y la música que elegimos.</p><div class="video-grid">${videos.map((v,i) => `<figure><video controls playsinline preload="none" src="${esc(v.ruta)}" poster="${esc(v.poster)}" aria-label="Recuerdo en video ${i+1}"></video><figcaption>Tu posho por siempre · Montaje de nuestra historia</figcaption></figure>`).join('')}</div></section></main>${footer()}`;
+    wireMediaList($('#app'));
+  }
+
   /* ================= 12. ARRANQUE ================= */
   const page = document.body.dataset.page;
   if (!gate(page)) return;
@@ -1632,7 +1651,7 @@
     if (pend.length) console.info(`%cTemporadas de Nosotros: ${new Set(pend).size} datos [PENDIENTE]`, "color:#E50914;font-weight:bold", [...new Set(pend)]);
   } catch { }
 
-  const pages = { splash: pageSplash, password: pagePassword, profiles: pageProfiles, home: pageHome, season: pageSeason, player: pagePlayer, games: pageGames, final: pageFinal, credits: pageCredits };
+  const pages = { splash: pageSplash, password: pagePassword, profiles: pageProfiles, home: pageHome, season: pageSeason, player: pagePlayer, games: pageGames, final: pageFinal, credits: pageCredits, songs: pageSongs, memories: pageMemories };
   (pages[page] || pageHome)();
   renderLogos();
 
