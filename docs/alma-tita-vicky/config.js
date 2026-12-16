@@ -45,7 +45,7 @@ window.TDN = {
       "assets/audio/supermarket-flowers-climax.mp3",
       "assets/audio/marjorie-climax.mp3",
       "assets/audio/bigger-than-the-whole-sky-climax.mp3",
-      "assets/audio/en-mi-corazon-climax.mp3",
+      "assets/audio/en-mi-corazon-primer-coro.mp3",
       "assets/audio/recuerdame-climax.mp3",
       "assets/audio/the-climb-climax.mp3",
       "assets/audio/caraluna-climax.mp3"
@@ -74,8 +74,8 @@ window.TDN = {
       "The Climb — Miley Cyrus",
       "Caraluna — Bacilos"
     ],
-    "musica": "assets/audio/en-mi-corazon-climax.mp3",
-    "videoFinal": "assets/video/amor-infinito.mp4",
+    "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
+    "videoFinal": "assets/video/amor-infinito-primer-coro.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -118,7 +118,7 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/portada-21.webp",
-      "musica": "assets/audio/en-mi-corazon-climax.mp3",
+      "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
       "cancion": "En mi corazón vivirás — Phil Collins",
       "sinopsis": "La historia de Tita Vicky y Alexia Ailany: un amor inmenso que encontró su hogar en siete meses compartidos.",
       "creditos": [
@@ -144,7 +144,7 @@ window.TDN = {
           "titulo": "Mi Chuponi: siete meses de amor infinito",
           "descripcion": "La historia de Tita Vicky y Alexia Ailany: un amor inmenso que encontró su hogar en siete meses compartidos.",
           "duracion": 106,
-          "musica": "assets/audio/en-mi-corazon-climax.mp3",
+          "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
           "cancion": "En mi corazón vivirás — Phil Collins",
           "escenas": [
             {
@@ -1056,7 +1056,7 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/portada-21.webp",
-      "musica": "assets/audio/en-mi-corazon-climax.mp3",
+      "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
       "cancion": "En mi corazón vivirás — Phil Collins · Caraluna — Bacilos · Recuérdame — Carlos Rivera",
       "sinopsis": "Tres cartas para que Alexia Ailany conozca el amor que le tuvo su Tita Vicky.",
       "creditos": [
@@ -1082,7 +1082,7 @@ window.TDN = {
           "titulo": "Mi pequeña niña",
           "descripcion": "Mi pequeña Alexia Ailany, estas palabras tienen tu nombre.",
           "duracion": 82,
-          "musica": "assets/audio/en-mi-corazon-climax.mp3",
+          "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
           "cancion": "En mi corazón vivirás — Phil Collins",
           "escenas": [
             {
@@ -1290,7 +1290,7 @@ window.TDN = {
           "titulo": "Un lugar para el cariño",
           "descripcion": "Ojalá estas palabras te recuerden que fuiste muy amada.",
           "duracion": 82,
-          "musica": "assets/audio/en-mi-corazon-climax.mp3",
+          "musica": "assets/audio/en-mi-corazon-primer-coro.mp3",
           "cancion": "En mi corazón vivirás — Phil Collins",
           "escenas": [
             {
