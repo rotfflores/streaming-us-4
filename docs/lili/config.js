@@ -242,6 +242,7 @@ window.TDN = (function () {
             V("siempre", "Contigo,", "hoy, mañana y siempre."),
             Fv("s-st17", "Caminar a tu lado", "toda la vida."),
             V("teamare", "Te amaré", "toda la vida."),
+            V("esposa", "Lili,", "quiero que seas mi esposa. 💍"),
             V("teamo", "Te amo, Lili.", "❤ Ahora ve a El Final.")
           ],
           recompensa: "Ya puedes ver: EL FINAL 🔴"
