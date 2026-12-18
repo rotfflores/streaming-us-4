@@ -214,8 +214,8 @@ window.TDN = (function () {
         Fv("p32", "Cualquier calle", "es un paseo bonito si vas conmigo."),
         Fv("st-risa2", "Contigo me río", "como con nadie."),
         Fv("p03", "Hasta con mascarilla", "eres la más bonita. 😂"),
+        V("vid-mascarilla", "Nuestras locuras", "son mis favoritas. 😂"),
         Fv("p33", "Rosas para la mujer", "que me llena de alegría."),
-        Fv("st-rosa4", "Te daría flores", "todos los días."),
         Fv("p37", "Cada salida juntos,", "un recuerdo nuevo."),
         V("kb-rosas", "Y muchos recuerdos más", "por hacer.")
       ], { recompensa: "Un ramo de flores, solo porque sí 🌹" }),
