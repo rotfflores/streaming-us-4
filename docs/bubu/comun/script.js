@@ -625,7 +625,7 @@
         <span class="name">${esc(p.name)}</span></button>`).join("")}</div>
       <button class="btn btn-outline" id="manage">Administrar perfiles</button></div>`;
     renderLogos();
-    $("#manage").onclick = () => toast("Solo hay dos perfiles en esta casa ❤️");
+    $("#manage").onclick = () => toast("Solo hay dos perfiles en esta casa 🤎");
     $$(".profile").forEach((b) => b.addEventListener("click", () => {
       ss.set("tdn_who", b.dataset.p);
       b.classList.add("chosen"); $("#profiles").classList.add("leaving");

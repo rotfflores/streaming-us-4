@@ -8,7 +8,7 @@
    aunque hoy no estemos juntas, siempre serás parte de mi historia perfecta. Gracias por
    coincidir conmigo, por cada momento, cada sonrisa y por escribir conmigo esta historia
    tan linda. Hay personas que llegan para quedarse en el corazón, y tú siempre tendrás un
-   lugar muy especial en el mío. Te amo, Bubu. ❤️"
+   lugar muy especial en el mío. Te amo, Bubu. 🤎"
    Tono: gratitud y recuerdos (hoy no están juntas), sin planes a futuro.
    Notas del cliente en fotos: p09 "Ya sabía el destino que aquí quedarías jajaja",
    p34 "Hace un año y vamos por nuestro 2 día de independencia".
@@ -17,7 +17,7 @@
    Álvarez), Voy Queriéndote (Alfredo Olivas), Lo Que Importa (DAAZ, Charles Ans y más),
    Plan A, Plan B, Plan C (Tote, Lauta, Ruggero), El Beneficio de la Duda (Grupo Firme).
    40 fotos y 2 videos del cliente (assets/fotos/o = foto completa sobre fondo difuminado)
-   + fotos de relleno de Unsplash (licencia Unsplash) + animaciones del pedido.
+   + animaciones del pedido.
    ===================================================================== */
 window.TDN = (function () {
 
@@ -38,7 +38,7 @@ window.TDN = (function () {
     culpableAnecdota: 0,
     gustosB: ["Tu sonrisa", "Tu forma de ser", "Cada momento contigo", "Cómo me haces sentir"],
     suenos: ["Que siempre seas feliz", "Que nunca olvides lo especial que eres", "Que esta historia viva siempre en nosotras"],
-    mensajeFinal: "Hay personas que llegan para quedarse en el corazón, y tú siempre tendrás un lugar muy especial en el mío. Te amo, Bubu. ❤️"
+    mensajeFinal: "Hay personas que llegan para quedarse en el corazón, y tú siempre tendrás un lugar muy especial en el mío. Te amo, Bubu. 🤎"
   };
   P.anioInicio = 2026;
   P.anios = P.aniosManual || 1;
@@ -52,11 +52,11 @@ window.TDN = (function () {
     perfilB: "assets/fotos/perfil-bubu.webp?v=1",
     perfilPareja: "assets/fotos/perfil-pareja.webp?v=1",
     t0: fo("p23"), t1: fo("p01"), t2: fo("p08"), t3: fo("p19"),
-    t4: fo("p27"), t5: fo("p34"), t6: fo("p35"), t7: fo("st27"),
+    t4: fo("p27"), t5: fo("p34"), t6: fo("p35"), t7: fo("p21"),
     final: fo("p40"),
     puzzle: fo("p26"),
     puzzle2: "",
-    postCreditos: "assets/video/v/corazon.webp?v=1"
+    postCreditos: "assets/video/v/corazon.webp?v=2"
   };
 
   /* 3. AUDIO / VIDEO (cada canción empieza en su clímax) */
@@ -79,7 +79,7 @@ window.TDN = (function () {
     temporadas: [T.entretuyyo.musica, T.juntos.musica, T.nombre.musica, T.todo.musica],
     canciones: [ETY, SJ, NYA, LTT, VQ, LQI, PLAN, BEN],
     musica: "",
-    videoFinal: "assets/video/v/final.mp4?v=1",
+    videoFinal: "assets/video/v/final.mp4?v=2",
     audioRemitente: ""
   };
 
@@ -111,8 +111,8 @@ window.TDN = (function () {
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/o/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
   const cred = (...extra) => [["Protagonizada por", "Bubu"], ...extra, ["Dirección", "Quien te ama"]];
   const dur = (escenas, max) => Math.min(6 + 11 * escenas.length, max || 999);
   const peli = (num, titulo, track, imagen, sinopsis, descripcion, escenas, extra = {}) => ({
@@ -136,15 +136,15 @@ window.TDN = (function () {
         Fv("p37", "y por escribir conmigo", "esta historia tan linda."),
         Fv("p30", "Hay personas que llegan", "para quedarse en el corazón,"),
         Fv("p16", "y tú siempre tendrás un lugar", "muy especial en el mío."),
-        V("teamo", "Te amo, Bubu. ❤️")
+        V("teamo", "Te amo, Bubu. 🤎")
       ], {
         interaccion: {
           tipo: "quiz", titulo: "Trivia: lo que eres para mí",
           pregunta: "Según esta película, ¿qué serás siempre para mí?",
           opciones: ["Parte de mi historia perfecta", "Un recuerdo más", "Es un secreto"], correcta: 0,
-          ok: "¡Eso, Bubu! Siempre serás parte de mi historia perfecta. ❤️"
+          ok: "¡Eso, Bubu! Siempre serás parte de mi historia perfecta. 🤎"
         },
-        recompensa: "Un abrazo guardado para ti, siempre 💖"
+        recompensa: "Un abrazo guardado para ti, siempre 🤎"
       }),
 
     peli(1, "Gracias por Coincidir", T.juntos, fo("p01"),
@@ -153,10 +153,10 @@ window.TDN = (function () {
         V("coincidir", "Gracias por", "coincidir conmigo."),
         Fv("p01", "De todas las personas del mundo,", "la vida me hizo coincidir contigo."),
         Fv("p02", "Contigo hasta una noche cualquiera", "se volvía especial."),
-        Fv("st16", "Gracias por tenderme la mano", "cuando más lo necesitaba."),
+        Fv("p10", "Gracias por tenderme la mano", "cuando más lo necesitaba."),
         Fv("p03", "Tu sonrisa junto a la mía:", "mi foto favorita."),
         Fv("p04", "Gracias por cada plática,", "cada risa y cada abrazo."),
-        Fv("st22", "Hay encuentros que cambian", "el rumbo de una vida."),
+        Fv("p12", "Hay encuentros que cambian", "el rumbo de una vida."),
         Fv("p06", "El mío fue contigo,", "Bubu."),
         V("momento", "Cada momento", "contigo."),
         Fv("p07", "Gracias por coincidir conmigo.", "Siempre lo voy a agradecer.")
@@ -168,10 +168,10 @@ window.TDN = (function () {
         V("nombre", "Tu nombre", "en mi historia."),
         Fv("p08", "Hay nombres que se olvidan", "y nombres que se quedan para siempre."),
         Fv("p10", "El tuyo se quedó", "escrito en mi corazón."),
-        Fv("st11", "Si te escribiera una carta,", "no me alcanzarían las hojas."),
+        Fv("p20", "Si te escribiera una carta,", "no me alcanzarían las hojas."),
         Fv("p11", "Un beso en la mejilla", "y el mundo se detenía."),
         Fv("p12", "Así de bonito era", "estar a tu lado."),
-        Fv("st12", "Cada recuerdo contigo", "lo guardo con cariño."),
+        Fv("p22", "Cada recuerdo contigo", "lo guardo con cariño."),
         Fv("p13", "Tu risa, tu mirada,", "tu forma de ser."),
         V("version", "Sacaste la mejor", "versión de mí."),
         Fv("p17", "Gracias por enseñarme", "a quererme más.")
@@ -183,12 +183,12 @@ window.TDN = (function () {
         V("todo", "Lo tienes", "todo."),
         Fv("p19", "Tu ternura", "y tu forma de hacerme reír."),
         Fv("p20", "Tu sonrisa", "ilumina cualquier lugar."),
-        Fv("st18", "Brillas,", "aunque no te des cuenta."),
+        Fv("p26", "Brillas,", "aunque no te des cuenta."),
         Fv("p21", "Contigo aprendí", "lo bonito de lo sencillo."),
         Fv("p22", "Tus ojos,", "mi lugar favorito."),
         V("sonrisa", "Tu sonrisa", "es mi lugar favorito."),
         Fv("p24", "Nunca dejes", "de ser tú."),
-        Fv("st21", "Tienes una luz", "que nadie puede apagar."),
+        Fv("p29", "Tienes una luz", "que nadie puede apagar."),
         Fv("p25", "Eres increíble,", "Bubu. No lo olvides nunca.")
       ], {
         interaccion: {
@@ -196,7 +196,7 @@ window.TDN = (function () {
           pregunta: "Escribe la palabra secreta: siempre serás parte de mi historia…",
           placeholder: "Escribe la palabra", respuestas: ["perfecta", "mi historia perfecta", "historia perfecta"],
           pista: "Está en la primera película.",
-          ok: "¡Perfecta! Así fue y así será siempre en mi corazón. ❤️"
+          ok: "¡Perfecta! Así fue y así será siempre en mi corazón. 🤎"
         },
         recompensa: "Una tarde de café y pláticas, sin prisa ☕"
       }),
@@ -207,12 +207,12 @@ window.TDN = (function () {
         V("voy", "Voy queriéndote", "cada día más."),
         Fv("p27", "Entre luces de colores,", "solo te veía a ti."),
         Fv("p28", "Así, sin darme cuenta,", "te fuiste quedando."),
-        Fv("st17", "Brindo por ti", "y por todo lo que vivimos."),
+        Fv("p36", "Brindo por ti", "y por todo lo que vivimos."),
         Fv("p29", "Poquito a poco", "fuiste mi lugar favorito."),
         V("vid-beso", "Un beso tuyo", "y todo estaba bien."),
         Fv("p31", "Tus besos,", "mi debilidad."),
         Fv("p32", "Contigo cualquier noche", "valía la pena."),
-        Fv("st20", "Rosas para ti,", "que tanto te las mereces."),
+        Fv("p38", "Rosas para ti,", "que tanto te las mereces."),
         Fv("p33", "Te quise, te quiero", "y te voy a querer siempre.")
       ], { recompensa: "Un ramo de flores, para ti 🌹" }),
 
@@ -224,11 +224,11 @@ window.TDN = (function () {
         V("independencia", "Hace un año…", "y vamos por nuestro 2.º día de independencia."),
         Fv("p09", "Ya sabía el destino", "que aquí quedarías, jajaja."),
         V("navidad", "Luces de diciembre", "a tu lado."),
-        Fv("st06", "Cenas, risas", "y pláticas que no se olvidan."),
+        Fv("p39", "Cenas, risas", "y pláticas que no se olvidan."),
         Fv("p15", "Un cumpleaños", "lleno de magia."),
         V("magia", "Un cumpleaños", "lleno de magia."),
-        Fv("st35", "Cada vela,", "un deseo para ti."),
-        Fv("st19", "Lo que importa", "es lo que se vive con el corazón.")
+        Fv("p40", "Cada vela,", "un deseo para ti."),
+        Fv("p01", "Lo que importa", "es lo que se vive con el corazón.")
       ], { recompensa: "Un pastel para celebrarte 🎂" }),
 
     peli(6, "Noches Frente al Mar", T.plan, fo("p35"),
@@ -239,25 +239,25 @@ window.TDN = (function () {
         Fv("p36", "Un beso bajo la noche", "que todavía recuerdo."),
         V("vid-noche", "Así se sentía", "estar contigo."),
         Fv("p38", "Tu sonrisa", "brillaba más que el puerto."),
-        Fv("st01", "Hay noches", "que se quedan para siempre."),
-        Fv("st15", "Mirar el agua contigo", "era mi forma de estar en paz."),
-        Fv("st13", "Una luz encendida", "por todo lo que vivimos."),
+        Fv("p03", "Hay noches", "que se quedan para siempre."),
+        Fv("p04", "Mirar el agua contigo", "era mi forma de estar en paz."),
+        Fv("p05", "Una luz encendida", "por todo lo que vivimos."),
         V("plan", "Plan A, plan B,", "plan C… siempre tú."),
-        Fv("st29", "Bajo las estrellas,", "siempre pensaré en ti.")
+        Fv("p07", "Bajo las estrellas,", "siempre pensaré en ti.")
       ], { recompensa: "Una noche viendo las estrellas 🌙" }),
 
-    peli(7, "Gracias", T.beneficio, fo("st27"),
+    peli(7, "Gracias", T.beneficio, fo("p21"),
       "Todo lo que te agradezco, Bubu: lo grande, lo pequeño y lo de todos los días.",
       "Todo lo que quiero agradecerte.", [
         V("gracias", "Gracias", "por llegar a mi vida."),
-        Fv("st02", "Gracias por tomar mi mano", "y enseñarme a confiar."),
-        Fv("st09", "Gracias por cada café,", "cada plática y cada consejo."),
-        Fv("st05", "Gracias por escucharme", "y quererme como soy."),
+        Fv("p08", "Gracias por tomar mi mano", "y enseñarme a confiar."),
+        Fv("p11", "Gracias por cada café,", "cada plática y cada consejo."),
+        Fv("p16", "Gracias por escucharme", "y quererme como soy."),
         V("beneficio", "Cada momento", "valió la pena."),
-        Fv("st10", "Gracias por los detalles", "que nadie más veía."),
-        Fv("st27", "Gracias por llenar mis días", "de luz."),
-        Fv("st03", "Gracias por cada sonrisa", "que me regalaste."),
-        Fv("st34", "Gracias por escribir conmigo", "esta historia tan linda."),
+        Fv("p17", "Gracias por los detalles", "que nadie más veía."),
+        Fv("p18", "Gracias por llenar mis días", "de luz."),
+        Fv("p19", "Gracias por cada sonrisa", "que me regalaste."),
+        Fv("p21", "Gracias por escribir conmigo", "esta historia tan linda."),
         V("corazon", "Siempre tendrás un lugar especial", "en mi corazón.")
       ], {
         interaccion: {
@@ -266,7 +266,7 @@ window.TDN = (function () {
             "Lograste sacar la mejor versión de mí,",
             "despertaste sentimientos que creí no volver a sentir,",
             "escribimos juntas una historia tan linda",
-            "y siempre tendrás un lugar muy especial en mi corazón. ❤️"
+            "y siempre tendrás un lugar muy especial en mi corazón. 🤎"
           ],
           ok: "¡Historia completa! Así lo siento, Bubu."
         },
@@ -276,65 +276,65 @@ window.TDN = (function () {
     /* =================== SERIES =================== */
     {
       num: 8, tipo: "serie", titulo: "Lo Que Despertaste", anio: 2026, clasificacion: "TP",
-      imagen: fo("st26"), ...T.entretuyyo2, top10: false,
+      imagen: fo("p20"), ...T.entretuyyo2, top10: false,
       sinopsis: "La mejor versión de mí, tu sonrisa y lo que fuimos entre tú y yo, en tres episodios.",
       creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [ETY, LTT, NYA].join(" · ")]),
       episodios: [
         ep("La Mejor Versión de Mí", T.entretuyyo2, "Lo que despertaste en mí.", [
           V("version", "Sacaste la mejor", "versión de mí."),
-          Fv("st26", "Llegaste cuando creí", "que ya no volvería a sentir así."),
-          Fv("st24", "Contigo volví a creer", "en lo bonito."),
-          Fv("st25", "Me enseñaste a seguir adelante", "con el corazón abierto."),
-          Fv("st14", "Lo que despertaste en mí", "no se va a apagar."),
+          Fv("p23", "Llegaste cuando creí", "que ya no volvería a sentir así."),
+          Fv("p25", "Contigo volví a creer", "en lo bonito."),
+          Fv("p27", "Me enseñaste a seguir adelante", "con el corazón abierto."),
+          Fv("p28", "Lo que despertaste en mí", "no se va a apagar."),
           V("sentir", "Despertaste lo que creí", "no volver a sentir.")
         ], "Una playlist con nuestras canciones 🎧"),
         ep("Tu Sonrisa", T.todo2, "Todo lo que admiro de ti.", [
           V("risas", "Contigo me reí", "como con nadie."),
-          Fv("st28", "Tu alegría", "era contagiosa."),
-          Fv("st31", "Tu calma", "era mi lugar seguro."),
-          Fv("st23", "Contigo cualquier calle", "era un paseo bonito."),
-          Fv("st07", "Tu luz", "siempre me acompaña."),
+          Fv("p30", "Tu alegría", "era contagiosa."),
+          Fv("p32", "Tu calma", "era mi lugar seguro."),
+          Fv("p35", "Contigo cualquier calle", "era un paseo bonito."),
+          Fv("p37", "Tu luz", "siempre me acompaña."),
           V("beso", "Y tus besos,", "mi lugar favorito.")
         ], "Una tarde de risas, tú eliges el plan 😄"),
         ep("Entre Tú y Yo", T.nombre2, "Lo que fuimos tú y yo.", [
           V("entretuyyo", "Entre tú", "y yo."),
-          Fv("st32", "Lo nuestro fue", "un camino bonito."),
-          Fv("st33", "Un camino que recorrimos", "juntas."),
-          Fv("st04", "Entre flores", "y días de sol."),
-          Fv("st08", "Bajo el mismo cielo,", "siempre."),
+          Fv("p09", "Lo nuestro fue", "un camino bonito."),
+          Fv("p15", "Un camino que recorrimos", "juntas."),
+          Fv("p34", "Entre risas", "y días bonitos."),
+          Fv("p14", "Bajo el mismo cielo,", "siempre."),
           V("noches", "Nuestras noches", "favoritas.")
         ], "Una noche de película, tú eliges 🍿")
       ]
     },
     {
       num: 9, tipo: "serie", titulo: "Siempre en Mi Corazón", anio: 2026, clasificacion: "TP",
-      imagen: fo("st36"), ...T.juntos2, top10: false,
+      imagen: fo("p39"), ...T.juntos2, top10: false,
       sinopsis: "Cada momento, lo que aprendí contigo y el lugar que siempre tendrás en mí. El último capítulo antes del final.",
       creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [SJ, LQI, BEN].join(" · ")]),
       episodios: [
         ep("Cada Momento", T.juntos2, "Todo lo que vivimos.", [
           V("momento", "Cada momento", "contigo."),
-          Fv("st30", "Cada momento contigo", "fue un regalo."),
-          Fv("st36", "Los guardo todos", "con cariño."),
+          Fv("p02", "Cada momento contigo", "fue un regalo."),
+          Fv("p06", "Los guardo todos", "con cariño."),
           Fv("p14", "Tu sonrisa junto a la mía,", "nuestro mejor recuerdo."),
-          Fv("st37", "Y cuando miro atrás,", "sonrío."),
+          Fv("p10", "Y cuando miro atrás,", "sonrío."),
           V("beneficio", "Cada momento", "valió la pena.")
         ], "Un álbum con nuestras fotos 📸"),
         ep("Lo Que Aprendí Contigo", T.importa2, "Lo que me llevo de ti.", [
           V("sonrisa", "Tu sonrisa", "es mi lugar favorito."),
-          Fv("st38", "Aprendí a ser valiente", "y a amar sin miedo."),
-          Fv("st39", "Aprendí que el amor", "también es gratitud."),
-          Fv("st40", "Aprendí a disfrutar", "cada instante."),
-          Fv("st41", "Y aprendí que hay personas", "que llegan para quedarse en el corazón."),
+          Fv("p12", "Aprendí a ser valiente", "y a amar sin miedo."),
+          Fv("p13", "Aprendí que el amor", "también es gratitud."),
+          Fv("p20", "Aprendí a disfrutar", "cada instante."),
+          Fv("p22", "Y aprendí que hay personas", "que llegan para quedarse en el corazón."),
           V("voy", "Te quise", "cada día más.")
         ], "Un abrazo largo, de los que curan 🤗"),
         ep("Siempre en Mi Corazón", T.beneficio2, "El final de esta serie y lo que siempre será.", [
           Fv("p40", "Aunque hoy no estemos juntas,", "siempre serás parte de mi historia perfecta."),
-          Fv("st42", "Hay personas que llegan", "para quedarse en el corazón,"),
-          Fv("st43", "y tú siempre tendrás un lugar", "muy especial en el mío."),
+          Fv("p24", "Hay personas que llegan", "para quedarse en el corazón,"),
+          Fv("p26", "y tú siempre tendrás un lugar", "muy especial en el mío."),
           V("corazon", "Siempre tendrás un lugar especial", "en mi corazón."),
-          V("teamo", "Te amo,", "Bubu. ❤️"),
-          V("final", "Siempre serás parte de mi historia…", "Ahora te toca a ti: ve a El Final. ❤️")
+          V("teamo", "Te amo,", "Bubu. 🤎"),
+          V("final", "Siempre serás parte de mi historia…", "Ahora te toca a ti: ve a El Final. 🤎")
         ], "Ya puedes ver: EL FINAL 🔴")
       ]
     }
@@ -391,8 +391,7 @@ Quien te ama`
     ["Efectos especiales", "Tu sonrisa"],
     ["Iluminación", "Tu mirada"],
     ["Dobles de riesgo", "Ninguno. Todo lo que sentimos fue real."],
-    ["Fotos adicionales", "Unsplash"],
-    ["Agradecimientos especiales", "A ti, Bubu, por coincidir conmigo."],
+        ["Agradecimientos especiales", "A ti, Bubu, por coincidir conmigo."],
     ["", "Ningún corazón fue dañado durante la filmación de estas películas y series."],
     ["", `© ${new Date().getFullYear()} Para Bubu. Todos los derechos reservados (para nosotras).`]
   ];
@@ -403,7 +402,7 @@ Quien te ama`
     texto: "Bubu… aunque hoy no estemos juntas, siempre serás parte de mi historia perfecta.",
     anuncio: "Un lugar especial",
     subtitulo: "Hay personas que llegan para quedarse en el corazón.",
-    sorpresa: "Te amo, Bubu. ❤️"
+    sorpresa: "Te amo, Bubu. 🤎"
   };
 
   // Paquete de $149: los 3 juegos van como retos (Trivia, Código secreto, Ordena); sin arcade
