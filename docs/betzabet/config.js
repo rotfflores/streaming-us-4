@@ -42,8 +42,8 @@ window.TDN = (function () {
   const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
   const F = {
     hero: "assets/fotos/hero.webp?v=2",
-    perfilB: fo("perfil-antonio"),
-    perfilPareja: fo("perfil-pareja"),
+    perfilB: "assets/fotos/perfil-antonio.webp?v=2",
+    perfilPareja: "assets/fotos/perfil-pareja.webp?v=2",
     t0: fo("p25"), t1: fo("p23"), t2: fo("p09"), t3: fo("p41"),
     t4: fo("p07"), t5: fo("p14"), t6: fo("p08"), t7: fo("p06"),
     final: fo("p40"),
