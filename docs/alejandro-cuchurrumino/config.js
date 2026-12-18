@@ -1,8 +1,8 @@
 window.TDN={
   "pareja": {
-    "nombreA": "Para ti",
+    "nombreA": "Tu amor",
     "nombreB": "Alejandro",
-    "nombreCompletoA": "Con todo mi cariño",
+    "nombreCompletoA": "Con todo mi amor",
     "nombreCompletoB": "Alejandro",
     "apodos": [
       "Mi cuchurrumino",
@@ -14,12 +14,12 @@ window.TDN={
     "aniosManual": 0,
     "fechaCodigo": "",
     "ciudad": "",
-    "primeraCita": "",
+    "primeraCita": "Aquella noche en tu carro, cuando me pediste ser tu novia.",
     "cancion": "Mi Persona Favorita",
     "artista": "Río Roma",
     "viajes": [],
     "dificiles": [],
-    "anecdota": "",
+    "anecdota": "Me burlé de tu siembra sin saber que era tuya. También recuerdo cuando te enseñé a hacer origami.",
     "culpableAnecdota": 2,
     "gustosB": [
       "Amor",
@@ -29,28 +29,28 @@ window.TDN={
       "Felicidad"
     ],
     "suenos": [
-      "Compartir nuevos momentos",
-      "Cuidar lo que sentimos",
-      "Acompañarnos en nuestras metas"
+      "Pasar el resto de mis días contigo",
+      "Amarte, cuidarte, protegerte y apoyarte",
+      "Seguir dando lo mejor de mí por nosotros"
     ],
-    "mensajeFinal": "Mi cuchurrumino, este regalo es una forma de decirte cuánto me importas. Quiero regalarte tiempo, atención y mucho cariño."
+    "mensajeFinal": "Recuerdo el primer día que te vi… Recuerdo que estabas demasiado guapo, como hasta la fecha, con una sonrisa espectacular, una voz varonil y una extraña forma de ser. Recuerdo aquella noche en la que por primera vez cruzamos palabras, sonreímos un poco y nos fuimos conociendo poco a poco. Esa noche, en tu carro, me pediste ser tu novia. ¡Qué momento tan espectacular!\n\nRecuerdo que siempre reíamos por la mínima cosa: cuando por accidente me burlé de tu siembra sin saber que era tuya, cuando te enseñé a hacer origami, cuando nació nuestro hijo… ¡Qué momentos tan maravillosos tengo de ti!\n\nSé que hemos tenido momentos desagradables, también momentos increíbles. No soy una mujer perfecta, pero ¿sabes una cosa? Aun con nuestras pequeñas y grandes diferencias, he cambiado, he dado lo mejor de mí. Aprendí a amar a alguien, aprendí a dar todo por alguien.\n\nTe amo. Quiero que sepas que, aun con todo lo que hemos pasado, quiero estar contigo. Amo todo de ti. Quiero pasar el resto de mis días amándote, cuidando de ti, protegiéndote y apoyándote.\n\nTe amo, mi vida. Eres el hombre más maravilloso del universo y jamás te cambiaría por nada ni nadie. Si tú me permites estar contigo, lo estaré siempre. Soy tu fan número uno. Estoy inmensamente orgullosa de ti, vida mía."
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
-    "perfilB": "assets/fotos/foto-13.webp",
-    "perfilPareja": "assets/fotos/foto-02.webp",
-    "t0": "assets/ambiente/lago.webp",
-    "t1": "assets/ambiente/bosque.webp",
-    "t2": "assets/ambiente/montanas.webp",
-    "t3": "assets/ambiente/estrellas.webp",
-    "t4": "assets/ambiente/cascada.webp",
-    "t5": "assets/ambiente/cumbre.webp",
-    "t6": "assets/ambiente/mar.webp",
-    "t7": "assets/ambiente/camino.webp",
-    "final": "assets/fotos/foto-14.webp",
-    "puzzle": "assets/fotos/foto-02.webp",
-    "puzzle2": "assets/fotos/foto-22.webp",
-    "postCreditos": "assets/fotos/foto-19.webp"
+    "perfilB": "assets/fotos/cliente-04.webp",
+    "perfilPareja": "assets/fotos/cliente-07.webp",
+    "t0": "assets/fotos/cliente-04.webp",
+    "t1": "assets/fotos/cliente-03.webp",
+    "t2": "assets/fotos/cliente-02.webp",
+    "t3": "assets/fotos/cliente-05.webp",
+    "t4": "assets/fotos/cliente-07.webp",
+    "t5": "assets/fotos/cliente-06.webp",
+    "t6": "assets/fotos/cliente-01.webp",
+    "t7": "assets/fotos/cliente-04.webp",
+    "final": "assets/fotos/cliente-05.webp",
+    "puzzle": "assets/fotos/cliente-07.webp",
+    "puzzle2": "assets/fotos/cliente-05.webp",
+    "postCreditos": "assets/fotos/cliente-01.webp"
   },
   "media": {
     "intro": "assets/audio/intro.mp3",
@@ -89,35 +89,39 @@ window.TDN={
     "clasificacion": "TP",
     "clasificacionTexto": "Un regalo para Alejandro",
     "heroTag": "UN ORIGINAL SOLO PARA ALEJANDRO",
-    "heroTop": "Cariño · Gratitud · Lo que viene",
-    "sinopsis": "Alejandro, hay muchas formas de decirte cuánto me importas. Estas cuatro películas y una serie guardan palabras de cariño, agradecimiento y sueños que me ilusiona compartir contigo.",
+    "heroTop": "Nuestra historia · Nuestro hijo · Siempre contigo",
+    "sinopsis": "Mi cuchurrumino: desde aquella noche en tu carro hasta el nacimiento de nuestro hijo, guardo momentos maravillosos contigo. Esta es nuestra historia, mi amor y el orgullo inmenso que siento por ti.",
     "generos": [
-      "Romance",
-      "Dedicatoria",
-      "Para ti"
+      "Nuestra historia",
+      "Familia",
+      "Amor"
     ],
-    "filaRecomendada": "Cada palabra es para ti"
+    "filaRecomendada": "Recuerdo el primer día que te vi"
   },
   "temporadas": [
     {
       "num": 0,
       "tipo": "pelicula",
-      "titulo": "Mi persona favorita",
+      "titulo": "Aquella noche en tu carro",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/ambiente/lago.webp",
+      "imagen": "assets/fotos/cliente-04.webp",
       "musica": "assets/audio/mi-persona-favorita-climax.mp3",
       "cancion": "Mi Persona Favorita — Río Roma",
       "top10": true,
-      "sinopsis": "Hay personas que vuelven especial lo sencillo. Esta dedicatoria tiene tu nombre.",
+      "sinopsis": "La primera conversación, tu sonrisa y la noche en que me pediste ser tu novia.",
       "creditos": [
         [
           "Para",
           "Alejandro"
         ],
         [
-          "Con cariño",
+          "Con todo mi amor",
           "Mi cuchurrumino"
+        ],
+        [
+          "Nuestra historia",
+          "Aquella noche en tu carro"
         ],
         [
           "Banda sonora",
@@ -126,94 +130,91 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Mi persona favorita",
-          "descripcion": "Hay personas que vuelven especial lo sencillo. Esta dedicatoria tiene tu nombre.",
+          "titulo": "Aquella noche en tu carro",
+          "descripcion": "La primera conversación, tu sonrisa y la noche en que me pediste ser tu novia.",
           "duracion": 95,
           "musica": "assets/audio/mi-persona-favorita-climax.mp3",
           "cancion": "Mi Persona Favorita — Río Roma",
           "escenas": [
             {
-              "img": "assets/ambiente/lago.webp",
+              "img": "assets/fotos/cliente-04.webp",
               "texto": [
-                "Alejandro, mi cuchurrumino.",
-                "Quería regalarte un momento que fuera solo tuyo."
+                "Recuerdo el primer día que te vi…",
+                "Estabas demasiado guapo, como hasta la fecha."
               ]
             },
             {
               "img": "assets/ambiente/bosque.webp",
               "texto": [
-                "Hay nombres que se dicen con una sonrisa.",
-                "El tuyo es uno de ellos para mí."
-              ]
-            },
-            {
-              "img": "assets/ambiente/montanas.webp",
-              "texto": [
-                "Me gusta poder dedicarte estas palabras.",
-                "Decirte que tienes un lugar muy bonito en mi corazón."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
-                "A veces una canción encuentra la manera",
-                "de acercarnos a lo que sentimos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
-                "Por eso aquí está Mi Persona Favorita.",
-                "Para acompañar lo que quiero decirte."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cumbre.webp",
-              "texto": [
-                "Deseo que te sientas querido,",
-                "con la calma de saber que me importas."
+                "Tu sonrisa era espectacular.",
+                "Tu voz varonil y tu forma de ser llamaron mi atención."
               ]
             },
             {
               "img": "assets/ambiente/mar.webp",
               "texto": [
-                "Este regalo lleva un apodo muy especial:",
-                "Mi cuchurrumino."
+                "Recuerdo aquella noche",
+                "en la que por primera vez cruzamos palabras."
               ]
             },
             {
-              "img": "assets/ambiente/camino.webp",
+              "img": "assets/ambiente/estrellas.webp",
               "texto": [
-                "Y detrás de ese apodo hay mucho cariño.",
-                "Todo este momento es para ti."
+                "Sonreímos un poco.",
+                "Nos fuimos conociendo poco a poco."
+              ]
+            },
+            {
+              "img": "assets/ambiente/amanecer.webp",
+              "texto": [
+                "Esa noche, en tu carro,",
+                "me pediste ser tu novia."
+              ]
+            },
+            {
+              "img": "assets/ambiente/flores.webp",
+              "texto": [
+                "¡Qué momento tan espectacular!",
+                "Lo guardo entre mis recuerdos más bonitos."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cumbre.webp",
+              "texto": [
+                "Mi cuchurrumino, al pensar en nuestro comienzo,",
+                "vuelvo a sonreír por ti."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-04.webp"
         }
       ]
     },
     {
       "num": 1,
       "tipo": "pelicula",
-      "titulo": "Gracias por ser tú",
+      "titulo": "La siembra y el origami",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/ambiente/montanas.webp",
+      "imagen": "assets/fotos/cliente-03.webp",
       "musica": "assets/audio/ay-vamos-climax.mp3",
       "cancion": "Ay Vamos — J. Balvin",
       "top10": false,
-      "sinopsis": "Una pausa para agradecer tu presencia y valorar lo que te hace único.",
+      "sinopsis": "Las risas por cualquier cosa y esos pequeños recuerdos que se volvieron nuestros.",
       "creditos": [
         [
           "Para",
           "Alejandro"
         ],
         [
-          "Con cariño",
+          "Con todo mi amor",
           "Mi cuchurrumino"
+        ],
+        [
+          "Nuestra historia",
+          "La siembra y el origami"
         ],
         [
           "Banda sonora",
@@ -222,94 +223,92 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Gracias por ser tú",
-          "descripcion": "Una pausa para agradecer tu presencia y valorar lo que te hace único.",
+          "titulo": "La siembra y el origami",
+          "descripcion": "Las risas por cualquier cosa y esos pequeños recuerdos que se volvieron nuestros.",
           "duracion": 95,
           "musica": "assets/audio/ay-vamos-climax.mp3",
           "cancion": "Ay Vamos — J. Balvin",
           "escenas": [
             {
+              "img": "assets/fotos/cliente-03.webp",
+              "texto": [
+                "Recuerdo que siempre reíamos",
+                "por la mínima cosa."
+              ]
+            },
+            {
+              "img": "assets/ambiente/mar.webp",
+              "texto": [
+                "Como aquella vez que, por accidente,",
+                "me burlé de tu siembra sin saber que era tuya."
+              ]
+            },
+            {
               "img": "assets/ambiente/estrellas.webp",
               "texto": [
-                "Gracias, Alejandro.",
-                "Hoy quiero darle espacio a esa palabra."
+                "Qué cosas tan pequeñas",
+                "se quedan tan grandes en el corazón."
               ]
             },
             {
-              "img": "assets/ambiente/cascada.webp",
+              "video": "assets/video/personal-02.mp4",
+              "poster": "assets/video/personal-02-poster.webp",
               "texto": [
-                "Quiero aprender a conocerte con atención.",
-                "Escuchar tus ideas, tus alegrías y tus ilusiones."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cumbre.webp",
-              "texto": [
-                "Me importa lo que piensas.",
-                "Me importa cómo te sientes."
-              ]
-            },
-            {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
-              "texto": [
-                "Deseo que puedas ser tú a mi lado.",
-                "Con confianza para hablar y libertad para soñar."
-              ]
-            },
-            {
-              "img": "assets/ambiente/camino.webp",
-              "texto": [
-                "Quiero apreciar los detalles sencillos.",
-                "Una conversación tranquila, una sonrisa, tu compañía."
+                "También recuerdo cuando",
+                "te enseñé a hacer origami."
               ]
             },
             {
               "img": "assets/ambiente/flores.webp",
               "texto": [
-                "Que el cariño también se note en el respeto.",
-                "En darte tiempo y escucharte de verdad."
+                "Un papel, un momento compartido,",
+                "otro recuerdo que hoy me hace sonreír."
               ]
             },
             {
-              "img": "assets/ambiente/desierto.webp",
+              "img": "assets/ambiente/cumbre.webp",
               "texto": [
-                "Hay mucho valor en compartir lo cotidiano.",
-                "Y muchas maneras de hacerlo bonito."
+                "Me gusta volver a esas pequeñas cosas.",
+                "Son parte de lo maravilloso que tengo de ti."
               ]
             },
             {
-              "img": "assets/ambiente/amanecer.webp",
+              "img": "assets/ambiente/lago.webp",
               "texto": [
-                "Gracias por ocupar este lugar en mi vida.",
-                "Mi cuchurrumino, te dedico estas palabras."
+                "Entre risas y detalles sencillos,",
+                "fuimos escribiendo nuestra historia."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-03.webp"
         }
       ]
     },
     {
       "num": 2,
       "tipo": "pelicula",
-      "titulo": "Con mucho cariño",
+      "titulo": "Cuando nació nuestro hijo",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/ambiente/cascada.webp",
+      "imagen": "assets/fotos/cliente-02.webp",
       "musica": "assets/audio/como-un-tatoo-climax.mp3",
       "cancion": "Como un Tatoo — Jorge Cea",
       "top10": false,
-      "sinopsis": "El amor también vive en la atención, en los detalles y en las ganas de cuidar.",
+      "sinopsis": "Un recuerdo inmenso en nuestra historia: el nacimiento de nuestro hijo.",
       "creditos": [
         [
           "Para",
           "Alejandro"
         ],
         [
-          "Con cariño",
+          "Con todo mi amor",
           "Mi cuchurrumino"
+        ],
+        [
+          "Nuestra historia",
+          "Cuando nació nuestro hijo"
         ],
         [
           "Banda sonora",
@@ -318,94 +317,91 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Con mucho cariño",
-          "descripcion": "El amor también vive en la atención, en los detalles y en las ganas de cuidar.",
+          "titulo": "Cuando nació nuestro hijo",
+          "descripcion": "Un recuerdo inmenso en nuestra historia: el nacimiento de nuestro hijo.",
           "duracion": 95,
           "musica": "assets/audio/como-un-tatoo-climax.mp3",
           "cancion": "Como un Tatoo — Jorge Cea",
           "escenas": [
             {
-              "img": "assets/ambiente/mar.webp",
+              "img": "assets/fotos/cliente-02.webp",
               "texto": [
-                "Quiero encontrar maneras de cuidarte.",
-                "Pequeños detalles que te hagan sonreír."
+                "Y recuerdo cuando nació nuestro hijo…",
+                "Uno de esos momentos que llevo muy dentro."
               ]
             },
             {
-              "img": "assets/ambiente/camino.webp",
+              "img": "assets/ambiente/estrellas.webp",
               "texto": [
-                "Tener tiempo para escucharnos.",
-                "Hacer espacio para lo que nos importa."
-              ]
-            },
-            {
-              "img": "assets/ambiente/flores.webp",
-              "texto": [
-                "Deseo que mis palabras tengan compañía:",
-                "la atención, el respeto y los hechos."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
-                "Que podamos compartir lo que nos ilusiona.",
-                "Y hablar con calma de lo que necesitamos."
+                "Miro esta fotografía",
+                "y pienso en todo lo que significa para nosotros."
               ]
             },
             {
               "img": "assets/ambiente/amanecer.webp",
               "texto": [
-                "Quiero celebrar tus pasos.",
-                "Acompañar tus metas sin marcarte el camino."
+                "Nuestra historia también tiene ese capítulo.",
+                "Nuestro hijo, nuestra familia, tanto por amar."
               ]
             },
             {
-              "img": "assets/ambiente/nubes.webp",
+              "img": "assets/ambiente/flores.webp",
               "texto": [
-                "Que el cariño tenga paciencia.",
-                "Y que la ternura encuentre su momento."
+                "¡Qué momentos tan maravillosos tengo de ti!",
+                "Hay recuerdos que las palabras apenas alcanzan."
+              ]
+            },
+            {
+              "img": "assets/ambiente/cumbre.webp",
+              "texto": [
+                "Quiero cuidar lo que hemos construido.",
+                "Dar lo mejor de mí por quienes amo."
               ]
             },
             {
               "img": "assets/ambiente/lago.webp",
               "texto": [
-                "Este regalo es un detalle sencillo",
-                "para decirte algo que siento muy dentro."
+                "Quiero acompañarte y apoyarte,",
+                "seguir compartiendo la vida contigo."
               ]
             },
             {
               "img": "assets/ambiente/bosque.webp",
               "texto": [
-                "Alejandro, me importas mucho.",
-                "Y quiero que puedas recordarlo al volver aquí."
+                "Mi vida, gracias por ser parte",
+                "de un recuerdo tan grande en mi corazón."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-02.webp"
         }
       ]
     },
     {
       "num": 3,
       "tipo": "pelicula",
-      "titulo": "Horizontes contigo",
+      "titulo": "Soy tu fan número uno",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/ambiente/mar.webp",
+      "imagen": "assets/fotos/cliente-05.webp",
       "musica": "assets/audio/adan-y-eva-climax.mp3",
       "cancion": "Adán y Eva — Paulo Londra",
       "top10": false,
-      "sinopsis": "Planes por imaginar y metas que merecen compañía, a nuestro propio ritmo.",
+      "sinopsis": "Te admiro, te amo y estoy inmensamente orgullosa de ti, vida mía.",
       "creditos": [
         [
           "Para",
           "Alejandro"
         ],
         [
-          "Con cariño",
+          "Con todo mi amor",
           "Mi cuchurrumino"
+        ],
+        [
+          "Nuestra historia",
+          "Soy tu fan número uno"
         ],
         [
           "Banda sonora",
@@ -414,86 +410,79 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Horizontes contigo",
-          "descripcion": "Planes por imaginar y metas que merecen compañía, a nuestro propio ritmo.",
+          "titulo": "Soy tu fan número uno",
+          "descripcion": "Te admiro, te amo y estoy inmensamente orgullosa de ti, vida mía.",
           "duracion": 95,
           "musica": "assets/audio/adan-y-eva-climax.mp3",
           "cancion": "Adán y Eva — Paulo Londra",
           "escenas": [
             {
-              "img": "assets/ambiente/desierto.webp",
+              "img": "assets/fotos/cliente-05.webp",
               "texto": [
-                "Me ilusiona pensar en lo que viene.",
-                "En todo lo bonito que queda por compartir."
+                "Eres el hombre más maravilloso",
+                "del universo para mí."
               ]
             },
             {
               "img": "assets/ambiente/amanecer.webp",
               "texto": [
-                "No hace falta tener un mapa completo.",
-                "Podemos hablar de lo que soñamos."
+                "Amo todo de ti.",
+                "Y quiero que hoy lo sientas en estas palabras."
               ]
             },
             {
-              "img": "assets/ambiente/nubes.webp",
+              "img": "assets/ambiente/flores.webp",
               "texto": [
-                "Quizá una tarde tranquila o un paseo.",
-                "Quizá descubrir juntos un lugar nuevo."
+                "Jamás te cambiaría",
+                "por nada ni nadie."
               ]
             },
             {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
+              "img": "assets/ambiente/cumbre.webp",
               "texto": [
-                "Son posibilidades por imaginar.",
-                "Lo bonito será elegirlas entre los dos."
+                "Soy tu fan número uno.",
+                "Estoy inmensamente orgullosa de ti, vida mía."
+              ]
+            },
+            {
+              "img": "assets/ambiente/lago.webp",
+              "texto": [
+                "Quiero estar para apoyarte.",
+                "Para cuidar de ti y celebrar tus pasos."
               ]
             },
             {
               "img": "assets/ambiente/bosque.webp",
               "texto": [
-                "Quiero que tus metas tengan espacio.",
-                "Que podamos apoyarnos para crecer."
+                "Tu vida y tus sueños me importan.",
+                "Me ilusiona seguir caminando contigo."
               ]
             },
             {
-              "img": "assets/ambiente/montanas.webp",
+              "img": "assets/ambiente/mar.webp",
               "texto": [
-                "Que haya tiempo para reír y descansar.",
-                "Para disfrutar también de los días sencillos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/estrellas.webp",
-              "texto": [
-                "Estos paisajes son horizontes abiertos.",
-                "Invitaciones a soñar con lo que nos ilusiona."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
-                "Mi cuchurrumino, me gusta esa idea:",
-                "seguir encontrando cosas bonitas para compartir."
+                "Te amo, mi cuchurrumino.",
+                "Qué bonito poder decirte cuánto te admiro."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-05.webp"
         }
       ]
     },
     {
       "num": 4,
       "tipo": "serie",
-      "titulo": "Pequeñas formas de quererte",
+      "titulo": "Aun con todo, te elijo",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/ambiente/flores.webp",
+      "imagen": "assets/fotos/cliente-07.webp",
       "musica": "assets/audio/mi-persona-favorita-climax.mp3",
       "cancion": "Mi Persona Favorita — Río Roma",
       "top10": false,
-      "sinopsis": "Tres episodios sobre el tiempo compartido, el cuidado y los sueños por venir.",
+      "sinopsis": "Tres episodios sobre lo maravilloso de nosotros, lo que he aprendido y mi deseo de compartir la vida contigo.",
       "creditos": [
         [
           "Para",
@@ -510,233 +499,238 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Tiempo para nosotros",
-          "descripcion": "Primer episodio: los detalles sencillos también merecen su propia canción.",
+          "titulo": "Lo maravilloso de nosotros",
+          "descripcion": "Primer episodio: las risas y los momentos increíbles que guardo contigo.",
           "duracion": 95,
           "musica": "assets/audio/mi-persona-favorita-climax.mp3",
           "cancion": "Mi Persona Favorita — Río Roma",
           "escenas": [
             {
+              "img": "assets/fotos/cliente-07.webp",
+              "texto": [
+                "Nuestra historia tiene muchas sonrisas.",
+                "Siempre reíamos por la mínima cosa."
+              ]
+            },
+            {
+              "img": "assets/ambiente/flores.webp",
+              "texto": [
+                "Pienso en lo bonito que hemos compartido.",
+                "En esos momentos increíbles que llevo conmigo."
+              ]
+            },
+            {
+              "video": "assets/video/personal-01.mp4",
+              "poster": "assets/video/personal-01-poster.webp",
+              "texto": [
+                "Una mirada, una sonrisa, estar cerquita.",
+                "Hay recuerdos que dicen tanto sin hablar."
+              ]
+            },
+            {
               "img": "assets/ambiente/lago.webp",
               "texto": [
-                "A veces un ratito basta",
-                "para decir: quiero estar contigo."
+                "Desde aquella primera conversación",
+                "fuimos conociéndonos poco a poco."
               ]
             },
             {
               "img": "assets/ambiente/bosque.webp",
               "texto": [
-                "Me ilusiona que encontremos tiempo para nosotros.",
-                "Una charla sin prisa, una canción, una sonrisa."
+                "Hoy vuelvo a mirar lo que somos",
+                "con mucho amor y mucha gratitud."
               ]
             },
             {
-              "img": "assets/ambiente/montanas.webp",
+              "img": "assets/ambiente/mar.webp",
               "texto": [
-                "Que podamos dejar a un lado el ruido.",
-                "Escucharnos y disfrutar la compañía."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
-                "No hace falta una fecha especial",
-                "para regalarte un poco de mi cariño."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
-                "Este momento puede ser uno de esos detalles.",
-                "Un lugar al que volver cuando te apetezca."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cumbre.webp",
-              "texto": [
-                "Alejandro, guarda estas palabras cerquita.",
-                "Están escritas pensando en ti."
+                "¡Qué momentos tan maravillosos tengo de ti!",
+                "Me gusta guardarlos aquí, contigo."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-07.webp"
         },
         {
-          "titulo": "Cuidar lo bonito",
-          "descripcion": "Segundo episodio: escucharnos, respetarnos y hacer del cariño una intención diaria.",
+          "titulo": "He dado lo mejor de mí",
+          "descripcion": "Segundo episodio: nuestras diferencias, lo aprendido y mis ganas de cuidar este amor.",
           "duracion": 95,
           "musica": "assets/audio/ay-vamos-climax.mp3",
           "cancion": "Ay Vamos — J. Balvin",
           "escenas": [
             {
-              "img": "assets/ambiente/estrellas.webp",
+              "img": "assets/fotos/cliente-06.webp",
               "texto": [
-                "Lo que sentimos merece atención.",
-                "Quiero que encontremos formas de cuidarlo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
-                "Que podamos hablar con honestidad.",
-                "Decir lo que necesitamos con respeto."
+                "Sé que hemos tenido momentos desagradables.",
+                "También momentos increíbles."
               ]
             },
             {
               "img": "assets/ambiente/cumbre.webp",
               "texto": [
-                "Que haya paciencia para escucharnos.",
-                "Y espacio para entendernos mejor."
+                "No soy una mujer perfecta.",
+                "Quiero hablarte desde lo que siento."
               ]
             },
             {
-              "video": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas-poster.webp",
+              "img": "assets/ambiente/lago.webp",
               "texto": [
-                "Quiero acompañarte sin apagar tus sueños.",
-                "Celebrar lo que te hace ser tú."
+                "Aun con nuestras pequeñas y grandes diferencias,",
+                "he cambiado y he dado lo mejor de mí."
               ]
             },
             {
-              "img": "assets/ambiente/camino.webp",
+              "img": "assets/ambiente/bosque.webp",
               "texto": [
-                "Que el cariño se note en las cosas pequeñas.",
-                "En el tiempo que elegimos compartir."
+                "Aprendí a amar a alguien.",
+                "Aprendí a dar todo por alguien."
               ]
             },
             {
-              "img": "assets/ambiente/flores.webp",
+              "img": "assets/ambiente/mar.webp",
               "texto": [
-                "Mi cuchurrumino, esa es mi intención:",
-                "seguir cuidando lo bonito con ternura."
+                "Aun con todo lo que hemos pasado,",
+                "quiero estar contigo."
+              ]
+            },
+            {
+              "img": "assets/ambiente/estrellas.webp",
+              "texto": [
+                "Deseo seguir cuidando este amor",
+                "con lo mejor de mí, mi vida."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-06.webp"
         },
         {
-          "titulo": "Lo que viene",
-          "descripcion": "Tercer episodio: una dedicatoria que termina con ganas de seguir compartiendo.",
+          "titulo": "El resto de mis días",
+          "descripcion": "Tercer episodio: amarte, cuidarte, protegerte y apoyarte, siempre que tú lo quieras.",
           "duracion": 95,
           "musica": "assets/audio/como-un-tatoo-climax.mp3",
           "cancion": "Como un Tatoo — Jorge Cea",
           "escenas": [
             {
+              "img": "assets/fotos/cliente-01.webp",
+              "texto": [
+                "Quiero pasar el resto de mis días",
+                "amándote y cuidando de ti."
+              ]
+            },
+            {
+              "img": "assets/ambiente/lago.webp",
+              "texto": [
+                "Protegiéndote y apoyándote.",
+                "Quiero acompañarte con todo mi amor."
+              ]
+            },
+            {
+              "img": "assets/ambiente/bosque.webp",
+              "texto": [
+                "Amo todo de ti, mi vida.",
+                "Y quiero seguir estando contigo."
+              ]
+            },
+            {
               "img": "assets/ambiente/mar.webp",
               "texto": [
-                "Todavía quedan canciones por escuchar.",
-                "Y muchas conversaciones por tener."
+                "Si tú me permites estar contigo,",
+                "lo estaré siempre."
               ]
             },
             {
-              "img": "assets/ambiente/camino.webp",
+              "img": "assets/ambiente/estrellas.webp",
               "texto": [
-                "Me ilusiona descubrir nuevas razones",
-                "para sonreír a tu lado."
-              ]
-            },
-            {
-              "img": "assets/ambiente/flores.webp",
-              "texto": [
-                "Quiero compartir planes que nos hagan bien.",
-                "Elegir juntos, a nuestro propio ritmo."
-              ]
-            },
-            {
-              "video": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer-poster.webp",
-              "texto": [
-                "Que nos acompañen la confianza y el respeto.",
-                "Y las ganas de construir algo bonito."
+                "Hay una carta esperándote al final.",
+                "Es mi corazón puesto en palabras para ti."
               ]
             },
             {
               "img": "assets/ambiente/amanecer.webp",
               "texto": [
-                "Al final de este recorrido hay una carta.",
-                "Léela sin prisa: cada palabra es para ti."
-              ]
-            },
-            {
-              "img": "assets/ambiente/nubes.webp",
-              "texto": [
-                "Alejandro, mi cuchurrumino.",
-                "Qué bonito poder dedicarte este regalo."
+                "Te amo, mi cuchurrumino.",
+                "Soy tu fan número uno, siempre."
               ]
             }
           ],
           "interaccion": null,
-          "recompensa": ""
+          "recompensa": "",
+          "imagen": "assets/fotos/cliente-01.webp"
         }
       ]
     }
   ],
   "extras": [
     {
-      "titulo": "Mi persona favorita",
-      "img": "assets/ambiente/lago.webp",
-      "texto": "Hay personas que vuelven especial lo sencillo. Esta dedicatoria tiene tu nombre."
+      "titulo": "Aquella noche en tu carro",
+      "img": "assets/fotos/cliente-04.webp",
+      "texto": "La primera conversación, tu sonrisa y la noche en que me pediste ser tu novia."
     },
     {
-      "titulo": "Gracias por ser tú",
-      "img": "assets/ambiente/montanas.webp",
-      "texto": "Una pausa para agradecer tu presencia y valorar lo que te hace único."
+      "titulo": "La siembra y el origami",
+      "img": "assets/fotos/cliente-03.webp",
+      "texto": "Las risas por cualquier cosa y esos pequeños recuerdos que se volvieron nuestros."
     },
     {
-      "titulo": "Con mucho cariño",
-      "img": "assets/ambiente/cascada.webp",
-      "texto": "El amor también vive en la atención, en los detalles y en las ganas de cuidar."
+      "titulo": "Cuando nació nuestro hijo",
+      "img": "assets/fotos/cliente-02.webp",
+      "texto": "Un recuerdo inmenso en nuestra historia: el nacimiento de nuestro hijo."
     },
     {
-      "titulo": "Horizontes contigo",
-      "img": "assets/ambiente/mar.webp",
-      "texto": "Planes por imaginar y metas que merecen compañía, a nuestro propio ritmo."
+      "titulo": "Soy tu fan número uno",
+      "img": "assets/fotos/cliente-05.webp",
+      "texto": "Te admiro, te amo y estoy inmensamente orgullosa de ti, vida mía."
     }
   ],
   "final": {
     "titulo": "Alejandro, una carta para ti",
-    "imagen": "assets/fotos/foto-14.webp",
-    "sinopsis": "Cinco preguntas, una carta y un último paisaje para acompañarte.",
+    "imagen": "assets/fotos/cliente-05.webp",
+    "sinopsis": "Nuestra historia, cinco preguntas y una carta con todo mi amor.",
     "preguntas": [
-      "¿Qué sentiste al recorrer este regalo?",
-      "¿Qué detalle te hizo sonreír?",
-      "¿Qué plan te gustaría compartir conmigo?",
-      "¿Qué sueño te ilusiona cumplir?",
-      "¿Qué te gustaría decirme después de leer esta carta?"
+      "¿Qué sentiste al volver a aquella noche en tu carro?",
+      "¿Qué recuerdo de nosotros te hace sonreír más?",
+      "¿Qué significa para ti recordar el nacimiento de nuestro hijo?",
+      "¿Qué te gustaría que sigamos construyendo juntos?",
+      "¿Qué quieres decirme después de leer mi carta?"
     ]
   },
   "creditos": [
     [
       "Para",
-      "Alejandro"
+      "Alejandro · Mi cuchurrumino"
     ],
     [
-      "Con cariño",
-      "Mi cuchurrumino"
+      "Nuestra historia",
+      "La primera conversación, las risas y el origami"
     ],
     [
-      "Un deseo",
-      "Compartir tiempo y cuidar lo bonito"
+      "Un capítulo inolvidable",
+      "El nacimiento de nuestro hijo"
+    ],
+    [
+      "Mi deseo",
+      "Amarte, cuidarte, protegerte y apoyarte"
+    ],
+    [
+      "Lo que siento",
+      "Soy tu fan número uno"
     ],
     [
       "Banda sonora",
       "Río Roma · J. Balvin · Jorge Cea · Paulo Londra"
-    ],
-    [
-      "Paisajes de ambiente",
-      "Unsplash · Pexels"
     ]
   ],
   "postCreditos": {
-    "imagen": "assets/fotos/foto-19.webp",
+    "imagen": "assets/fotos/cliente-01.webp",
     "etiqueta": "TODAVÍA QUEDA MUCHO POR COMPARTIR",
-    "texto": "Mi cuchurrumino, estas palabras se quedan contigo.",
-    "anuncio": "Por los planes que nos ilusionan.",
-    "subtitulo": "Con todo mi cariño, para Alejandro.",
-    "sorpresa": "Vuelve cuando quieras a estas canciones y a esta dedicatoria. Aquí tienes un pequeño rincón de cariño preparado para ti."
+    "texto": "Estoy inmensamente orgullosa de ti, vida mía.",
+    "anuncio": "Soy tu fan número uno.",
+    "subtitulo": "Si tú me permites estar contigo, lo estaré siempre.",
+    "sorpresa": "Te amo, mi cuchurrumino. Quiero pasar el resto de mis días amándote, cuidando de ti, protegiéndote y apoyándote."
   }
 };
-window.TDN.final.carta=()=>"Alejandro, mi cuchurrumino:\n\nQuería regalarte algo que pudieras recorrer sin prisa. Un momento para ti, con canciones que acompañen estas palabras y paisajes que inviten a imaginar todo lo bonito que queda por compartir.\n\nA veces un apodo guarda más cariño del que parece. Para mí, decirte mi cuchurrumino es una manera de acercarme a ti con ternura, de sonreír al pensar en ti y de recordarte que tienes un lugar muy especial en mi corazón.\n\nHoy quiero decirte que me importas. Me importan tus ideas, tus ilusiones y lo que te hace sentir bien. Deseo seguir conociéndote con atención y encontrar tiempo para escucharte de verdad, incluso entre todas las cosas que ocupan nuestros días.\n\nTambién quiero darte las gracias por tu presencia en mi vida. Me gusta poder dedicarte estas palabras y encontrar una forma de expresarte mi cariño. Ojalá este detalle te haga sonreír y te acompañe cada vez que vuelvas a él.\n\nQuiero cuidar lo bonito con hechos sencillos: tiempo para una conversación, respeto para escucharnos y paciencia para entender lo que cada uno necesita. Que el cariño encuentre su lugar en lo cotidiano y que podamos hablar con confianza.\n\nCuando pienso en el futuro, me ilusionan los planes que podamos elegir juntos. Tal vez un paseo, una tarde tranquila o descubrir un lugar nuevo. Me gustaría que hubiera espacio para tus metas, para las mías y para las cosas que nos dé alegría compartir.\n\nEstos paisajes dejan el horizonte abierto. Cada uno puede ser una invitación a imaginar, a descansar un momento o a escuchar una canción pensando en lo que sentimos. Lo que quiero regalarte está en las palabras que los acompañan.\n\nAlejandro, deseo que te sientas querido y valorado. Que encuentres aquí una pequeña muestra de mi atención, de mi ternura y de las ganas de seguir compartiendo momentos contigo.\n\nMi cuchurrumino, gracias por leer hasta aquí. Qué bonito poder decirte, de tantas maneras, cuánto me importas. Este regalo se queda contigo para cuando quieras volver a sentir cerquita estas palabras.\n\nCon todo mi cariño,\nPara ti.";
+window.TDN.final.carta=()=>"Alejandro, mi cuchurrumino:\n\nRecuerdo el primer día que te vi… Recuerdo que estabas demasiado guapo, como hasta la fecha, con una sonrisa espectacular, una voz varonil y una extraña forma de ser. Recuerdo aquella noche en la que por primera vez cruzamos palabras, sonreímos un poco y nos fuimos conociendo poco a poco. Esa noche, en tu carro, me pediste ser tu novia. ¡Qué momento tan espectacular!\n\nRecuerdo que siempre reíamos por la mínima cosa: cuando por accidente me burlé de tu siembra sin saber que era tuya, cuando te enseñé a hacer origami, cuando nació nuestro hijo… ¡Qué momentos tan maravillosos tengo de ti!\n\nSé que hemos tenido momentos desagradables, también momentos increíbles. No soy una mujer perfecta, pero ¿sabes una cosa? Aun con nuestras pequeñas y grandes diferencias, he cambiado, he dado lo mejor de mí. Aprendí a amar a alguien, aprendí a dar todo por alguien.\n\nTe amo. Quiero que sepas que, aun con todo lo que hemos pasado, quiero estar contigo. Amo todo de ti. Quiero pasar el resto de mis días amándote, cuidando de ti, protegiéndote y apoyándote.\n\nTe amo, mi vida. Eres el hombre más maravilloso del universo y jamás te cambiaría por nada ni nadie. Si tú me permites estar contigo, lo estaré siempre. Soy tu fan número uno. Estoy inmensamente orgullosa de ti, vida mía.\n\nCon todo mi amor,\nTu fan número uno.";

@@ -365,7 +365,7 @@
 
   function footer() {
     return `<footer class="footer">
-      <ul><li>Para mi cuchurrumino</li><li><a href="recuerdos.html">Horizontes para compartir</a></li><li>Cariño y gratitud</li><li>Hecho para ti</li>
+      <ul><li>Para mi cuchurrumino</li><li><a href="recuerdos.html">Nuestros videos</a></li><li>Cariño y gratitud</li><li>Hecho para ti</li>
       <li>Una familia por soñar</li><li>Una dedicatoria para ${esc(P.nombreB)}</li><li>Más sueños compartidos</li><li>Nuestra historia continúa</li></ul>
       <p>© ${P.anioInicio ? P.anioInicio + "–" : ""}${new Date().getFullYear()} Para ${esc(P.nombreB)} · Temporadas de Nosotros</p></footer>`;
   }
@@ -1510,7 +1510,7 @@
     const games = EPS.filter((ep) => ep.interaccion && GAMES[ep.interaccion.tipo]);
     const arcadeId = param("arcade");
     const arcades = [
-      { id: "memory", name: "Memorama de paisajes", type: "Memoria", desc: "Encuentra los pares con las imágenes de este regalo.", img: F.t3 }
+      { id: "memory", name: "Memorama de nosotros", type: "Memoria", desc: "Encuentra los pares con las imágenes de este regalo.", img: F.t3 }
     ];
     const arcade = arcades.find((x) => x.id === arcadeId);
     const selected = games.find((ep) => ep.id === param("j"));
@@ -1624,7 +1624,7 @@
 
   function pageRecuerdos() {
     renderNav("recuerdos");
-    $("#app").innerHTML = `<main class="videos-page"><p class="tag-red">UN RESPIRO PARA TI</p><h1>Horizontes para compartir</h1><p>Paisajes para acompañar estas palabras y los sueños que quedan por compartir.</p><div class="videos-grid">${[1,2,3].map((n) => `<article><h2>${n === 3 ? "Un video especial para ti" : "Un horizonte por imaginar"}</h2><video controls playsinline preload="metadata" poster="assets/video/recuerdo-0${n}-poster.webp" src="assets/video/recuerdo-0${n}.mp4"></video></article>`).join("")}</div><a class="btn btn-gray" href="index.html">Volver al inicio</a></main>${footer()}`;
+    $("#app").innerHTML = `<main class="videos-page"><p class="tag-red">NUESTROS RECUERDOS</p><h1>Nuestros videos</h1><p>Dos videos nuestros para ver completos y un montaje con nuestras fotografías.</p><div class="videos-grid">${[1,2,3].map((n) => `<article><h2>${n === 3 ? "Un video especial para ti" : "Un recuerdo de nosotros"}</h2><video controls playsinline preload="metadata" poster="assets/video/${n === 3 ? "recuerdo-03" : "personal-0"+n}-poster.webp" src="assets/video/${n === 3 ? "recuerdo-03" : "personal-0"+n}.mp4"></video></article>`).join("")}</div><a class="btn btn-gray" href="index.html">Volver al inicio</a></main>${footer()}`;
     $$("video").forEach(v => v.addEventListener("play", () => $$("video").forEach(other => { if (other !== v) other.pause(); })));
   }
   /* ================= 12. ARRANQUE ================= */
