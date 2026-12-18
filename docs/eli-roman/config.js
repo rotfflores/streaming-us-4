@@ -321,6 +321,7 @@ window.TDN = (function () {
           Fv("s39", "Mi corazón", "es tuyo."),
           Fv("s38", "Y cada beso", "lo confirma."),
           V("siempre", "Contigo", "siempre."),
+          V("casar", "Eli, quiero pasar el resto de mi vida contigo.", "¿Te quieres casar conmigo? 💍"),
           V("teamo", "Te amo,", "Eli."),
           V("continuara", "Esta historia continúa…", "Ahora te toca a ti: ve a El Final. ❤️")
         ], "Ya puedes ver: EL FINAL 🔴")
@@ -391,7 +392,7 @@ Quien te ama`
     texto: "Eli… nuestra historia acaba de ser renovada por muchas temporadas más.",
     anuncio: "Nueva temporada",
     subtitulo: "Próximamente: más aventuras, más diciembres y más nosotros.",
-    sorpresa: "En el juego del amor, contigo gané. ❤️"
+    sorpresa: "Eli, ¿te quieres casar conmigo? 💍"
   };
 
   // Paquete de $149: los 3 juegos van como retos (Trivia, Código secreto, Ordena); sin arcade
