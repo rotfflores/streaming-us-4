@@ -115,7 +115,7 @@
 
   const PROFILES = {
     b: { name: P.nombreB, img: F.perfilB, color: "linear-gradient(135deg,#e50914,#6d0610)" },
-    pareja: { name: "Tú y yo", img: F.perfilPareja, color: "linear-gradient(135deg,#2c7bd6,#123a6b)", mark: "♥" }
+    pareja: { name: C.sitio.perfilParejaNombre || "Tú y yo", img: F.perfilPareja, color: "linear-gradient(135deg,#2c7bd6,#123a6b)", mark: "♥" }
   };
   const profile = () => PROFILES[ss.get("tdn_who")] || PROFILES.b;
   const avatarHtml = (p, cls = "avatar") =>
