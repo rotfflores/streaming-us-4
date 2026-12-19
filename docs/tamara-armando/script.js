@@ -847,13 +847,16 @@
     let t = !isDone(ep.id) && S.watch[ep.id] ? S.watch[ep.id] * D : 0;
     if (t > D - 3) t = 0;
     const scenes = ep.escenas?.length ? ep.escenas : [{ texto: ep.descripcion }];
-    const per = (D - INTRO) / scenes.length;
+    const defaultPer = (D - INTRO) / scenes.length;
+    const lengths = scenes.map(sc => sc.duracion || defaultPer);
+    const starts = []; let sceneStart = INTRO;
+    lengths.forEach(length => { starts.push(sceneStart); sceneStart += length; });
     const nxt = EPS[ep.idx + 1];
 
     const sceneHtml = (sc, i) => {
       const textOnly = !("img" in sc) && !sc.video;
       return `<div class="scene ${textOnly ? "text-only" : ""}" data-i="${i}">
-        <div class="media-wrap">${sc.video ? `<video class="media-img" src="${esc(sc.video)}" poster="${esc(sc.poster || "")}" muted loop playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
+        <div class="media-wrap">${sc.video ? `<video class="media-img" src="${esc(sc.video)}" poster="${esc(sc.poster || "")}" muted playsinline preload="metadata"${sc.personal ? ' style="object-fit:contain;background:#000"' : ''}></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
         ${textOnly ? `<div class="scene-card"><p>${esc(sc.texto)}</p></div>` : ""}</div>`;
     };
     $("#app").innerHTML = `<div class="player controls-on" id="player">
@@ -927,8 +930,9 @@
     function startMusic() {
       if (!music || pendingMusic || !music.paused || disposed) return;
       pendingMusic = true;
-      music.play().then(() => { pendingMusic = false; }).catch(() => {
+      music.play().then(() => { pendingMusic = false; }).catch((error) => {
         pendingMusic = false;
+        if (error.name === 'AbortError') return;
         if (!disposed) showAudioStart();
       });
     }
@@ -947,6 +951,8 @@
       if (ended) return;
       t = clamp(to, 0, D - 0.2);
       render(true);
+      const vd = $('.scene.on video');
+      if (vd) vd.currentTime = Math.max(0, t - starts[cur]);
     }
     function saveWatch(force) {
       if (isDone(ep.id) || ended) return;
@@ -961,16 +967,18 @@
       bar.setAttribute("aria-valuenow", Math.round(t));
       intro.classList.toggle("hide", t >= INTRO);
       skip.classList.toggle("hidden", t >= INTRO - 0.4 || t < 0.8);
-      const i = t < INTRO ? 0 : Math.min(scenes.length - 1, Math.floor((t - INTRO) / per));
+      let i = 0;
+      if (t >= INTRO) for (let k = 1; k < starts.length; k++) if (t >= starts[k]) i = k;
+      const per = lengths[i];
       const sc = scenes[i];
       const lines = Array.isArray(sc.texto) ? sc.texto : [sc.texto || ""];
-      const elapsed = clamp(t - INTRO - i * per, 0, per - .001);
+      const elapsed = clamp(t - starts[i], 0, per - .001);
       const beat = t < INTRO ? -1 : Math.min(lines.length - 1, Math.floor(elapsed / per * lines.length));
       if (i !== cur || beat !== curBeat || force) {
         if (i !== cur) {
           sceneEls.forEach((el, k) => {
             const on = k === i; el.classList.toggle("on", on);
-            const v = $("video", el); if (v) { if (on && playing) { v.currentTime = 0; v.play().catch(() => {}); } else v.pause(); }
+            const v = $("video", el); if (v) { if (on && playing) { v.currentTime = Math.max(0, t - starts[i]); v.play().catch(() => {}); } else v.pause(); }
           });
           cur = i;
         }
@@ -978,7 +986,9 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); startMusic(); }
+      const activeVideo = $('.scene.on video');
+      if (playing && t >= INTRO && activeVideo?.paused && !activeVideo.ended) activeVideo.play().catch(() => {});
+      if (playing && t >= INTRO && music?.paused && (!activeVideo || activeVideo.readyState >= 3 || activeVideo.ended)) { Sound.introAudio?.pause(); startMusic(); }
       if (playing) saveWatch();
     }
 
@@ -986,7 +996,13 @@
       if (disposed) return;
       const dt = last ? Math.min(0.25, (ts - last) / 1000) : 0; last = ts;
       if (playing) {
-        t += dt;
+        const vd = $('.scene.on video');
+        if (vd && t >= INTRO && !vd.error) {
+          // El video decide cuándo termina su escena: no se corta por el reloj ni por buffering.
+          if (vd.ended) t = starts[cur] + lengths[cur] + .001;
+          else t = starts[cur] + Math.min(lengths[cur] - .01, vd.currentTime);
+          if (vd.readyState < 3 && !vd.ended) music?.pause();
+        } else t += dt;
         if (t >= D) { t = D; finish(); }
         render();
       }

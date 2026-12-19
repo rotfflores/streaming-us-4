@@ -347,7 +347,7 @@ window.TDN={
       "musica": "assets/audio/capital-letters-climax.mp3",
       "cancion": "Capital Letters",
       "top10": false,
-      "sinopsis": "Una dedicatoria para quedarte cerquita.",
+      "sinopsis": "Nuestro video completo y una dedicatoria para quedarte cerquita.",
       "creditos": [
         [
           "Para",
@@ -365,18 +365,31 @@ window.TDN={
       "episodios": [
         {
           "titulo": "Mi lugar favorito",
-          "descripcion": "Una dedicatoria para quedarte cerquita.",
-          "duracion": 110,
+          "descripcion": "Nuestro video completo y una dedicatoria para quedarte cerquita.",
+          "duracion": 169.10333300000002,
           "musica": "assets/audio/capital-letters-climax.mp3",
           "cancion": "Capital Letters",
           "escenas": [
+            {
+              "video": "assets/video/recuerdo-01.mp4",
+              "poster": "assets/video/recuerdo-01-poster.webp",
+              "personal": true,
+              "duracion": 59.103333,
+              "texto": [
+                "Este momento también es parte de nuestra historia.",
+                "Quiero seguir guardando recuerdos contigo.",
+                "Armando, mi lugar favorito siempre será a tu lado.",
+                "Con todo mi amor, Tamara."
+              ]
+            },
             {
               "img": "assets/fotos/foto-19.webp",
               "texto": [
                 "Si de algo estoy segura,",
                 "es de lo bonito que siento por ti.",
                 "Quiero un amor lleno de besos y abrazos."
-              ]
+              ],
+              "duracion": 20.8
             },
             {
               "img": "assets/fotos/foto-08.webp",
@@ -384,7 +397,8 @@ window.TDN={
                 "Un amor al que podamos volver con confianza.",
                 "Deseo acompañarte en tus metas.",
                 "Escuchar lo que sueñas y celebrar tus pasos."
-              ]
+              ],
+              "duracion": 20.8
             },
             {
               "img": "assets/fotos/foto-18.webp",
@@ -392,7 +406,8 @@ window.TDN={
                 "Quiero que encontremos maneras de cuidarnos.",
                 "Con paciencia, atención y cariño.",
                 "Hacer de lo cotidiano un recuerdo bonito."
-              ]
+              ],
+              "duracion": 20.8
             },
             {
               "img": "assets/fotos/foto-09.webp",
@@ -400,7 +415,8 @@ window.TDN={
                 "Una tarde, una charla, un momento juntos.",
                 "Gracias por formar parte de mi vida.",
                 "Por todo lo que tu compañía significa para mí."
-              ]
+              ],
+              "duracion": 20.8
             },
             {
               "img": "assets/fotos/foto-10.webp",
@@ -409,7 +425,8 @@ window.TDN={
                 "Un día y un abrazo a la vez.",
                 "Armando, mi lugar favorito es a tu lado.",
                 "Con amor, Tamara. 💋❤️"
-              ]
+              ],
+              "duracion": 20.8
             }
           ],
           "interaccion": null,
