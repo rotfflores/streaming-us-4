@@ -6,13 +6,13 @@ c.media={intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),cancione
 c.acceso={demo:false,password:'marian',pistaPassword:'Tu nombre, en minúsculas.',estreno:''};
 c.notificacion={whatsapp:'527712685915',email:'',endpoint:''};
 c.sitio={titulo:'Media vida contigo',url:'https://streaming-us-4.rotfstudio.com/marian/splash.html',coincidencia:100,clasificacion:'TP',clasificacionTexto:'Nuestro primer aniversario de bodas',heroTag:'PARA MARIAN, CON TODO MI AMOR',heroTop:'17 años juntos · Nuestro primer aniversario de bodas',sinopsis:'Un año de casados. Diecisiete años de historia. Media vida compartida y muchas ganas de seguir escribiéndola contigo. Marian, este regalo celebra nuestro primer aniversario de bodas y todo lo que significas para mí.',generos:['Primer aniversario','17 años juntos','Nuestra historia'],filaRecomendada:'Media vida contigo'};
-const videos={5:1,13:2,21:3,29:4,37:5,45:6,52:7};
+const videos={5:1,11:5,13:2,21:3,29:4,45:6,52:7};
 const ambiente={10:'cielo.webp',24:'rosas.webp',34:'horizonte.webp',47:'atardecer.mp4',54:'olas.mp4'};
 // 56 escenas: 44 fotos únicas, siete videos del cliente y cinco escenas de ambiente.
 let sceneIndex=0,photoIndex=0;
 const scenes=rows=>rows.map(texto=>{
  const i=sceneIndex++,v=videos[i],a=ambiente[i];
- if(v)return {img:`assets/video/recuerdo-${String(v).padStart(2,'0')}.mp4`,poster:`assets/video/recuerdo-${String(v).padStart(2,'0')}.webp`,texto};
+ if(v)return {img:v===5?'assets/video/nuestro-vals-melendi-v2.mp4':`assets/video/recuerdo-${String(v).padStart(2,'0')}.mp4`,poster:`assets/video/recuerdo-${String(v).padStart(2,'0')}.webp`,texto};
  if(a)return {img:`assets/ambiente/${a}`,...(a.endsWith('.mp4')?{poster:`assets/ambiente/${a.replace('.mp4','.webp')}`} :{}),texto};
  return {img:foto(++photoIndex),texto};
 });
@@ -29,11 +29,11 @@ film(1,'El amor en lo cotidiano',15,1,'Una dedicatoria a lo sencillo, a la compa
  ['Quiero seguir haciendo tiempo para nosotros.','Para conversar sin prisa y preguntarte cómo estás de verdad.'],
  ['Me gusta pensar que todavía podemos sorprendernos.','Con un detalle, una palabra o las ganas de hacer sonreír al otro.'],
  ['Después de 17 años, sigo deseando eso:','que estar juntos sea algo que cuidemos con cariño.']]),
-film(2,'Un año de nuestro sí',43,0,'Nuestro primer aniversario de bodas: un capítulo especial dentro de una historia de 17 años.',[
+film(2,'Un año de nuestro sí',43,1,'Nuestro primer aniversario de bodas y nuestro vals: La promesa, de Melendi.',[
  ['Hoy celebramos nuestro primer aniversario de bodas.','Un año de casados dentro de una historia que ya lleva 17.'],
  ['Nuestro sí tiene un lugar especial en mi corazón.','Quiero que lo que sentimos ese día siga encontrando espacio en nuestra vida.'],
  ['Me emociona poder llamarte mi esposa.','Y recordar que nuestro matrimonio merece amor, atención y ternura.'],
- ['Feliz primer aniversario de bodas, Marian.','Gracias por compartir conmigo este capítulo tan nuestro.']]),
+ ['La promesa, de Melendi, fue nuestro vals.','Volver a vernos bailar es volver a celebrar nuestro sí, Marian.']]),
 film(3,'Que lo nuestro se quede nuestro',44,0,'Una película para honrar el valor de nuestra historia y el cuidado que merece.',[
  ['Hay algo que solo nosotros conocemos del todo:','lo que significa haber compartido estos 17 años.'],
  ['Quiero guardar con cariño nuestros recuerdos.','Darles un lugar y volver a ellos cuando necesitemos una sonrisa.'],
@@ -70,7 +70,7 @@ film(7,'Volvería a elegirte',42,1,'Una dedicatoria de aniversario para la perso
   ['Que tengamos tiempo para decirnos lo importante.','Para hablar de lo que soñamos y de lo que necesitamos.'],
   ['Deseo que podamos tratarnos con ternura.','Recordar que el amor también se siente en la manera de hablar.'],
   ['Que estos 17 años nos inspiren a seguir cerca.','Con curiosidad, respeto y ganas de compartir.']]),
- ep('Nuestro primer aniversario','La alegría de celebrar un año de casados.',0,[
+ ep('Nuestro primer aniversario','La alegría de celebrar un año de casados y recordar nuestro vals con Melendi.',1,[
   ['Un año de matrimonio.','Diecisiete años de historia. Dos formas de mirar el mismo amor.'],
   ['Hoy quiero celebrar nuestro sí.','La ilusión de aquel paso y el cuidado que merece cada día.'],
   ['Deseo que nuestro aniversario sea un momento para acercarnos.','Para decir gracias y recordar por qué vale tanto este nosotros.'],
@@ -104,10 +104,10 @@ const carta=['Marian, mi amor:',
 c.final={titulo:'Marian, te sigo eligiendo',imagen:foto(43),sinopsis:'Cinco preguntas, una carta de aniversario y un montaje de nuestros recuerdos.',preguntas:['¿Qué sentiste al recorrer estos 17 años en imágenes?','¿Qué recuerdo nuestro te gustaría volver a vivir?','¿Qué significa para ti nuestro primer aniversario de bodas?','¿Qué sueño te ilusiona que construyamos juntos?','¿Qué te gustaría que cuidáramos en nuestro próximo capítulo?'],carta:()=>carta};
 c.creditos=[['Para','Marian'],['Nuestra historia','17 años · Media vida'],['Celebramos','Nuestro primer aniversario de bodas'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Con todo mi amor','Hoy y en nuestro próximo capítulo']];
 c.postCreditos={imagen:foto(44),etiqueta:'NUESTRO PRÓXIMO CAPÍTULO',texto:'Marian, todavía quiero más historias contigo.',anuncio:'La historia continúa',subtitulo:'17 años juntos. Un año de casados. Más sueños por compartir.',sorpresa:'Feliz primer aniversario de bodas, mi amor.'};
-// Los recuerdos completos conservan su sonido original; las escenas usan la banda sonora elegida.
+// El vals lleva la canción indicada por el cliente; los demás recuerdos completos conservan su sonido original.
 if(document.body.dataset.page==='home')document.addEventListener('DOMContentLoaded',()=>{
- const names=['Un recuerdo junto al mar','Un instante para guardar','Una mesa, un recuerdo','Nuestro sí, en imágenes','Un baile de nuestra boda','La alegría de ese día','Un momento de celebración'];
- const box=document.createElement('section');box.className='videos-recuerdo';box.innerHTML='<h2>Nuestros recuerdos en movimiento</h2><p>Siete videos de nuestro álbum, completos y con su sonido original cuando lo tienen.</p><div class="videos-grid">'+names.map((name,i)=>`<article><video controls playsinline preload="none" poster="assets/video/recuerdo-${String(i+1).padStart(2,'0')}.webp" src="assets/video/recuerdo-${String(i+1).padStart(2,'0')}.mp4"></video><h3>${name}</h3></article>`).join('')+'</div>';
+ const names=['Un recuerdo junto al mar','Un instante para guardar','Una mesa, un recuerdo','Nuestro sí, en imágenes','Nuestro vals · La promesa — Melendi','La alegría de ese día','Un momento de celebración'];
+ const box=document.createElement('section');box.className='videos-recuerdo';box.innerHTML='<h2>Nuestros recuerdos en movimiento</h2><p>Siete videos de nuestro álbum. Nuestro vals lleva La promesa, de Melendi, la canción que bailamos en nuestra boda.</p><div class="videos-grid">'+names.map((name,i)=>`<article ${i===4?'id="nuestro-vals"':''}><video controls playsinline preload="none" poster="assets/video/recuerdo-${String(i+1).padStart(2,'0')}.webp" src="${i===4?'assets/video/nuestro-vals-melendi-v2.mp4':`assets/video/recuerdo-${String(i+1).padStart(2,'0')}.mp4`}"></video><h3>${name}</h3></article>`).join('')+'</div>';
  document.querySelector('#app').append(box);box.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>box.querySelectorAll('video').forEach(other=>{if(other!==v)other.pause();})));
 });
 })();
