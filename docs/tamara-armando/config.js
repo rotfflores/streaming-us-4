@@ -88,7 +88,7 @@ window.TDN={
     "clasificacionTexto": "Un regalo especial para Armando",
     "heroTag": "DE TAMARA PARA ARMANDO",
     "heroTop": "Un regalo especial · Solo para ti",
-    "sinopsis": "Armando, no quiero un amor perfecto: quiero uno contigo. Besos, abrazos y momentos para guardar, con Nueva York como escenario de lo que podemos soñar juntos.",
+    "sinopsis": "Armando, quiero besos, abrazos y momentos para siempre contigo. Porque mi lugar favorito siempre será a tu lado.",
     "generos": [
       "Romance",
       "Regalo especial",
@@ -734,3 +734,4 @@ window.TDN={
   }
 };
 window.TDN.final.carta=()=>"Armando, mi amor:\n\nNo quiero un amor perfecto,quiero uno contigo💋❤️🥺lleno de besos,abrazos y momentos que duren para siempre.💖🥰😘Porque si de algo estoy segura,es que mi lugar favorito siempre será a tu lado🥺❤️✨😢\n\nQuise regalarte un lugar al que puedas volver para sentir mi cariño. Aquí están nuestras fotografías, nuestro video y estas canciones: pequeñas formas de decirte lo importante que eres para mí.\n\nGracias por los momentos que compartimos. Quiero seguir sumando recuerdos contigo, de esos que se quedan en el corazón y nos hacen sonreír incluso mucho después.\n\nMe ilusiona imaginar lo que viene: más paseos, más conversaciones y más tiempo para nosotros. Los lugares bonitos de Nueva York acompañan ese sueño de conocer cosas nuevas juntos. Me gustaría que pudiéramos elegir nuestros próximos planes entre los dos.\n\nDeseo escuchar tus metas, compartirte las mías y encontrar maneras de acompañarnos. Que haya espacio para cuidarnos con paciencia, para hablar con confianza y para demostrar el cariño en los pequeños detalles.\n\nNo necesito que cada día sea extraordinario. Me hace ilusión que encontremos momentos para un beso, un abrazo y una sonrisa. Quiero cuidar este amor contigo, un día a la vez.\n\nArmando, entre todos los paisajes y todas las luces, mi lugar favorito siempre será a tu lado. Este regalo lleva un pedacito de mi corazón para ti.\n\nCon todo mi amor,\nTamara ❤️";
+

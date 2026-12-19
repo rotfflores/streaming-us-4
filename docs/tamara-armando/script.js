@@ -168,12 +168,34 @@
   };
 
   /* ================= 5. TRANSICIONES Y TOAST ================= */
+  let episodeAudio = null, disposePlayer = null;
+  function openEpisode(url) {
+    if (location.protocol === 'file:') return false;
+    const target = new URL(url, location.href);
+    if (target.origin !== location.origin || !target.pathname.endsWith('/episodio.html')) return false;
+    if (!epById(`${target.searchParams.get('t')}-${target.searchParams.get('e')}`)) return false;
+    if (!gate('player')) return true;
+    disposePlayer?.();
+    hidePop();
+    $$('#nav, .drawer, .drawer-backdrop, .modal-backdrop, .expand-clone').forEach(el => el.remove());
+    document.body.style.overflow = '';
+    document.body.classList.remove('is-leaving', 'drawer-open');
+    document.body.dataset.page = 'player';
+    history.pushState({episode: true}, '', target);
+    window.scrollTo(0, 0);
+    // El mismo documento y elemento de audio conservan el gesto de Reproducir.
+    pagePlayer();
+    return true;
+  }
+  addEventListener('popstate', () => { disposePlayer?.(); location.reload(); });
   function go(url) {
+    if (openEpisode(url)) return;
     document.body.classList.add("is-leaving");
     setTimeout(() => (location.href = url), 260);
   }
   // Efecto "card to fullscreen": la miniatura crece hasta cubrir la pantalla
   function expandTo(el, url) {
+    if (openEpisode(url)) return;
     hidePop();
     const src = el.querySelector(".thumb, .ep-thumb") || el;
     const r = src.getBoundingClientRect();
@@ -864,11 +886,14 @@
     const fill = $("#fill"), knob = $("#knob"), buf = $("#buf"), timeEl = $("#time"), bar = $("#bar");
     const playBtn = $('[data-a="play"]'), muteBtn = $('[data-a="mute"]'), volR = $("#volR");
     let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    let disposed = false, pendingMusic = false, waitingForTap = false;
+    const controls = new AbortController(), playerTimers = new Set();
 
     // --- Audio (música opcional) ---
     let vol = ls.get("tamara-armando_vol", 0.8);
     const musicSrc = ep.musica || ep.season.musica || C.media.musica;
-    const music = musicSrc ? new Audio(musicSrc) : null;
+    const music = musicSrc ? (episodeAudio ||= new Audio()) : null;
+    if (music) { music.pause(); music.src = musicSrc; music.currentTime = 0; }
     if (music) { music.loop = true; music.preload = "auto"; }
     const applyVol = () => {
       const v = Sound.muted ? 0 : vol;
@@ -878,19 +903,34 @@
       volR.value = vol;
     };
     applyVol();
-    volR.addEventListener("input", () => { vol = +volR.value; ls.set("tamara-armando_vol", vol); if (vol > 0) Sound.muted = false; applyVol(); });
+    volR.addEventListener("input", () => { vol = +volR.value; ls.set("tamara-armando_vol", vol); if (vol > 0) Sound.muted = false; applyVol(); if (waitingForTap) play(); });
 
     const subsOn = () => ls.get("tamara-armando_subs", true);
     player.classList.toggle("no-subs", !subsOn());
     $('[data-a="subs"]').classList.toggle("off", !subsOn());
 
     function play() {
-      if (ended) return;
+      if (ended || disposed) return;
+      if (waitingForTap) {
+        waitingForTap = false;
+        Sound.muted = false;
+        if (!Number.isFinite(+vol) || +vol <= 0) vol = 0.8;
+        applyVol();
+      }
+      if (t < INTRO) { t = INTRO; render(true); }
+      applyVol();
       playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(showAudioStart);
+      startMusic();
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
+    }
+    function startMusic() {
+      if (!music || pendingMusic || !music.paused || disposed) return;
+      pendingMusic = true;
+      music.play().then(() => { pendingMusic = false; }).catch(() => {
+        pendingMusic = false;
+        if (!disposed) showAudioStart();
+      });
     }
     function pause(showFlash = true) {
       playing = false; playBtn.innerHTML = I.play;
@@ -938,11 +978,12 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(showAudioStart); }
+      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); startMusic(); }
       if (playing) saveWatch();
     }
 
     function frame(ts) {
+      if (disposed) return;
       const dt = last ? Math.min(0.25, (ts - last) / 1000) : 0; last = ts;
       if (playing) {
         t += dt;
@@ -994,7 +1035,7 @@
       }
     };
     $$(".p-btn[data-a]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); actions[b.dataset.a](); poke(); }));
-    document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full));
+    document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full), {signal: controls.signal});
     skip.onclick = () => { seek(INTRO); play(); };
     $("#back").onclick = () => { saveWatch(true); go(`temporada.html?t=${ep.t}`); };
     addEventListener("keydown", (e) => {
@@ -1007,8 +1048,8 @@
       else if (k === "m") actions.mute();
       else if (k === "escape" && !isFs()) $("#back").click();
       poke();
-    });
-    addEventListener("pagehide", () => saveWatch(true));
+    }, {signal: controls.signal});
+    addEventListener("pagehide", () => saveWatch(true), {signal: controls.signal});
 
     // --- Final del episodio ---
     function finish() {
@@ -1022,6 +1063,7 @@
     function fadeMusic() {
       if (!music) return;
       const fade = setInterval(() => { music.volume = Math.max(0, music.volume - 0.05); if (music.volume <= 0.01) { music.pause(); clearInterval(fade); } }, 80);
+      playerTimers.add(fade);
     }
 
     // Créditos de cada película o serie
@@ -1040,7 +1082,7 @@
       let y = 0, lastTs = 0, closed = false;
       const close = () => { if (closed) return; closed = true; el.classList.remove("show"); setTimeout(() => el.remove(), 500); then(); };
       const step = (ts) => {
-        if (closed) return;
+        if (closed || disposed) return;
         const dt = lastTs ? (ts - lastTs) / 1000 : 0; lastTs = ts;
         y += 70 * dt; roll.style.transform = `translateY(${-y}px)`;
         if (y < H) requestAnimationFrame(step); else close();
@@ -1081,6 +1123,7 @@
       const label = nxt ? "Ver siguiente" : "Ver el final";
       if (!autoNext) $("#nextTxt").textContent = label;
       const iv = autoNext ? setInterval(() => { n--; $("#nextTxt").textContent = n > 0 ? `${label} en ${n}` : label; if (n <= 0) { clearInterval(iv); go(target); } }, 1000) : 0;
+      playerTimers.add(iv);
       $(".end-back", es).onclick = () => { clearInterval(iv); go("index.html"); };
       $("#nextBtn").onclick = () => { clearInterval(iv); go(target); };
       $("#again").onclick = () => { clearInterval(iv); es.remove(); ended = false; t = 0; cur = -1; curBeat = -1; render(true); play(); };
@@ -1088,28 +1131,23 @@
 
     render(true);
     requestAnimationFrame(frame);
-    // El toque inicia la pista en este documento, también en Safari y navegadores móviles.
-    // No dependemos del permiso de reproducción automática ni de mover el volumen.
     function showAudioStart() {
       pause(false);
-      if ($("#audioStart", player)) return;
-      const cover = document.createElement("div");
-      cover.id = "audioStart";
-      cover.className = "audio-start";
-      cover.innerHTML = `<button class="btn btn-play" type="button">${I.play} Reproducir con música</button>`;
-      cover.addEventListener("pointerup", e => e.stopPropagation());
-      $("button", cover).onclick = (e) => {
-        e.stopPropagation();
-        Sound.muted = false;
-        if (!Number.isFinite(+vol) || +vol <= 0) vol = 0.8;
-        applyVol();
-        seek(Math.max(INTRO, t));
-        cover.remove();
-        play();
-      };
-      player.appendChild(cover);
+      waitingForTap = true;
+      $('#bigPlay span').innerHTML = I.play;
+      // Si se abre un enlace directo, el control existente permite activar el sonido.
+      playBtn.focus({preventScroll:true});
     }
-    showAudioStart();
+    disposePlayer = () => {
+      saveWatch(true);
+      disposed = true; playing = false;
+      controls.abort(); clearTimeout(idle);
+      playerTimers.forEach(clearInterval);
+      music?.pause();
+      $$('video', player).forEach(v => v.pause());
+    };
+    waitingForTap = true;
+    play();
   }
 
   /* ---------- TEMPORADA FINAL ---------- */
