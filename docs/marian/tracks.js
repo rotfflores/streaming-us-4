@@ -1,0 +1,1 @@
+window.MARIAN_TRACKS=[{"titulo": "Que Lo Nuestro Se Quede Nuestro — Carlos Rivera", "src": "assets/audio/lo-nuestro-climax.mp3"}, {"titulo": "La promesa — Melendi", "src": "assets/audio/la-promesa-climax.mp3"}];
