@@ -36,9 +36,9 @@ window.TDN={
     "mensajeFinal": "No quiero un amor perfecto,quiero uno contigo💋❤️🥺lleno de besos,abrazos y momentos que duren para siempre.💖🥰😘Porque si de algo estoy segura,es que mi lugar favorito siempre será a tu lado🥺❤️✨😢"
   },
   "fotos": {
-    "hero": "assets/fotos/hero.webp",
+    "hero": "assets/fotos/hero-r2.webp",
     "perfilB": "assets/fotos/foto-02.webp",
-    "perfilPareja": "assets/fotos/foto-03.webp",
+    "perfilPareja": "assets/fotos/foto-19.webp",
     "t0": "assets/fotos/foto-04.webp",
     "t1": "assets/fotos/foto-05.webp",
     "t2": "assets/fotos/foto-06.webp",
@@ -103,7 +103,7 @@ window.TDN={
       "titulo": "Un amor contigo",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/fotos/foto-01.webp",
+      "imagen": "assets/fotos/foto-18.webp",
       "musica": "assets/audio/capital-letters-climax.mp3",
       "cancion": "Capital Letters",
       "top10": true,
@@ -142,7 +142,7 @@ window.TDN={
                 "Quiero tus besos, tus abrazos.",
                 "Y momentos que duren para siempre."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/fotos/foto-18.webp"
             },
             {
               "texto": [
@@ -156,8 +156,8 @@ window.TDN={
                 "Esta es mi manera de abrazarte con palabras.",
                 "Un regalo para volver a sentirnos cerca."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
@@ -171,21 +171,21 @@ window.TDN={
                 "Quiero que nuestro cariño tenga tiempo y espacio.",
                 "Que podamos cuidarlo en los días sencillos."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             },
             {
               "texto": [
                 "Entre tantas cosas bonitas del mundo,",
                 "yo sigo queriendo compartirlas contigo."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
                 "Con todo mi cariño,",
                 "Tamara. ❤️"
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             }
           ],
           "interaccion": null,
@@ -238,7 +238,7 @@ window.TDN={
                 "Gracias por los momentos que compartimos.",
                 "Por ese lugar que ocupas en mi corazón."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
@@ -252,36 +252,36 @@ window.TDN={
                 "Que nunca nos falte un ratito para nosotros.",
                 "Una conversación, una sonrisa, un abrazo."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "Me ilusiona seguir sumando recuerdos contigo.",
                 "De esos que regresan y nos hacen sonreír."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             },
             {
               "texto": [
                 "Quiero aprender a cuidarte mejor cada día.",
                 "Escucharte y hacerte sentir querido."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
                 "Que mis palabras se conviertan en detalles.",
                 "Y mis ganas de verte en tiempo compartido."
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             },
             {
               "texto": [
                 "Armando, este cariño es para ti.",
                 "Hoy y en todos esos momentos por venir."
               ],
-              "img": "assets/ambiente/manhattan.webp"
+              "img": "assets/ambiente/manhattan-r2.webp"
             }
           ],
           "interaccion": null,
@@ -334,7 +334,7 @@ window.TDN={
                 "Caminar de tu mano por Central Park.",
                 "Sin prisa, con mucho por conversar."
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             },
             {
               "texto": [
@@ -348,36 +348,36 @@ window.TDN={
                 "Manhattan encendida frente a nosotros.",
                 "Y un abrazo para disfrutar el paisaje."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "Son imágenes de un sueño por compartir.",
                 "Una invitación a imaginar lo que viene."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
                 "Quiero conocer lugares bonitos contigo.",
                 "Elegir juntos el siguiente horizonte."
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             },
             {
               "texto": [
                 "Que haya espacio para tus ilusiones y las mías.",
                 "Para planear, escucharnos y caminar juntos."
               ],
-              "img": "assets/ambiente/manhattan.webp"
+              "img": "assets/ambiente/manhattan-r2.webp"
             },
             {
               "texto": [
                 "Porque aun entre todas esas luces,",
                 "mi lugar favorito seguiría siendo a tu lado."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             }
           ],
           "interaccion": null,
@@ -391,7 +391,7 @@ window.TDN={
       "titulo": "Mi lugar favorito",
       "anio": 2026,
       "clasificacion": "TP",
-      "imagen": "assets/fotos/foto-04.webp",
+      "imagen": "assets/fotos/foto-19.webp",
       "musica": "assets/audio/capital-letters-climax.mp3",
       "cancion": "Capital Letters",
       "top10": false,
@@ -430,7 +430,7 @@ window.TDN={
                 "Quiero un amor lleno de besos y abrazos.",
                 "Un amor al que podamos volver con confianza."
               ],
-              "img": "assets/ambiente/manhattan.webp"
+              "img": "assets/fotos/foto-19.webp"
             },
             {
               "texto": [
@@ -444,36 +444,36 @@ window.TDN={
                 "Quiero que encontremos maneras de cuidarnos.",
                 "Con paciencia, atención y cariño."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "Hacer de lo cotidiano un recuerdo bonito.",
                 "Una tarde, una charla, un momento juntos."
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             },
             {
               "texto": [
                 "Gracias por formar parte de mi vida.",
                 "Por todo lo que tu compañía significa para mí."
               ],
-              "img": "assets/ambiente/manhattan.webp"
+              "img": "assets/ambiente/manhattan-r2.webp"
             },
             {
               "texto": [
                 "Quiero seguir escribiendo esta historia contigo.",
                 "Un día y un abrazo a la vez."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             },
             {
               "texto": [
                 "Armando, mi lugar favorito es a tu lado.",
                 "Con amor, Tamara. 💋❤️"
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             }
           ],
           "interaccion": null,
@@ -526,7 +526,7 @@ window.TDN={
                 "Quiero que tengamos tiempo para escucharnos.",
                 "Que podamos decirnos lo que sentimos."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             },
             {
               "texto": [
@@ -540,22 +540,22 @@ window.TDN={
                 "Un detalle pequeño también puede decir mucho.",
                 "Aquí estoy, mi amor."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "Que nuestro cariño encuentre espacio cada día.",
                 "En un mensaje, una mirada, una conversación."
               ],
-              "img": "assets/ambiente/manhattan.webp"
+              "img": "assets/ambiente/manhattan-r2.webp"
             },
             {
               "texto": [
                 "No necesito un amor perfecto.",
                 "Quiero seguir construyendo el nuestro."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             }
           ],
           "interaccion": null,
@@ -580,7 +580,7 @@ window.TDN={
                 "Me gustaría imaginar contigo nuevos destinos.",
                 "Nueva York puede ser uno de esos sueños."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
@@ -594,22 +594,22 @@ window.TDN={
                 "Que podamos apoyarnos para crecer.",
                 "Celebrar cada pequeño paso del otro."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "Sin prisa, con cariño y atención.",
                 "Construyendo momentos que queramos guardar."
               ],
-              "img": "assets/ambiente/brooklyn.webp"
+              "img": "assets/ambiente/brooklyn-r2.webp"
             },
             {
               "texto": [
                 "Mi ilusión más sencilla tiene tu nombre.",
                 "Seguir compartiendo la vida contigo, Armando."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             }
           ],
           "interaccion": null,
@@ -634,7 +634,7 @@ window.TDN={
                 "Aquí quedan nuestras fotos y estas canciones.",
                 "Y todo el cariño que puse en estas palabras."
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/fotos/foto-17.webp"
             },
             {
               "texto": [
@@ -648,22 +648,22 @@ window.TDN={
                 "Hay una carta esperándote al final.",
                 "Y un video nuestro para mirar sin prisa."
               ],
-              "video": "assets/ambiente/ny.mp4",
-              "poster": "assets/ambiente/ny-poster.webp"
+              "video": "assets/ambiente/ny-r2.mp4",
+              "poster": "assets/ambiente/ny-poster-r2.webp"
             },
             {
               "texto": [
                 "No quiero un amor perfecto: quiero uno contigo.",
                 "Lleno de besos, abrazos y momentos para siempre."
               ],
-              "img": "assets/ambiente/central-park.webp"
+              "img": "assets/ambiente/central-park-r2.webp"
             },
             {
               "texto": [
                 "Mi lugar favorito siempre será a tu lado.",
                 "Te quiero, Armando. — Tamara ❤️"
               ],
-              "img": "assets/ambiente/nueva-york.webp"
+              "img": "assets/ambiente/nueva-york-r2.webp"
             }
           ],
           "interaccion": null,

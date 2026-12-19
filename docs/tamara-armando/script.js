@@ -888,7 +888,7 @@
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
       if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      if (t >= INTRO) music?.play().catch(showAudioStart);
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
     }
@@ -938,7 +938,7 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
+      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(showAudioStart); }
       if (playing) saveWatch();
     }
 
@@ -1088,7 +1088,28 @@
 
     render(true);
     requestAnimationFrame(frame);
-    setTimeout(play, 350);
+    // El toque inicia la pista en este documento, también en Safari y navegadores móviles.
+    // No dependemos del permiso de reproducción automática ni de mover el volumen.
+    function showAudioStart() {
+      pause(false);
+      if ($("#audioStart", player)) return;
+      const cover = document.createElement("div");
+      cover.id = "audioStart";
+      cover.className = "audio-start";
+      cover.innerHTML = `<button class="btn btn-play" type="button">${I.play} Reproducir con música</button>`;
+      cover.addEventListener("pointerup", e => e.stopPropagation());
+      $("button", cover).onclick = (e) => {
+        e.stopPropagation();
+        Sound.muted = false;
+        if (!Number.isFinite(+vol) || +vol <= 0) vol = 0.8;
+        applyVol();
+        seek(Math.max(INTRO, t));
+        cover.remove();
+        play();
+      };
+      player.appendChild(cover);
+    }
+    showAudioStart();
   }
 
   /* ---------- TEMPORADA FINAL ---------- */
