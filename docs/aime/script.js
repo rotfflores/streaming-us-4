@@ -1149,8 +1149,9 @@
       $("#cartaBlock").classList.add("show");
       const el = $("#carta");
       if (animate) { // efecto máquina de escribir rápido
-        let i = 0; el.textContent = "";
-        const step = () => { i += 4; el.textContent = text.slice(0, i); if (i < text.length) requestAnimationFrame(step); else showVideo(); };
+        const started = performance.now(), duration = Math.min(5500, text.length * 4);
+        el.textContent = "";
+        const step = () => { const i = Math.min(text.length, Math.ceil((performance.now() - started) / Math.max(1, duration) * text.length)); el.textContent = text.slice(0, i); if (i < text.length) requestAnimationFrame(step); else showVideo(); };
         step();
         $("#cartaBlock").scrollIntoView({ behavior: "smooth" });
       } else { el.textContent = text; showVideo(); }
