@@ -1,6 +1,6 @@
 (() => {
 const c=window.TDN, foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
-const tracks=[['Can’t Help Falling in Love — Elvis Presley','elvis'],['Just the Way You Are — Bruno Mars','bruno'],['You & I — One Direction','you-and-i'],['Lover — Taylor Swift','lover']].map(([titulo,id])=>({titulo,src:`assets/audio/${id}-climax.mp3`}));
+const tracks=[['Can’t Help Falling in Love — Elvis Presley','elvis'],['Just the Way You Are — Bruno Mars','bruno'],['You & I — One Direction','you-and-i'],['Amor del Bueno — Calibre 50','amor-del-bueno']].map(([titulo,id])=>({titulo,src:`assets/audio/${id}-climax.mp3`}));
 c.pareja={nombreA:'',nombreB:'Nereyda',nombreCompletoA:'',nombreCompletoB:'Nereyda',apodos:['Mi amor','Nereyda'],apodo:'Nereyda',fechaInicio:'',anioInicio:'',aniosManual:0,fechaCodigo:'',ciudad:'',primeraCita:'',cancion:'Just the Way You Are',artista:'Bruno Mars',viajes:[],dificiles:[],anecdota:'',culpableAnecdota:2,gustosB:[],suenos:['Cuidar nuestro cariño','Apoyar nuestras metas','Crear nuevos recuerdos'],mensajeFinal:'Nereyda, deseo que este regalo te haga sentir querida. Quiero seguir construyendo contigo un cariño lleno de respeto, ilusión y ternura. Te amo.'};
 c.fotos={hero:'assets/fotos/hero.webp',perfilB:foto(6),perfilPareja:foto(1),t0:foto(1),t1:foto(5),t2:foto(9),t3:foto(13),t4:foto(11),t5:foto(12),t6:foto(14),t7:foto(15),final:foto(15),puzzle:foto(2),puzzle2:foto(3),postCreditos:foto(15)};
 c.media={intro:'assets/audio/intro.mp3',temporadas:tracks.map(t=>t.src),canciones:tracks.map(t=>t.titulo),musica:tracks[0].src,videoFinal:'assets/video/para-nereyda.mp4',audioRemitente:''};
@@ -28,4 +28,5 @@ c.final={titulo:'Nereyda, estas palabras son para ti',imagen:foto(15),sinopsis:'
 c.creditos=[['Para','Nereyda'],['Una dedicatoria','Con todo mi amor'],['Banda sonora',tracks.map(t=>t.titulo).join(' · ')],['Nuestro próximo capítulo','Todo lo bonito que podemos construir']];
 c.postCreditos={imagen:foto(15),etiqueta:'EL CARIÑO CONTINÚA',texto:'Nereyda, qué bonito que seas tú.',anuncio:'Todavía hay mucho por imaginar.',subtitulo:'Que lo que venga tenga amor.',sorpresa:'Este regalo siempre tendrá tu nombre. Vuelve cuando quieras sentir un poquito de todo el cariño que te dedico. Te amo.'};
 })();
+
 
