@@ -1,6 +1,6 @@
 (() => {
 const c=window.TDN, foto=n=>`assets/fotos/foto-${String(n).padStart(2,'0')}.webp`;
-const tracks=[['Sé Que Te Amo — Los Temerarios','se-que-te-amo'],['Veinte años menos — Rómulo Caicedo','veinte-anos-menos'],['Lo Tienes Todo — Julión Álvarez y su Norteño Banda','lo-tienes-todo']].map(([titulo,id])=>({titulo,src:`assets/audio/${id}-climax.mp3`}));
+const tracks=[['Sé Que Te Amo — Los Temerarios','se-que-te-amo'],['Veinte años menos — Rómulo Caicedo','veinte-anos-menos'],['Lo Tienes Todo — Julión Álvarez y su Norteño Banda','lo-tienes-todo'],['Eso y Más — Joan Sebastian','eso-y-mas']].map(([titulo,id])=>({titulo,src:`assets/audio/${id}-climax.mp3`}));
 const original='Amor mío este año no fue como esperamos en muchos aspectos más sin embargo me enseñaste a ser más fuerte y quererte más eres una persona admirable y deseo de todo corazón que este año que finaliza quede atrás para empezar nuevamente, Historias y aventuras juntos no olvides que siempre cuentas conmigo Juntos hasta el final 🙏🏻🫶🏼❤️ Se te ama';
 Object.assign(c.pareja,{nombreA:'Tu amor',nombreB:'Ramirez',nombreCompletoA:'Con todo mi amor',nombreCompletoB:'Ramirez',apodos:['Amor mío','Mi amor'],apodo:'Amor mío',fechaInicio:'',anioInicio:'',aniosManual:0,fechaCodigo:'',ciudad:'',primeraCita:'',cancion:tracks[0].titulo,artista:'Los Temerarios',viajes:[],dificiles:['Este año no fue como esperábamos en muchos aspectos.'],anecdota:'Me enseñaste a ser más fuerte y a quererte más.',culpableAnecdota:2,gustosB:['Amor','Compañía','Aventuras','Esperanza','Recuerdos'],suenos:['Empezar una nueva etapa juntos','Vivir nuevas historias y aventuras','Seguir apoyándonos hasta el final'],mensajeFinal:original});
 Object.assign(c.fotos,{hero:'assets/fotos/hero.webp',perfilB:foto(2),perfilPareja:foto(8),t0:foto(1),t1:foto(5),t2:foto(7),t3:foto(11),t4:foto(3),t5:foto(6),t6:foto(9),t7:foto(12),final:foto(10),puzzle:foto(8),puzzle2:foto(2),postCreditos:foto(12)});
@@ -58,7 +58,7 @@ ep('Guardar lo bonito','Entre los aprendizajes del año también hay cariño que
 ['montanas','Deseo que sigamos sumando recuerdos','que podamos mirar con cariño.'],
 ['cascada','Y cuando necesites una palabra bonita,','que encuentres estas.'],
 ['estrellas','Ramirez, se te ama.','Hoy y en cada nueva página.']]),
-ep('Quererte también en lo cotidiano','El amor que deseo cuidar con tiempo, atención y pequeños gestos.',0,[
+ep('Quererte también en lo cotidiano','El amor que deseo cuidar con tiempo, atención y pequeños gestos.',3,[
 [6,'Quiero seguir encontrando maneras','de hacerte sentir mi cariño.'],
 ['bosque','Escucharte sin prisas.','Disfrutar una conversación contigo.'],
 ['lago','Preguntarte qué sueñas','y acompañarte en lo que te ilusiona.'],
@@ -91,6 +91,6 @@ original,
 'Con todo mi amor.\nJuntos hasta el final.'
 ].join('\n\n');
 c.final={titulo:'Ramirez, juntos hasta el final',imagen:foto(10),sinopsis:'Una carta de corazón, cinco preguntas y nuestras doce fotografías en un montaje especial.',preguntas:['¿Qué sentiste al recorrer este regalo?','¿Qué aprendizaje de este año te gustaría conservar?','¿Qué te gustaría que cuidemos más en nuestra nueva etapa?','¿Qué historia o aventura sueñas con vivir juntos?','¿Qué quieres decirme después de leer estas palabras?'],carta:()=>carta};
-c.creditos=[['Para','Ramirez'],['Con todo mi amor','Siempre cuentas conmigo'],['Nuestra fuerza','Aprender a querernos más'],['Banda sonora','Los Temerarios · Rómulo Caicedo · Julión Álvarez'],['Nuestra promesa','Juntos hasta el final']];
+c.creditos=[['Para','Ramirez'],['Con todo mi amor','Siempre cuentas conmigo'],['Nuestra fuerza','Aprender a querernos más'],['Banda sonora','Los Temerarios · Rómulo Caicedo · Julión Álvarez · Joan Sebastian'],['Nuestra promesa','Juntos hasta el final']];
 c.postCreditos={imagen:foto(12),etiqueta:'NUESTRO PRÓXIMO CAPÍTULO',texto:'Amor mío, todavía hay mucho por vivir.',anuncio:'Nuevas historias. Nuevas aventuras. Juntos.',subtitulo:'Juntos hasta el final. 🙏🏻🫶🏼❤️',sorpresa:'Vuelve cuando quieras sentir este cariño cerca. Aquí están nuestras fotografías y mi deseo de empezar nuevamente contigo. Se te ama.'};
 })();
