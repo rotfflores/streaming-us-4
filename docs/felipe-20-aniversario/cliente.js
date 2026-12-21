@@ -16,8 +16,8 @@ window.TDN={
     "fechaCodigo": "",
     "ciudad": "",
     "primeraCita": "",
-    "cancion": "Sé Que Te Amo — Los Temerarios",
-    "artista": "Los Temerarios",
+    "cancion": "Amor del Bueno — Reyli Barba",
+    "artista": "Reyli Barba",
     "viajes": [],
     "dificiles": [],
     "anecdota": "Hace 20 años comenzó nuestra historia de amor y, delante de Dios, prometimos amarnos y caminar juntos por la vida...",
@@ -67,8 +67,8 @@ window.TDN={
       "Mi Meta Contigo — Banda Los Sebastianes",
       "De Ti Enamorado — Banda MS"
     ],
-    "musica": "assets/audio/se-que-te-amo-climax.mp3",
-    "videoFinal": "assets/video/20-anos-juntos.mp4",
+    "musica": "assets/audio/amor-del-bueno-boda.mp3",
+    "videoFinal": "assets/video/20-anos-juntos-reyli.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -107,8 +107,8 @@ window.TDN={
       "anio": 2026,
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-01.webp",
-      "musica": "assets/audio/se-que-te-amo-climax.mp3",
-      "cancion": "Sé Que Te Amo — Los Temerarios",
+      "musica": "assets/audio/amor-del-bueno-boda.mp3",
+      "cancion": "Amor del Bueno — Reyli Barba",
       "top10": true,
       "sinopsis": "El comienzo de nuestra historia: una promesa de amor que hoy cumple veinte años.",
       "creditos": [
@@ -126,7 +126,7 @@ window.TDN={
         ],
         [
           "Banda sonora",
-          "Sé Que Te Amo — Los Temerarios"
+          "Amor del Bueno — Reyli Barba"
         ]
       ],
       "episodios": [
@@ -134,8 +134,8 @@ window.TDN={
           "titulo": "Delante de Dios",
           "descripcion": "El comienzo de nuestra historia: una promesa de amor que hoy cumple veinte años.",
           "duracion": 108,
-          "musica": "assets/audio/se-que-te-amo-climax.mp3",
-          "cancion": "Sé Que Te Amo — Los Temerarios",
+          "musica": "assets/audio/amor-del-bueno-boda.mp3",
+          "cancion": "Amor del Bueno — Reyli Barba",
           "escenas": [
             {
               "img": "assets/fotos/foto-01.webp",
@@ -260,7 +260,7 @@ window.TDN={
               ]
             },
             {
-              "img": "assets/ambiente/bosque.webp",
+              "img": "assets/fotos/foto-25.webp",
               "texto": [
                 "Quiero agradecer también lo cotidiano.",
                 "El tiempo compartido y la oportunidad de estar juntos."
@@ -274,7 +274,7 @@ window.TDN={
               ]
             },
             {
-              "img": "assets/ambiente/lago.webp",
+              "img": "assets/fotos/foto-26.webp",
               "texto": [
                 "Deseo que siempre encontremos espacio",
                 "para escucharnos con calma."
