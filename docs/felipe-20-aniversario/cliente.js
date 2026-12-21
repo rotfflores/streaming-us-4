@@ -141,7 +141,7 @@ window.TDN={
               "img": "assets/fotos/foto-01.webp",
               "texto": [
                 "Hace 20 años comenzó nuestra historia de amor.",
-                "Felipe, hoy quiero volver a ese comienzo."
+                "Mi amorcito, hoy quiero volver a ese comienzo."
               ]
             },
             {
