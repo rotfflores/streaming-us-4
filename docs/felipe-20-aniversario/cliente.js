@@ -2,9 +2,9 @@ window.TDN={
   "paquete": 79,
   "pareja": {
     "nombreA": "Tu esposa",
-    "nombreB": "Felipe",
+    "nombreB": "Mi amorcito",
     "nombreCompletoA": "Con todo mi amor",
-    "nombreCompletoB": "Mi esposo Felipe",
+    "nombreCompletoB": "Mi amorcito",
     "apodos": [
       "Mi esposo",
       "Mi amor"
@@ -34,7 +34,8 @@ window.TDN={
       "Cuidar nuestro matrimonio con amor",
       "Compartir nuevas metas y recuerdos"
     ],
-    "mensajeFinal": "Hace 20 años comenzó nuestra historia de amor y, delante de Dios, prometimos amarnos y caminar juntos por la vida..."
+    "mensajeFinal": "Hace 20 años comenzó nuestra historia de amor y, delante de Dios, prometimos amarnos y caminar juntos por la vida...",
+    "nombrePerfilB": "Felipe"
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
@@ -89,9 +90,9 @@ window.TDN={
     "coincidencia": 100,
     "clasificacion": "TP",
     "clasificacionTexto": "Nuestro aniversario número 20",
-    "heroTag": "PARA MI ESPOSO FELIPE",
+    "heroTag": "PARA MI AMORCITO",
     "heroTop": "20 años de nuestra historia de amor",
-    "sinopsis": "Hace 20 años, delante de Dios, prometimos amarnos y caminar juntos por la vida. Felipe, este regalo es para agradecer nuestra historia, celebrar nuestro matrimonio y seguir soñando contigo.",
+    "sinopsis": "Hace 20 años, delante de Dios, prometimos amarnos y caminar juntos por la vida. mi amorcito, este regalo es para agradecer nuestra historia, celebrar nuestro matrimonio y seguir soñando contigo.",
     "generos": [
       "Romance",
       "Aniversario 20",
@@ -114,7 +115,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mi esposo Felipe"
+          "Mi amorcito"
         ],
         [
           "Celebramos",
@@ -183,7 +184,7 @@ window.TDN={
             {
               "img": "assets/fotos/foto-04.webp",
               "texto": [
-                "Mi esposo Felipe: feliz aniversario número 20.",
+                "Mi amorcito: feliz aniversario número 20.",
                 "Gracias por compartir tu vida conmigo."
               ]
             },
@@ -214,7 +215,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mi esposo Felipe"
+          "Mi amorcito"
         ],
         [
           "Celebramos",
@@ -248,7 +249,7 @@ window.TDN={
               "video": "assets/ambiente/olas.mp4",
               "poster": "assets/ambiente/olas-poster.webp",
               "texto": [
-                "Gracias por ser parte de mi vida, Felipe.",
+                "Gracias por ser parte de mi vida, mi amorcito.",
                 "Por todo lo que significa compartir este camino."
               ]
             },
@@ -314,7 +315,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mi esposo Felipe"
+          "Mi amorcito"
         ],
         [
           "Celebramos",
@@ -340,7 +341,7 @@ window.TDN={
             {
               "img": "assets/fotos/foto-09.webp",
               "texto": [
-                "Felipe, cuando pienso en lo que viene,",
+                "Mi amorcito, cuando pienso en lo que viene,",
                 "deseo seguir compartiéndolo contigo."
               ]
             },
@@ -403,7 +404,7 @@ window.TDN={
     {
       "num": 3,
       "tipo": "pelicula",
-      "titulo": "Te sigo eligiendo, Felipe",
+      "titulo": "Te sigo eligiendo, mi amorcito",
       "anio": 2026,
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-13.webp",
@@ -414,7 +415,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mi esposo Felipe"
+          "Mi amorcito"
         ],
         [
           "Celebramos",
@@ -431,7 +432,7 @@ window.TDN={
       ],
       "episodios": [
         {
-          "titulo": "Te sigo eligiendo, Felipe",
+          "titulo": "Te sigo eligiendo, mi amorcito",
           "descripcion": "Una dedicatoria para mi esposo: el amor que deseo renovar cada día.",
           "duracion": 108,
           "musica": "assets/audio/de-ti-enamorado-climax.mp3",
@@ -483,7 +484,7 @@ window.TDN={
             {
               "img": "assets/fotos/foto-16.webp",
               "texto": [
-                "Mi esposo Felipe, te sigo eligiendo.",
+                "Mi amorcito, te sigo eligiendo.",
                 "Quiero seguir escribiendo nuestra historia contigo."
               ]
             },
@@ -513,7 +514,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mi esposo Felipe"
+          "Mi amorcito"
         ],
         [
           "Nuestro aniversario",
@@ -560,7 +561,7 @@ window.TDN={
             {
               "img": "assets/fotos/foto-19.webp",
               "texto": [
-                "Felipe, deseo seguir dando valor",
+                "Mi amorcito, deseo seguir dando valor",
                 "a la promesa que hicimos delante de Dios."
               ]
             },
@@ -635,7 +636,7 @@ window.TDN={
             {
               "img": "assets/ambiente/amanecer.webp",
               "texto": [
-                "Felipe, quiero seguir cuidando lo nuestro.",
+                "Mi amorcito, quiero seguir cuidando lo nuestro.",
                 "Un día, una conversación, un abrazo a la vez."
               ]
             }
@@ -696,7 +697,7 @@ window.TDN={
             {
               "img": "assets/ambiente/amanecer.webp",
               "texto": [
-                "Feliz aniversario, mi esposo Felipe.",
+                "Feliz aniversario, mi amorcito.",
                 "Por nosotros y por muchos años más."
               ]
             }
@@ -724,13 +725,13 @@ window.TDN={
       "texto": "Nuestros próximos capítulos: deseos de compañía, proyectos y nuevos recuerdos."
     },
     {
-      "titulo": "Te sigo eligiendo, Felipe",
+      "titulo": "Te sigo eligiendo, mi amorcito",
       "img": "assets/fotos/foto-13.webp",
       "texto": "Una dedicatoria para mi esposo: el amor que deseo renovar cada día."
     }
   ],
   "final": {
-    "titulo": "Felipe, por muchos años más",
+    "titulo": "Mi amorcito, por muchos años más",
     "imagen": "assets/fotos/foto-23.webp",
     "sinopsis": "Mi carta para ti, cinco preguntas y un recorrido por nuestras fotografías.",
     "preguntas": [
@@ -744,7 +745,7 @@ window.TDN={
   "creditos": [
     [
       "Para",
-      "Mi esposo Felipe"
+      "Mi amorcito"
     ],
     [
       "De",
@@ -766,10 +767,10 @@ window.TDN={
   "postCreditos": {
     "imagen": "assets/fotos/foto-24.webp",
     "etiqueta": "NUESTRA HISTORIA CONTINÚA",
-    "texto": "Felipe, por muchos años más juntos.",
+    "texto": "Mi amorcito, por muchos años más juntos.",
     "anuncio": "La próxima temporada la seguimos escribiendo nosotros.",
     "subtitulo": "Feliz aniversario número 20, mi amor.",
     "sorpresa": "Hace veinte años prometimos caminar juntos. Hoy quiero seguir haciéndolo contigo, con todo mi amor."
   }
 };
-window.TDN.final.carta=()=>"Mi esposo Felipe:\n\nHace 20 años comenzó nuestra historia de amor y, delante de Dios, prometimos amarnos y caminar juntos por la vida...\n\nHoy celebramos nuestro aniversario número 20. Al mirar la fotografía de nuestra boda, vuelvo a pensar en todo lo que significó esa promesa: unir nuestras vidas, amarnos y caminar juntos. Me emociona que ese comienzo forme parte de nuestra historia.\n\nQuiero darte las gracias por compartir este camino conmigo. Gracias por estos veinte años, por los recuerdos que hoy podemos mirar y por el lugar que tienes en mi vida. Este regalo nace del deseo de detenerme y decirte cuánto valoro que seas mi esposo.\n\nEstas fotografías son una manera de volver a acercarnos a lo vivido. No hace falta que una imagen lo cuente todo para que tenga un valor inmenso. Basta con reconocer que ahí estamos nosotros, formando parte de la misma historia.\n\nDeseo seguir cuidando nuestro matrimonio. Quiero escucharte con atención, encontrar tiempo para nosotros y demostrarte mi amor con pequeños gestos. Que podamos hablarnos con confianza y tratarnos con respeto y ternura.\n\nTambién quiero mirar hacia adelante contigo. Me ilusiona que sigamos compartiendo metas, haciendo planes y sumando recuerdos. Deseo que tus sueños encuentren mi compañía y que podamos seguir construyendo los nuestros.\n\nHace veinte años prometimos caminar juntos por la vida. Hoy, al celebrar nuestro aniversario, quiero renovar ese deseo: seguir a tu lado, cuidar nuestro amor y agradecer cada nuevo capítulo que podamos compartir.\n\nFelipe, recibe estas canciones, estas fotografías y estas palabras con todo mi cariño. Ojalá que al volver a este regalo encuentres una forma de sentir cerca lo que hoy quiero decirte.\n\nFeliz aniversario número 20, mi amor.\nPor nuestra historia y por todo lo que nos queda por vivir.\n\nCon todo mi amor,\nTu esposa.";
+window.TDN.final.carta=()=>"Mi amorcito:\n\nHace 20 años comenzó nuestra historia de amor y, delante de Dios, prometimos amarnos y caminar juntos por la vida...\n\nHoy celebramos nuestro aniversario número 20. Al mirar la fotografía de nuestra boda, vuelvo a pensar en todo lo que significó esa promesa: unir nuestras vidas, amarnos y caminar juntos. Me emociona que ese comienzo forme parte de nuestra historia.\n\nQuiero darte las gracias por compartir este camino conmigo. Gracias por estos veinte años, por los recuerdos que hoy podemos mirar y por el lugar que tienes en mi vida. Este regalo nace del deseo de detenerme y decirte cuánto valoro que seas mi esposo.\n\nEstas fotografías son una manera de volver a acercarnos a lo vivido. No hace falta que una imagen lo cuente todo para que tenga un valor inmenso. Basta con reconocer que ahí estamos nosotros, formando parte de la misma historia.\n\nDeseo seguir cuidando nuestro matrimonio. Quiero escucharte con atención, encontrar tiempo para nosotros y demostrarte mi amor con pequeños gestos. Que podamos hablarnos con confianza y tratarnos con respeto y ternura.\n\nTambién quiero mirar hacia adelante contigo. Me ilusiona que sigamos compartiendo metas, haciendo planes y sumando recuerdos. Deseo que tus sueños encuentren mi compañía y que podamos seguir construyendo los nuestros.\n\nHace veinte años prometimos caminar juntos por la vida. Hoy, al celebrar nuestro aniversario, quiero renovar ese deseo: seguir a tu lado, cuidar nuestro amor y agradecer cada nuevo capítulo que podamos compartir.\n\nmi amorcito, recibe estas canciones, estas fotografías y estas palabras con todo mi cariño. Ojalá que al volver a este regalo encuentres una forma de sentir cerca lo que hoy quiero decirte.\n\nFeliz aniversario número 20, mi amor.\nPor nuestra historia y por todo lo que nos queda por vivir.\n\nCon todo mi amor,\nTu esposa.";

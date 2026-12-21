@@ -620,7 +620,7 @@
       <h1>¿Quién está viendo?</h1>
       <div class="profile-list">${Object.entries(PROFILES).map(([k, p]) => `
         <button class="profile" data-p="${k}"><div class="pic" style="background:${p.color}">${p.img ? `<img class="media-img" src="${esc(p.img)}" alt="">` : `<span class="initial">${esc(p.mark || initial(p.name))}</span>`}</div>
-        <span class="name">${esc(p.name)}</span></button>`).join("")}</div>
+        <span class="name">${esc(k === "b" ? (P.nombrePerfilB || p.name) : p.name)}</span></button>`).join("")}</div>
       <button class="btn btn-outline" id="manage">Administrar perfiles</button></div>`;
     renderLogos();
     $("#manage").onclick = () => toast("Solo hay dos perfiles en esta casa ❤️");
