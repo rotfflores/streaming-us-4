@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Boleto de estreno | Temporadas de Nosotros</title>
+  <title>Boleto de estreno | Temporadas de Nosotras</title>
   <meta name="robots" content="noindex, nofollow">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
@@ -39,13 +39,13 @@
     }
   </style>
   <script src="config.js?v=20261006-2"></script>
-  <script src="cliente.js?v=20261211-acceso2"></script>
+  <script src="cliente.js?v=ari-aniversario-2"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
 <body>
   <div class="ticket">
     <div class="t-main">
-      <div class="logo" id="logo">TEMPORADAS DE NOSOTROS</div>
+      <div class="logo" id="logo">TEMPORADAS DE NOSOTRAS</div>
       <div class="t-kicker">ESTRENO EXCLUSIVO · 1 ENTRADA</div>
       <h1 id="who"></h1>
       <p id="sub"></p>
@@ -87,7 +87,7 @@
       else document.getElementById("qr").textContent = "No se pudo cargar el generador de QR (sin conexión).";
       document.getElementById("png").onclick = () => {
         const c = document.querySelector("#qr canvas"); if (!c) return;
-        const a = document.createElement("a"); a.download = "qr-temporadas-de-nosotros.png"; a.href = c.toDataURL("image/png"); a.click();
+        const a = document.createElement("a"); a.download = "qr-temporadas-de-nosotras.png"; a.href = c.toDataURL("image/png"); a.click();
       };
     })();
   </script>
