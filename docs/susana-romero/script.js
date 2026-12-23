@@ -88,7 +88,7 @@
     const scene = (ep.escenas || []).find((x) => x.img);
     return ep.imagen || scene?.poster || scene?.img || ep.season.imagen || "";
   };
-  const epUrl = (ep) => `episodio.html?t=${ep.t}&e=${ep.e}`;
+  const epUrl = (ep) => `episodio.html?revision=sin-apodos-2&t=${ep.t}&e=${ep.e}`;
   const epMin = (ep) => `${Math.max(1, Math.round((ep.duracion || 75) / 60))} min`;
 
   const KEY = "susana-romero_v1";
@@ -130,11 +130,11 @@
     if (page === "splash") return true;
     const goTo = (u) => { const target = new URL(u, location.href); target.searchParams.set("acceso", "20261211-2"); location.replace(target.href); return false; };
     const here = (location.pathname.split("/").pop() || "index.html") + location.search;
-    if (!estrenoOk()) return goTo("splash.html");
-    if (!ss.get("susana-romero_intro")) { if (page !== "home") ss.set("susana-romero_return", here); return goTo("splash.html"); }
-    if (!authOk()) return page === "password" ? true : goTo("password.html");
-    if (page === "password") return goTo("profiles.html");
-    if (page !== "profiles" && !ss.get("susana-romero_who")) { if (page !== "home") ss.set("susana-romero_return", here); return goTo("profiles.html"); }
+    if (!estrenoOk()) return goTo("splash.html?revision=sin-apodos-2");
+    if (!ss.get("susana-romero_intro")) { if (page !== "home") ss.set("susana-romero_return", here); return goTo("splash.html?revision=sin-apodos-2"); }
+    if (!authOk()) return page === "password" ? true : goTo("password.html?revision=sin-apodos-2");
+    if (page === "password") return goTo("profiles.html?revision=sin-apodos-2");
+    if (page !== "profiles" && !ss.get("susana-romero_who")) { if (page !== "home") ss.set("susana-romero_return", here); return goTo("profiles.html?revision=sin-apodos-2"); }
     return true;
   }
 
@@ -295,21 +295,21 @@
     const n = nextEp();
     if (n) items.push({ t: `Sigue viendo: ${n.titulo}`, s: epLabel(n), img: epImg(n), seed: n.id, url: epUrl(n) });
     SEASONS.filter((s) => !s.episodios.some((e) => isDone(e.id)) && s !== n?.season).slice(0, 4)
-      .forEach((s) => items.push({ t: `${kindName(s)} disponible: ${s.titulo}`, s: String(s.anio), img: s.imagen, seed: "s" + s.num, url: `temporada.html?t=${s.num}` }));
-    items.push({ t: `Ya disponible: ${C.final.titulo}`, s: "Solo para ti", img: C.final.imagen, seed: "final", url: "final.html" });
-    items.push({ t: "Estreno: " + C.sitio.titulo, s: `${SEASONS.filter(isMovie).length} películas y ${SEASONS.filter((s) => !isMovie(s)).length} serie original para ${P.nombreB}`, img: F.hero, seed: "hero", url: "index.html" });
+      .forEach((s) => items.push({ t: `${kindName(s)} disponible: ${s.titulo}`, s: String(s.anio), img: s.imagen, seed: "s" + s.num, url: `temporada.html?revision=sin-apodos-2&t=${s.num}` }));
+    items.push({ t: `Ya disponible: ${C.final.titulo}`, s: "Solo para ti", img: C.final.imagen, seed: "final", url: "final.html?revision=sin-apodos-2" });
+    items.push({ t: "Estreno: " + C.sitio.titulo, s: `${SEASONS.filter(isMovie).length} películas y ${SEASONS.filter((s) => !isMovie(s)).length} serie original para ${P.nombreB}`, img: F.hero, seed: "hero", url: "index.html?revision=sin-apodos-2" });
     return items;
   }
 
   function renderNav(active) {
-    const links = [["home", "Inicio", "index.html"], ["movies", "Películas", "index.html?ver=peliculas"], ["series", "Series", "index.html?ver=series"], ["games", "Juegos", "juegos.html"], ["list", "Mi lista", "index.html#mi-lista"], ["new", "Novedades", "index.html#novedades"]];
+    const links = [["home", "Inicio", "index.html?revision=sin-apodos-2"], ["movies", "Películas", "index.html?revision=sin-apodos-2&ver=peliculas"], ["series", "Series", "index.html?revision=sin-apodos-2&ver=series"], ["games", "Juegos", "juegos.html?revision=sin-apodos-2"], ["list", "Mi lista", "index.html?revision=sin-apodos-2#mi-lista"], ["new", "Novedades", "index.html?revision=sin-apodos-2#novedades"]];
     const pr = profile(), notes = notifications();
     const sig = notes.map((n) => n.t).join("|");
     const unread = S.notifSeen === sig ? 0 : notes.length;
     const nav = h(`<header class="nav" id="nav">
       <button class="nav-burger" aria-label="Abrir menú">${I.burger}</button>
-      <a href="index.html" class="logo-mono" aria-label="Inicio">T</a>
-      <a href="index.html" class="logo full" data-logo="TEMPORADAS DE NOSOTROS"></a>
+      <a href="index.html?revision=sin-apodos-2" class="logo-mono" aria-label="Inicio">T</a>
+      <a href="index.html?revision=sin-apodos-2" class="logo full" data-logo="TEMPORADAS DE NOSOTROS"></a>
       <ul class="nav-links">${links.map(([k, l, u]) => `<li><a href="${u}" class="${k === active ? "active" : ""}">${l}</a></li>`).join("")}</ul>
       <div class="nav-right">
         <form class="search-box" role="search"><button type="button" class="nav-ico s-btn" aria-label="Buscar">${I.search}</button><input type="search" placeholder="Títulos, momentos…" aria-label="Buscar"></form>
@@ -317,17 +317,17 @@
           <div class="dropdown">${notes.map((n) => `<a class="notif" href="${n.url}"><span class="nthumb">${media(n.img, "", n.seed)}</span><span><b>${esc(n.t)}</b><small>${esc(n.s)}</small></span></a>`).join("")}</div></div>
         <div class="profile-menu"><button class="pm-btn" aria-label="Menú de perfil">${avatarHtml(pr)}</button><span class="caret hide-sm">${I.caret}</span>
           <div class="dropdown">
-            <a href="index.html">${avatarHtml(pr)} Perfil de ${esc(pr.name)}</a>
-            <a href="profiles.html" data-switch>${avatarHtml(pr === PROFILES.b ? PROFILES.pareja : PROFILES.b)} ${esc(pr === PROFILES.b ? PROFILES.pareja.name : PROFILES.b.name)}</a>
-            <hr><a href="profiles.html" data-switch>Cambiar de perfil</a>
-            <a href="splash.html">Ver la intro otra vez</a>
+            <a href="index.html?revision=sin-apodos-2">${avatarHtml(pr)} Perfil de ${esc(pr.name)}</a>
+            <a href="profiles.html?revision=sin-apodos-2" data-switch>${avatarHtml(pr === PROFILES.b ? PROFILES.pareja : PROFILES.b)} ${esc(pr === PROFILES.b ? PROFILES.pareja.name : PROFILES.b.name)}</a>
+            <hr><a href="profiles.html?revision=sin-apodos-2" data-switch>Cambiar de perfil</a>
+            <a href="splash.html?revision=sin-apodos-2">Ver la intro otra vez</a>
             <button type="button" data-reset>Reiniciar progreso</button>
           </div></div>
       </div></header>`);
     const drawer = h(`<nav class="drawer" aria-label="Menú">
-      <div class="drawer-head">${avatarHtml(pr)}<div><b>${esc(pr.name)}</b><br><a href="profiles.html" data-switch style="padding:0;color:var(--netflix-gray);font-size:.85rem">Cambiar perfil</a></div></div>
+      <div class="drawer-head">${avatarHtml(pr)}<div><b>${esc(pr.name)}</b><br><a href="profiles.html?revision=sin-apodos-2" data-switch style="padding:0;color:var(--netflix-gray);font-size:.85rem">Cambiar perfil</a></div></div>
       ${links.map(([k, l, u]) => `<a href="${u}" class="${k === active ? "active" : ""}">${l}</a>`).join("")}
-      <a href="final.html">${esc(C.final.titulo)}</a>
+      <a href="final.html?revision=sin-apodos-2">${esc(C.final.titulo)}</a>
       <button type="button" data-reset>Reiniciar progreso</button></nav>`);
     const back = h('<div class="drawer-backdrop"></div>');
     document.body.prepend(back); document.body.prepend(drawer); document.body.prepend(nav);
@@ -345,7 +345,7 @@
     const sb = $(".search-box", nav), input = $("input", sb);
     $(".s-btn", sb).onclick = () => { sb.classList.toggle("open"); if (sb.classList.contains("open")) input.focus(); };
     input.addEventListener("blur", () => { if (!input.value) sb.classList.remove("open"); });
-    sb.addEventListener("submit", (e) => { e.preventDefault(); if (active !== "home") go(`index.html?q=${encodeURIComponent(input.value)}`); });
+    sb.addEventListener("submit", (e) => { e.preventDefault(); if (active !== "home") go(`index.html?revision=sin-apodos-2&q=${encodeURIComponent(input.value)}`); });
     if (active === "home") input.addEventListener("input", () => runSearch(input.value));
 
     // Campana y perfil: hover en desktop, toque en móvil
@@ -357,7 +357,7 @@
     $$("[data-switch]", document).forEach((a) => a.addEventListener("click", () => ss.del("susana-romero_who")));
     $$("[data-reset]", document).forEach((b) => b.addEventListener("click", () => {
       if (confirm("¿Reiniciar todo el progreso de la serie? Se borrarán episodios vistos y respuestas.")) {
-        ls.del(KEY); location.href = "index.html";
+        ls.del(KEY); location.href = "index.html?revision=sin-apodos-2";
       }
     }));
     return nav;
@@ -407,9 +407,9 @@
     if (kind === "season") {
       const s = seasonByNum(id);
       if (!seasonUnlocked(s)) return toast(`🔒 La Temporada ${s.num} se desbloquea al terminar la anterior`);
-      return expandTo(card, `temporada.html?t=${s.num}`);
+      return expandTo(card, `temporada.html?revision=sin-apodos-2&t=${s.num}`);
     }
-    if (kind === "final") return expandTo(card, "final.html");
+    if (kind === "final") return expandTo(card, "final.html?revision=sin-apodos-2");
     if (kind === "extra") return openModal(C.extras[+id], "x" + id);
   }
 
@@ -503,7 +503,7 @@
       if (a === "list") { const on = toggleList(key, label); e.target.closest("button").innerHTML = on ? I.check : I.plus; refreshList(); }
       if (a === "like") { S.liked[key] = !S.liked[key]; save(); e.target.closest("button").classList.toggle("on", S.liked[key]); toast(S.liked[key] ? "¡Calificado! Obvio que te encanta 💘" : "Calificación quitada"); }
       if (a === "more") {
-        if (kind === "ep") return go(`temporada.html?t=${epById(id).t}#ep-${id}`);
+        if (kind === "ep") return go(`temporada.html?revision=sin-apodos-2&t=${epById(id).t}#ep-${id}`);
         return cardAction(card);
       }
     });
@@ -576,7 +576,7 @@
       Sound.tadum();
       setTimeout(() => { $("#start").remove(); $("#tadum").classList.add("run"); }, 220);
       ss.set("susana-romero_intro", 1);
-      setTimeout(() => (location.href = authOk() ? "profiles.html?acceso=20261211-2" : "password.html?acceso=20261211-2"), 5000);
+      setTimeout(() => (location.href = authOk() ? "profiles.html?revision=sin-apodos-2&acceso=20261211-2" : "password.html?revision=sin-apodos-2&acceso=20261211-2"), 5000);
     };
     $("#go").onclick = start;
     $("#splash").addEventListener("click", (e) => { if (!e.target.closest(".splash-mute")) start(); });
@@ -605,7 +605,7 @@
       if ([C.acceso.password, ...(C.acceso.passwordAliases || [])].some(value => norm(value) === ok) || (C.acceso.demo && pw.value.trim())) {
         ls.set("susana-romero_auth", norm(C.acceso.password));
         ss.set("susana-romero_auth", norm(C.acceso.password));
-        showLoader(900, () => (location.href = "profiles.html?acceso=20261211-2"));
+        showLoader(900, () => (location.href = "profiles.html?revision=sin-apodos-2&acceso=20261211-2"));
       } else { f.classList.add("err"); $(".auth-box").classList.add("shake"); setTimeout(() => $(".auth-box").classList.remove("shake"), 500); }
     });
     pw.addEventListener("input", () => f.classList.remove("err"));
@@ -629,7 +629,7 @@
       b.classList.add("chosen"); $("#profiles").classList.add("leaving");
       setTimeout(() => showLoader(1100, () => {
         const back = ss.get("susana-romero_return"); ss.del("susana-romero_return");
-        location.href = back || "index.html";
+        location.href = (back ? (() => { const u = new URL(back, location.href); u.searchParams.set("revision", "sin-apodos-2"); return u.href; })() : "index.html?revision=sin-apodos-2");
       }), 450);
     }));
   }
@@ -687,7 +687,7 @@
       row("top10", "Top series en tu corazón", series.map((x, i) => topCard(x, i + 1)).join(""));
     else rowsEl.innerHTML =
       (continuing.length ? row("continuar", `Continuar viendo como ${esc(pr.name)}`, continuing.map((e) => epCard(e, { progress: true })).join("")) : "") +
-      `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Un juego de nuestra historia</b><small>Memorama con nuestras fotos · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
+      `<a class="games-promo" href="juegos.html?revision=sin-apodos-2"><span class="games-promo-mark">🎮</span><span><b>Un juego de nuestra historia</b><small>Memorama con nuestras fotos · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
       row("peliculas", "Películas de nosotros", SEASONS.filter(isMovie).map(seasonCard).join("")) +
       row("series", "Series de nosotros", SEASONS.filter((x) => !isMovie(x)).map(seasonCard).join("") + finalCard()) +
       row("top10", "Top 10 en tu corazón hoy", tops.map((s, i) => topCard(s, i + 1)).join("")) +
@@ -717,7 +717,7 @@
     bindCards(app);
 
     $("#hPlay").onclick = (e) => expandTo($(".hero"), playTarget);
-    $("#hInfo").onclick = () => expandTo($(".hero"), `temporada.html?t=${feat.num}`);
+    $("#hInfo").onclick = () => expandTo($(".hero"), `temporada.html?revision=sin-apodos-2&t=${feat.num}`);
     $("#hList").onclick = (e) => { const on = only ? toggleList("s:" + feat.num, feat.titulo) : toggleList("serie", C.sitio.titulo); e.currentTarget.innerHTML = `${on ? I.check : I.plus} Mi lista`; };
     $("#hMute").onclick = (e) => { Sound.muted = !Sound.muted; e.currentTarget.innerHTML = Sound.muted ? I.mute : I.vol; toast(Sound.muted ? "Sonido desactivado" : "Sonido activado"); };
 
@@ -798,8 +798,8 @@
     $("#sList").onclick = (e) => { const on = toggleList("s:" + s.num, s.titulo); e.currentTarget.innerHTML = `${on ? I.check : I.plus} Mi lista`; };
     if ($("#sel")) $("#sel").onchange = (e) => {
       const v = e.target.value;
-      if (v === "final") return go("final.html");
-      go(`temporada.html?t=${v}`);
+      if (v === "final") return go("final.html?revision=sin-apodos-2");
+      go(`temporada.html?revision=sin-apodos-2&t=${v}`);
     };
     const open = (el) => {
       const ep = epById(el.dataset.id);
@@ -817,8 +817,8 @@
   function pagePlayer() {
     document.body.classList.add("player-page");
     const ep = epById(`${param("t")}-${param("e")}`);
-    if (!ep) return location.replace("index.html");
-    if (!unlocked(ep)) { ss.set("susana-romero_toast", "🔒 Ese episodio aún está bloqueado"); return location.replace(`temporada.html?t=${ep.t}`); }
+    if (!ep) return location.replace("index.html?revision=sin-apodos-2");
+    if (!unlocked(ep)) { ss.set("susana-romero_toast", "🔒 Ese episodio aún está bloqueado"); return location.replace(`temporada.html?revision=sin-apodos-2&t=${ep.t}`); }
     document.title = `${epFull(ep)} | Temporadas de Nosotros`;
 
     const D = ep.duracion || 75, INTRO = 6;
@@ -985,7 +985,7 @@
       back10: () => seek(t - 10),
       fwd10: () => seek(t + 10),
       mute: () => { Sound.muted = !Sound.muted; if (!Sound.muted && vol === 0) vol = 0.8; applyVol(); },
-      next: () => { saveWatch(true); go(nxt ? epUrl(nxt) : "final.html"); },
+      next: () => { saveWatch(true); go(nxt ? epUrl(nxt) : "final.html?revision=sin-apodos-2"); },
       subs: () => { const on = !subsOn(); ls.set("susana-romero_subs", on); player.classList.toggle("no-subs", !on); $('[data-a="subs"]').classList.toggle("off", !on); toast(on ? "Subtítulos: Español" : "Subtítulos desactivados"); },
       full: () => {
         if (isFs()) (document.exitFullscreen || document.webkitExitFullscreen).call(document);
@@ -996,7 +996,7 @@
     $$(".p-btn[data-a]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); actions[b.dataset.a](); poke(); }));
     document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full));
     skip.onclick = () => { seek(INTRO); play(); };
-    $("#back").onclick = () => { saveWatch(true); go(`temporada.html?t=${ep.t}`); };
+    $("#back").onclick = () => { saveWatch(true); go(`temporada.html?revision=sin-apodos-2&t=${ep.t}`); };
     addEventListener("keydown", (e) => {
       if (ended || e.target.closest("input, textarea")) return;
       const k = e.key.toLowerCase();
@@ -1047,12 +1047,12 @@
       };
       requestAnimationFrame(step);
       $(".credits-ui button", el).onclick = (e) => { e.stopPropagation(); close(); };
-      $(".end-back", el).onclick = (e) => { e.stopPropagation(); closed = true; music?.pause(); go("index.html"); };
+      $(".end-back", el).onclick = (e) => { e.stopPropagation(); closed = true; music?.pause(); go("index.html?revision=sin-apodos-2"); };
     }
 
     function endScreen() {
       const seasonEnd = ep.e === ep.season.episodios.length;
-      const target = nxt ? epUrl(nxt) : "final.html";
+      const target = nxt ? epUrl(nxt) : "final.html?revision=sin-apodos-2";
       const es = h(`<div class="endscreen"><button class="credits-back end-back" type="button" aria-label="Volver al inicio">${I.back}</button><div class="end-grid">
         <div class="end-left">
           <div class="inter-kicker" style="margin:0">${isMovie(ep.season) ? "Película terminada" : "Episodio completado"}</div>
@@ -1061,9 +1061,9 @@
           ${ep.recompensa ? `<div class="reward"><span class="gift">🎁</span><div><small>Recompensa desbloqueada</small>${esc(ep.recompensa)}</div></div>` : ""}
           <div class="end-links">
             <button class="btn btn-gray" id="again">${I.replay} Volver a ver</button>
-            ${ep.interaccion ? `<a class="btn btn-gray" href="juegos.html?j=${ep.id}">🎮 Jugar reto</a>` : ""}
-            <a class="btn btn-gray" href="temporada.html?t=${ep.t}">Ver ficha</a>
-            <a class="btn btn-gray" href="index.html">Explorar más títulos</a>
+            ${ep.interaccion ? `<a class="btn btn-gray" href="juegos.html?revision=sin-apodos-2&j=${ep.id}">🎮 Jugar reto</a>` : ""}
+            <a class="btn btn-gray" href="temporada.html?revision=sin-apodos-2&t=${ep.t}">Ver ficha</a>
+            <a class="btn btn-gray" href="index.html?revision=sin-apodos-2">Explorar más títulos</a>
           </div></div>
         <div class="next-card">
           <div class="thumb ${nxt && epImg(nxt) ? "" : "has-ph"}">${nxt ? media(epImg(nxt), nxt.titulo, nxt.id) : media(C.final.imagen, "Final", "final")}
@@ -1081,7 +1081,7 @@
       const label = nxt ? "Ver siguiente" : "Ver el final";
       if (!autoNext) $("#nextTxt").textContent = label;
       const iv = autoNext ? setInterval(() => { n--; $("#nextTxt").textContent = n > 0 ? `${label} en ${n}` : label; if (n <= 0) { clearInterval(iv); go(target); } }, 1000) : 0;
-      $(".end-back", es).onclick = () => { clearInterval(iv); go("index.html"); };
+      $(".end-back", es).onclick = () => { clearInterval(iv); go("index.html?revision=sin-apodos-2"); };
       $("#nextBtn").onclick = () => { clearInterval(iv); go(target); };
       $("#again").onclick = () => { clearInterval(iv); es.remove(); ended = false; t = 0; cur = -1; curBeat = -1; render(true); play(); };
     }
@@ -1101,7 +1101,7 @@
         <h1 style="margin:0">La Temporada Final está bloqueada</h1>
         <p style="color:var(--netflix-gray);margin:0">Has visto ${d} de ${EPS.length} episodios.</p>
         <div class="meter"><i style="width:${(d / EPS.length) * 100}%"></i></div>
-        <div class="actions" style="justify-content:center">${n ? `<a class="btn btn-play" href="${epUrl(n)}">${I.play} Continuar: T${n.t}:E${n.e}</a>` : ""}<a class="btn btn-gray" href="index.html">Inicio</a></div></div>`;
+        <div class="actions" style="justify-content:center">${n ? `<a class="btn btn-play" href="${epUrl(n)}">${I.play} Continuar: T${n.t}:E${n.e}</a>` : ""}<a class="btn btn-gray" href="index.html?revision=sin-apodos-2">Inicio</a></div></div>`;
       return;
     }
     const fin = C.final, saved = S.final?.respuestas || S.draft || [];
@@ -1134,7 +1134,7 @@
           ${C.media.audioRemitente ? `<p style="color:var(--netflix-gray);margin-top:1rem">Y un mensaje de voz de ${esc(P.nombreA)}:</p><audio controls preload="none" src="${esc(C.media.audioRemitente)}"></audio>` : ""}
           <div class="actions">
             ${(C.notificacion.whatsapp || C.notificacion.email || C.notificacion.endpoint) ? `<button class="btn btn-red" id="send">Compartir mis respuestas</button>` : ""}
-            <a class="btn btn-play" href="credits.html">${I.play} Ver créditos</a>
+            <a class="btn btn-play" href="credits.html?revision=sin-apodos-2">${I.play} Ver créditos</a>
           </div>
           ${(C.notificacion.whatsapp || C.notificacion.email || C.notificacion.endpoint) ? '<p style="color:var(--netflix-gray);font-size:.85rem">Al enviar se abrirá WhatsApp o tu correo con tus respuestas listas.</p>' : ""}
         </div>
@@ -1220,7 +1220,7 @@
           <div class="surprise">
             <button class="btn btn-red" id="sBtn">🎁 Ver sorpresa</button>
             <p class="surprise-text" id="sTxt">${esc(pc.sorpresa)}</p>
-            <div class="actions" style="justify-content:center"><a class="btn btn-gray" href="index.html">Volver al inicio</a></div>
+            <div class="actions" style="justify-content:center"><a class="btn btn-gray" href="index.html?revision=sin-apodos-2">Volver al inicio</a></div>
           </div></div></div>`;
     renderLogos();
     // Nuestra canción acompaña los créditos
@@ -1235,7 +1235,7 @@
     };
     requestAnimationFrame(step);
     $("#fast").onclick = (e) => { speed = 900; e.currentTarget.remove(); };
-    $("#back").onclick = () => go("index.html");
+    $("#back").onclick = () => go("index.html?revision=sin-apodos-2");
 
     function post() {
       $(".credits-ui")?.remove();
@@ -1523,7 +1523,7 @@
       const photoPairs = [F.t0, F.t1, F.t2, F.t3, F.t4, F.t5].filter(Boolean);
       const isAction = arcade.id === "flappy" || arcade.id === "racha";
       $("#app").innerHTML = `<main class="games-page game-detail">
-        <a class="games-back" href="juegos.html">${I.left} Todos los juegos</a>
+        <a class="games-back" href="juegos.html?revision=sin-apodos-2">${I.left} Todos los juegos</a>
         <div class="game-context"><span class="inter-kicker">Juegos de nosotros · ${esc(arcade.type)}</span><h1>${esc(arcade.name)}</h1><p>${esc(arcade.desc)}</p></div>
         <section class="game-panel ${isAction ? "arcade-panel" : ""}" aria-label="${esc(arcade.name)}">
           ${arcade.id === "puzzle" ? `<div class="photo-picker" aria-label="Elige una foto">${photoChoices.map((src, i) => `<button type="button" data-photo="${i}" class="${i === 0 ? "selected" : ""}" aria-label="Foto ${i + 1}" aria-pressed="${i === 0}"><img src="${esc(src)}" alt="Foto ${i + 1}"></button>`).join("")}</div>` : ""}
@@ -1538,7 +1538,7 @@
       const complete = () => {
         S.inter[`arcade:${arcade.id}`] = true; save(); Sound.chime();
         panel.innerHTML = `<div class="inter-done"><div class="check">${I.check}</div><h2 class="inter-title">¡Juego completado!</h2>
-          <div class="game-actions"><a class="btn btn-play" href="juegos.html?arcade=${arcade.id}">Volver a jugar</a><a class="btn btn-gray" href="juegos.html">Todos los juegos</a></div></div>`;
+          <div class="game-actions"><a class="btn btn-play" href="juegos.html?revision=sin-apodos-2&arcade=${arcade.id}">Volver a jugar</a><a class="btn btn-gray" href="juegos.html?revision=sin-apodos-2">Todos los juegos</a></div></div>`;
       };
       if (isAction) {
         window.TDNArcade?.mount(arcade.id, body, [F.t0, F.t1, F.t2, F.t3, F.t4, F.t5, F.t6, F.t7].filter(Boolean));
@@ -1563,14 +1563,14 @@
         <header class="games-header"><span class="inter-kicker">Una serie para jugar</span><h1>Juegos de nosotros</h1>
           <p>Juega cuando quieras, sin interrumpir las películas ni las series.</p></header>
         <h2 class="games-section-title">Para jugar ahora</h2>
-        <div class="games-grid arcade-grid">${arcades.map((item) => `<a class="game-card" href="juegos.html?arcade=${item.id}">
+        <div class="games-grid arcade-grid">${arcades.map((item) => `<a class="game-card" href="juegos.html?revision=sin-apodos-2&arcade=${item.id}">
           <span class="game-card-art">${media(item.img, item.name, item.id)}<span class="game-card-badge">${esc(item.type)}</span></span>
           <span class="game-card-copy"><small>${esc(item.desc)}</small><strong>${esc(item.name)}</strong><span>Jugar ahora ${I.right}</span></span></a>`).join("")}</div>
         ${games.length ? `<h2 class="games-section-title">Retos de la historia <small>${done} de ${games.length} completados</small></h2>
         <div class="games-grid">${games.map((ep) => {
           const raw = epImg(ep), img = isVideo(raw) ? ep.season.imagen : raw;
           const played = !!S.inter[ep.id];
-          return `<a class="game-card ${played ? "completed" : ""}" href="juegos.html?j=${ep.id}">
+          return `<a class="game-card ${played ? "completed" : ""}" href="juegos.html?revision=sin-apodos-2&j=${ep.id}">
             <span class="game-card-art">${media(img, ep.titulo, ep.id)}<span class="game-card-badge">${played ? "✓ Completado" : esc(names[ep.interaccion.tipo] || "Juego")}</span></span>
             <span class="game-card-copy"><small>${esc(epLabel(ep))}${isMovie(ep.season) ? ` · ${esc(ep.season.titulo)}` : ""}</small><strong>${esc(ep.titulo)}</strong><span>${played ? "Volver a jugar" : "Jugar ahora"} ${I.right}</span></span></a>`;
         }).join("")}</div>` : ""}</main>${footer()}`;
@@ -1580,7 +1580,7 @@
     const game = selected.interaccion;
     const [title, subtitle] = INTER_META[game.tipo]?.(game) || [selected.titulo, "Resuelve el reto"];
     $("#app").innerHTML = `<main class="games-page game-detail">
-      <a class="games-back" href="juegos.html">${I.left} Todos los juegos</a>
+      <a class="games-back" href="juegos.html?revision=sin-apodos-2">${I.left} Todos los juegos</a>
       <div class="game-context"><span class="inter-kicker">${esc(kindName(selected.season))} · ${esc(selected.season.titulo)}</span><h1>${esc(selected.titulo)}</h1></div>
       <section class="game-panel" aria-label="Juego de ${esc(selected.titulo)}">
         <span class="game-type">${esc(names[game.tipo] || "Juego")}</span>
@@ -1598,8 +1598,8 @@
       S.inter[selected.id] = true; save(); Sound.chime();
       panel.innerHTML = `<div class="inter-done"><div class="check">${I.check}</div>
         <h2 class="inter-title">${esc(game.ok || "¡Juego completado!")}</h2>
-        <div class="game-actions"><a class="btn btn-play" href="juegos.html">Ver más juegos</a>
-          <a class="btn btn-gray" href="${unlocked(selected) ? epUrl(selected) : `temporada.html?t=${selected.t}`}">${isMovie(selected.season) ? "Ver película" : "Ver episodio"}</a></div></div>`;
+        <div class="game-actions"><a class="btn btn-play" href="juegos.html?revision=sin-apodos-2">Ver más juegos</a>
+          <a class="btn btn-gray" href="${unlocked(selected) ? epUrl(selected) : `temporada.html?revision=sin-apodos-2&t=${selected.t}`}">${isMovie(selected.season) ? "Ver película" : "Ver episodio"}</a></div></div>`;
     };
     GAMES[game.tipo]($(".inter-body", panel), game, api, complete);
   }
