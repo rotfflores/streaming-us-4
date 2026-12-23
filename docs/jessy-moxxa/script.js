@@ -168,7 +168,34 @@
   };
 
   /* ================= 5. TRANSICIONES Y TOAST ================= */
+  let playerCleanup = null, inlinePlayer = false;
+  function openPlayer(url) {
+    const target = new URL(url, location.href);
+    if (target.origin !== location.origin || !target.pathname.endsWith('/episodio.html')) return false;
+    if (!epById(`${target.searchParams.get('t')}-${target.searchParams.get('e')}`)) return false;
+    // Conserva el gesto del botón al abrir el reproductor, también en Safari móvil.
+    playerCleanup?.();
+    hidePop();
+    $$('.nav, .drawer, .drawer-backdrop, .modal-backdrop, .toast, .loader').forEach(el => el.remove());
+    document.body.classList.remove('is-leaving', 'searching', 'credits-page');
+    document.body.style.overflow = '';
+    document.body.dataset.page = 'player';
+    history.pushState(null, '', target.href);
+    inlinePlayer = true;
+    pagePlayer(true);
+    return true;
+  }
+  addEventListener('popstate', () => { if (inlinePlayer) location.reload(); });
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (!a || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey || a.target === '_blank' || a.hasAttribute('download')) return;
+    const target = new URL(a.href, location.href);
+    if (target.origin !== location.origin || !target.pathname.endsWith('/episodio.html')) return;
+    e.preventDefault(); e.stopPropagation();
+    expandTo(a, target.href);
+  }, true);
   function go(url) {
+    if (openPlayer(url)) return;
     document.body.classList.add("is-leaving");
     setTimeout(() => (location.href = url), 260);
   }
@@ -188,7 +215,8 @@
     wrap.offsetWidth; // fuerza reflow
     Object.assign(wrap.style, { top: "0px", left: "0px", width: "100vw", height: "100vh", borderRadius: "0" });
     wrap.classList.add("go");
-    setTimeout(() => (location.href = url), 560);
+    if (openPlayer(url)) setTimeout(() => wrap.remove(), 560);
+    else setTimeout(() => (location.href = url), 560);
   }
 
   let toastTimer;
@@ -814,7 +842,7 @@
   }
 
   /* ================= 10. REPRODUCTOR ================= */
-  function pagePlayer() {
+  function pagePlayer(startFromGesture = false) {
     document.body.classList.add("player-page");
     const ep = epById(`${param("t")}-${param("e")}`);
     if (!ep) return location.replace("index.html");
@@ -863,7 +891,9 @@
     const player = $("#player"), sceneEls = $$(".scene"), sub = $("#sub"), intro = $("#intro"), skip = $("#skip");
     const fill = $("#fill"), knob = $("#knob"), buf = $("#buf"), timeEl = $("#time"), bar = $("#bar");
     const playBtn = $('[data-a="play"]'), muteBtn = $('[data-a="mute"]'), volR = $("#volR");
-    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    let playing = false, starting = false, playRequest = 0, disposed = false, frameId = 0, autoStart = 0;
+    let last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    const events = new AbortController();
 
     // --- Audio (música opcional) ---
     let vol = ls.get("jessy-moxxa_vol", 0.8);
@@ -885,22 +915,34 @@
     $('[data-a="subs"]').classList.toggle("off", !subsOn());
 
     function play() {
-      if (ended) return;
-      playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      if (ended || disposed || playing || starting) return;
+      starting = true;
+      const request = ++playRequest;
+      Sound.introAudio?.pause();
+      // play() debe ejecutarse dentro del toque, sin esperar a la intro ni a una navegación.
+      const audioStart = music?.play();
       const v = $(".scene.on video"); v?.play().catch(() => {});
-      flash(I.play); poke();
+      Promise.resolve(audioStart).then(() => {
+        if (request !== playRequest || disposed) return;
+        starting = false; playing = true; last = 0; playBtn.innerHTML = I.pause;
+        if (!music && t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
+        flash(I.play); poke();
+      }).catch(() => {
+        if (request !== playRequest || disposed) return;
+        starting = false; playing = false; playBtn.innerHTML = I.play;
+        v?.pause();
+        player.classList.add('controls-on');
+      });
     }
     function pause(showFlash = true) {
-      playing = false; playBtn.innerHTML = I.play;
+      ++playRequest; starting = false; playing = false; playBtn.innerHTML = I.play;
       music?.pause();
       $(".scene.on video")?.pause();
       if (showFlash) flash(I.pause);
       player.classList.add("controls-on");
       saveWatch(true);
     }
-    const toggle = () => (playing ? pause() : play());
+    const toggle = () => (playing || starting ? pause() : play());
     function flash(icon) { const b = $("#bigPlay"); $("span", b).innerHTML = icon; b.classList.remove("flash"); b.offsetWidth; b.classList.add("flash"); }
 
     function seek(to) {
@@ -938,18 +980,18 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
       if (playing) saveWatch();
     }
 
     function frame(ts) {
+      if (disposed) return;
       const dt = last ? Math.min(0.25, (ts - last) / 1000) : 0; last = ts;
       if (playing) {
         t += dt;
         if (t >= D) { t = D; finish(); }
         render();
       }
-      requestAnimationFrame(frame);
+      frameId = requestAnimationFrame(frame);
     }
 
     // --- Controles auto-ocultables ---
@@ -963,6 +1005,7 @@
     // Tocar la imagen: con mouse pausa/reanuda; en táctil, primero muestra controles
     player.addEventListener("pointerup", (e) => {
       if (ended || e.target.closest(".p-top, .p-bottom, .skip-intro, .endscreen, .title-credits")) return;
+      if (!playing && !starting) return play();
       if (e.pointerType === "mouse") return toggle();
       if (!player.classList.contains("controls-on")) poke(); else toggle();
     });
@@ -994,7 +1037,7 @@
       }
     };
     $$(".p-btn[data-a]").forEach((b) => b.addEventListener("click", (e) => { e.stopPropagation(); actions[b.dataset.a](); poke(); }));
-    document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full));
+    document.addEventListener("fullscreenchange", () => ($('[data-a="full"]').innerHTML = isFs() ? I.unfull : I.full), { signal: events.signal });
     skip.onclick = () => { seek(INTRO); play(); };
     $("#back").onclick = () => { saveWatch(true); go(`temporada.html?t=${ep.t}`); };
     addEventListener("keydown", (e) => {
@@ -1007,8 +1050,8 @@
       else if (k === "m") actions.mute();
       else if (k === "escape" && !isFs()) $("#back").click();
       poke();
-    });
-    addEventListener("pagehide", () => saveWatch(true));
+    }, { signal: events.signal });
+    addEventListener("pagehide", () => { saveWatch(true); playerCleanup?.(); }, { signal: events.signal });
 
     // --- Final del episodio ---
     function finish() {
@@ -1040,7 +1083,7 @@
       let y = 0, lastTs = 0, closed = false;
       const close = () => { if (closed) return; closed = true; el.classList.remove("show"); setTimeout(() => el.remove(), 500); then(); };
       const step = (ts) => {
-        if (closed) return;
+        if (closed || disposed) return;
         const dt = lastTs ? (ts - lastTs) / 1000 : 0; lastTs = ts;
         y += 70 * dt; roll.style.transform = `translateY(${-y}px)`;
         if (y < H) requestAnimationFrame(step); else close();
@@ -1087,8 +1130,14 @@
     }
 
     render(true);
-    requestAnimationFrame(frame);
-    setTimeout(play, 350);
+    frameId = requestAnimationFrame(frame);
+    playerCleanup = () => {
+      pause(false); disposed = true;
+      cancelAnimationFrame(frameId); clearTimeout(idle); clearTimeout(autoStart);
+      events.abort(); Sound.introAudio?.pause();
+    };
+    if (startFromGesture) play();
+    else autoStart = setTimeout(play, 350);
   }
 
   /* ---------- TEMPORADA FINAL ---------- */
