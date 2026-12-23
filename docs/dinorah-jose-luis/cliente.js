@@ -23,7 +23,7 @@
    ['cielo','Que Diosito te cuide y te bendiga.','Que nunca te falten salud, paz y amor.'],
    [4,'Me alegra compartir mi camino contigo.','Seguir pudiendo decirte: mi príncipe.'],
    [6,'Hoy quiero darte las gracias','por ser parte de mi vida.'],
-   [ambiente('atardecer'),'Mi deseo de cumpleaños es sencillo:','muchos años más contigo, a mi lado.'],
+   [ambiente('atardecer'),'Mi deseo para ti en tu cumpleaños es sencillo:','muchos años más contigo, a mi lado.'],
    [9,'Que sigamos encontrando razones','para sonreír y abrazarnos.'],
    [null,'Esta historia es mi forma de decirte:','te amo y me alegra que existas. — Dinorah']]),
   film(1,'El sí que seguimos eligiendo',21,tracks[1],'Nuestro matrimonio contado desde el cariño: agradecer lo que compartimos y desear seguir cuidando este nosotros.',[
