@@ -125,12 +125,7 @@ window.TDN = {
               "img": "assets/fotos/foto-01.webp",
               "texto": [
                 "Aldo, este regalo lleva tu nombre.",
-                "Y el cariño con el que quiero acercarme a ti."
-              ]
-            },
-            {
-              "img": "assets/ambiente/bosque.webp",
-              "texto": [
+                "Y el cariño con el que quiero acercarme a ti.",
                 "Hay personas que inspiran palabras bonitas.",
                 "Tú me inspiras ganas de hacerte sonreír."
               ]
@@ -139,12 +134,7 @@ window.TDN = {
               "img": "assets/fotos/foto-02.webp",
               "texto": [
                 "Me gusta detenerme en estos instantes.",
-                "Darles un lugar y mirarlos con cariño."
-              ]
-            },
-            {
-              "img": "assets/ambiente/horizonte.webp",
-              "texto": [
+                "Darles un lugar y mirarlos con cariño.",
                 "Quiero que sepas que eres importante para mí.",
                 "Que disfruto hacer espacio para ti."
               ]
@@ -161,20 +151,9 @@ window.TDN = {
               "img": "assets/fotos/foto-03.webp",
               "texto": [
                 "Hoy elegí imágenes, música y estas líneas",
-                "para hacerte llegar un poco de lo que siento."
-              ]
-            },
-            {
-              "img": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer.webp",
-              "texto": [
+                "para hacerte llegar un poco de lo que siento.",
                 "Ojalá este regalo te acompañe con ternura.",
-                "Que puedas volver a él cuando quieras."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
+                "Que puedas volver a él cuando quieras.",
                 "Aldo, qué bonito dedicarte este momento.",
                 "Aquí comienza una historia hecha para ti."
               ]
@@ -222,12 +201,7 @@ window.TDN = {
               "img": "assets/fotos/foto-04.webp",
               "texto": [
                 "Aldo, me ilusiona seguir conociéndote.",
-                "Descubrir lo que te importa y lo que te mueve."
-              ]
-            },
-            {
-              "img": "assets/ambiente/lago.webp",
-              "texto": [
+                "Descubrir lo que te importa y lo que te mueve.",
                 "Quiero escuchar tus ideas con atención.",
                 "Darte tiempo para contar lo que llevas dentro."
               ]
@@ -236,12 +210,7 @@ window.TDN = {
               "img": "assets/fotos/foto-05.webp",
               "texto": [
                 "Hay detalles que hacen única a una persona.",
-                "Me gusta detenerme en los tuyos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/rosas.webp",
-              "texto": [
+                "Me gusta detenerme en los tuyos.",
                 "Deseo que puedas sentirte libre de ser tú.",
                 "Con tus sueños y tu manera de mirar la vida."
               ]
@@ -258,20 +227,9 @@ window.TDN = {
               "img": "assets/fotos/foto-06.webp",
               "texto": [
                 "Me gustaría celebrar tus avances contigo.",
-                "Reconocer el esfuerzo que hay detrás."
-              ]
-            },
-            {
-              "img": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas.webp",
-              "texto": [
+                "Reconocer el esfuerzo que hay detrás.",
                 "Que nunca falten palabras de aliento",
-                "ni espacio para descansar y volver a intentar."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "ni espacio para descansar y volver a intentar.",
                 "Este cariño tiene tu nombre, Aldo.",
                 "Y ganas de seguir descubriéndote."
               ]
@@ -319,12 +277,7 @@ window.TDN = {
               "img": "assets/fotos/foto-07.webp",
               "texto": [
                 "Hoy quiero decirte una palabra sencilla.",
-                "Gracias, Aldo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/horizonte.webp",
-              "texto": [
+                "Gracias, Aldo.",
                 "Gracias por los momentos que compartimos.",
                 "Por darme motivos para escribirte con cariño."
               ]
@@ -333,12 +286,7 @@ window.TDN = {
               "img": "assets/fotos/foto-08.webp",
               "texto": [
                 "Quiero valorar lo pequeño.",
-                "El tiempo, la atención y la cercanía."
-              ]
-            },
-            {
-              "img": "assets/ambiente/montanas.webp",
-              "texto": [
+                "El tiempo, la atención y la cercanía.",
                 "No quiero dejar los agradecimientos para después.",
                 "Hoy quise darles música y un lugar propio."
               ]
@@ -355,20 +303,9 @@ window.TDN = {
               "img": "assets/fotos/foto-09.webp",
               "texto": [
                 "Que el cariño se sienta al escucharnos.",
-                "En preguntar cómo estás y esperar la respuesta."
-              ]
-            },
-            {
-              "img": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer.webp",
-              "texto": [
+                "En preguntar cómo estás y esperar la respuesta.",
                 "Ojalá yo también sepa darte compañía.",
-                "Con respeto, paciencia y atención."
-              ]
-            },
-            {
-              "img": "assets/ambiente/bosque.webp",
-              "texto": [
+                "Con respeto, paciencia y atención.",
                 "Gracias por ser parte de estas páginas.",
                 "Por inspirar un regalo que es solo para ti."
               ]
@@ -416,12 +353,7 @@ window.TDN = {
               "img": "assets/fotos/foto-10.webp",
               "texto": [
                 "Pensar en lo que viene me da ilusión.",
-                "Me gusta imaginar nuevos momentos contigo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/rosas.webp",
-              "texto": [
+                "Me gusta imaginar nuevos momentos contigo.",
                 "Sueño con tener tiempo para conversar.",
                 "Para reír, descansar y disfrutar la compañía."
               ]
@@ -430,19 +362,9 @@ window.TDN = {
               "img": "assets/fotos/foto-11.webp",
               "texto": [
                 "Con conocer lugares cuando se pueda.",
-                "Y guardar fotografías que todavía no existen."
-              ]
-            },
-            {
-              "img": "assets/ambiente/estrellas.webp",
-              "texto": [
-                "Estos paisajes acompañan un deseo:",
-                "seguir encontrando cosas bonitas por compartir."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
+                "Y guardar fotografías que todavía no existen.",
+                "Estas imágenes me inspiran un deseo:",
+                "seguir encontrando cosas bonitas por compartir.",
                 "Quiero conocer las metas que te ilusionan.",
                 "Saber cómo te gustaría que te acompañara."
               ]
@@ -451,20 +373,9 @@ window.TDN = {
               "img": "assets/fotos/foto-12.webp",
               "texto": [
                 "Deseo compartir también mis sueños contigo.",
-                "Escucharnos sin prisa y encontrar coincidencias."
-              ]
-            },
-            {
-              "img": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas.webp",
-              "texto": [
+                "Escucharnos sin prisa y encontrar coincidencias.",
                 "No hace falta resolver hoy todo el futuro.",
-                "Podemos empezar con un pequeño paso."
-              ]
-            },
-            {
-              "img": "assets/ambiente/lago.webp",
-              "texto": [
+                "Podemos empezar con un pequeño paso.",
                 "Aldo, me ilusiona lo que podemos construir.",
                 "Con cariño y libertad para elegir nuestro camino."
               ]
@@ -507,12 +418,7 @@ window.TDN = {
               "img": "assets/fotos/foto-13.webp",
               "texto": [
                 "Hay palabras que esperan una ocasión.",
-                "Hoy quiero darles su lugar contigo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/montanas.webp",
-              "texto": [
+                "Hoy quiero darles su lugar contigo.",
                 "Quiero que sientas el cariño de esta dedicatoria.",
                 "Que en ella encuentres tiempo pensado para ti."
               ]
@@ -521,19 +427,9 @@ window.TDN = {
               "img": "assets/fotos/foto-14.webp",
               "texto": [
                 "No siempre sé decir todo como quisiera.",
-                "Pero deseo aprender a expresarme mejor."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
+                "Pero deseo aprender a expresarme mejor.",
                 "Me gustaría preguntarte lo que sientes.",
-                "Y escucharte con el corazón abierto."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Y escucharte con el corazón abierto.",
                 "Que tengamos confianza para ser sinceros.",
                 "Para hablar también de lo que necesitamos."
               ]
@@ -542,20 +438,9 @@ window.TDN = {
               "img": "assets/fotos/foto-15.webp",
               "texto": [
                 "El cariño crece cuando hacemos espacio",
-                "para la voz y el mundo de la otra persona."
-              ]
-            },
-            {
-              "img": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer.webp",
-              "texto": [
+                "para la voz y el mundo de la otra persona.",
                 "Estas imágenes guardan un instante.",
-                "Mis palabras quieren acompañarlo con ternura."
-              ]
-            },
-            {
-              "img": "assets/ambiente/horizonte.webp",
-              "texto": [
+                "Mis palabras quieren acompañarlo con ternura.",
                 "Aldo, ojalá sonrías al llegar hasta aquí.",
                 "Este capítulo también es para ti."
               ]
@@ -575,12 +460,7 @@ window.TDN = {
               "img": "assets/fotos/foto-16.webp",
               "texto": [
                 "Lo bonito merece atención.",
-                "Quiero aprender a cuidarlo contigo."
-              ]
-            },
-            {
-              "img": "assets/ambiente/estrellas.webp",
-              "texto": [
+                "Quiero aprender a cuidarlo contigo.",
                 "Que el respeto acompañe nuestras palabras.",
                 "Que podamos hablar con calma."
               ]
@@ -589,19 +469,9 @@ window.TDN = {
               "img": "assets/fotos/foto-17.webp",
               "texto": [
                 "Deseo estar presente cuando compartamos tiempo.",
-                "Escuchar sin ir siempre de prisa."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cielo.webp",
-              "texto": [
+                "Escuchar sin ir siempre de prisa.",
                 "También reconocer mis errores.",
-                "Y tener disposición para hacerlo mejor."
-              ]
-            },
-            {
-              "img": "assets/ambiente/bosque.webp",
-              "texto": [
+                "Y tener disposición para hacerlo mejor.",
                 "Que podamos celebrar una buena noticia.",
                 "Una idea, un avance, una tarde tranquila."
               ]
@@ -610,20 +480,9 @@ window.TDN = {
               "img": "assets/fotos/foto-18.webp",
               "texto": [
                 "Me gustaría que el cariño se vuelva detalle.",
-                "Atención que se sienta en lo cotidiano."
-              ]
-            },
-            {
-              "img": "assets/ambiente/olas.mp4",
-              "poster": "assets/ambiente/olas.webp",
-              "texto": [
+                "Atención que se sienta en lo cotidiano.",
                 "Que sepamos darnos espacio y confianza.",
-                "Apoyarnos sin dejar de ser nosotros mismos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/rosas.webp",
-              "texto": [
+                "Apoyarnos sin dejar de ser nosotros mismos.",
                 "Cuidar lo que sentimos comienza en lo sencillo.",
                 "Con pequeños gestos y ganas de comprendernos."
               ]
@@ -643,12 +502,7 @@ window.TDN = {
               "img": "assets/fotos/foto-19.webp",
               "texto": [
                 "Llegamos al final de estas películas.",
-                "Pero aún quedan muchas posibilidades por imaginar."
-              ]
-            },
-            {
-              "img": "assets/ambiente/cascada.webp",
-              "texto": [
+                "Pero aún quedan muchas posibilidades por imaginar.",
                 "Me ilusionan las conversaciones pendientes.",
                 "Las sonrisas que todavía podemos compartir."
               ]
@@ -657,19 +511,9 @@ window.TDN = {
               "img": "assets/fotos/foto-20.webp",
               "texto": [
                 "Quiero conocer mejor tus sueños.",
-                "Y que también encuentres un lugar en los míos."
-              ]
-            },
-            {
-              "img": "assets/ambiente/bosque.webp",
-              "texto": [
+                "Y que también encuentres un lugar en los míos.",
                 "Deseo que sumemos recuerdos que nos hagan bien.",
-                "Que podamos mirarlos después con alegría."
-              ]
-            },
-            {
-              "img": "assets/ambiente/lago.webp",
-              "texto": [
+                "Que podamos mirarlos después con alegría.",
                 "Que sigamos aprendiendo a escucharnos.",
                 "A agradecer y a expresar lo que sentimos."
               ]
@@ -678,20 +522,9 @@ window.TDN = {
               "img": "assets/fotos/foto-21.webp",
               "texto": [
                 "Este regalo nació para hacerte sentir especial.",
-                "Para regalarte un momento de cariño."
-              ]
-            },
-            {
-              "img": "assets/ambiente/atardecer.mp4",
-              "poster": "assets/ambiente/atardecer.webp",
-              "texto": [
+                "Para regalarte un momento de cariño.",
                 "Puedes volver a estas palabras cuando quieras.",
-                "Aquí estarán, con música y con tu nombre."
-              ]
-            },
-            {
-              "img": "assets/ambiente/montanas.webp",
-              "texto": [
+                "Aquí estarán, con música y con tu nombre.",
                 "Aldo, gracias por recorrer este regalo.",
                 "Que lo que venga encuentre ternura entre nosotros."
               ]
@@ -746,10 +579,6 @@ window.TDN = {
     [
       "Imágenes personales",
       "Tu álbum"
-    ],
-    [
-      "Paisajes y clips de ambiente",
-      "Pexels · Unsplash"
     ],
     [
       "",
