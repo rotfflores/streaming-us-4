@@ -2,9 +2,9 @@ window.TDN={
   "paquete": 199,
   "pareja": {
     "nombreA": "Tu amor",
-    "nombreB": "Mejor mi Amor 😬",
+    "nombreB": "mi amor",
     "apodos": [
-      "Mejor mi Amor 😬",
+      "mi amor",
       "Mi amor"
     ],
     "fechaInicio": "",
@@ -18,7 +18,7 @@ window.TDN={
       "Acompañar nuestras metas",
       "Celebrar muchos meses más"
     ],
-    "mensajeFinal": "Mi amor, hoy cumplimos nuestro primer mes y quería dedicarte algo que pudieras guardar y volver a mirar.\n\nMe hace feliz poder llamarte mi novio. En estas fotos y videos hay un comienzo que quiero recordar con mucho cariño, y en cada canción hay una forma de decirte que eres especial para mí.\n\nGracias por compartir conmigo este mes. Quiero seguir conociéndote, escucharte con atención y descubrir esas pequeñas cosas que te hacen sonreír. También quiero contarte mis ilusiones y que encontremos planes que nos emocionen a los dos.\n\nMe gustaría que lo nuestro crezca con respeto, confianza y ternura; que podamos hablar con sinceridad y cuidar lo que sentimos. No hace falta tener todas las respuestas hoy. Me ilusiona que vayamos escribiendo los siguientes capítulos juntos.\n\nQuiero más fotos, más abrazos, más conversaciones y muchos meses más contigo. Que este regalo sea un recordatorio de lo bonito que es tener algo nuestro que celebrar.\n\nFeliz primer mes, Mejor mi Amor 😬. Te quiero muchísimo.\n\nCon todo mi cariño, tu novia."
+    "mensajeFinal": "Mi amor, hoy cumplimos nuestro primer mes y quería dedicarte algo que pudieras guardar y volver a mirar.\n\nMe hace feliz poder llamarte mi novio. En estas fotos y videos hay un comienzo que quiero recordar con mucho cariño, y en cada canción hay una forma de decirte que eres especial para mí.\n\nGracias por compartir conmigo este mes. Quiero seguir conociéndote, escucharte con atención y descubrir esas pequeñas cosas que te hacen sonreír. También quiero contarte mis ilusiones y que encontremos planes que nos emocionen a los dos.\n\nMe gustaría que lo nuestro crezca con respeto, confianza y ternura; que podamos hablar con sinceridad y cuidar lo que sentimos. No hace falta tener todas las respuestas hoy. Me ilusiona que vayamos escribiendo los siguientes capítulos juntos.\n\nQuiero más fotos, más abrazos, más conversaciones y muchos meses más contigo. Que este regalo sea un recordatorio de lo bonito que es tener algo nuestro que celebrar.\n\nFeliz primer mes, mi amor. Te quiero muchísimo.\n\nCon todo mi cariño, tu novia."
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
@@ -204,7 +204,7 @@ window.TDN={
     "clasificacionTexto": "Un mes y muchos sueños",
     "heroTag": "UN ESTRENO PARA MI NOVIO",
     "heroTop": "Un mes contigo, muchos por soñar",
-    "sinopsis": "Hoy cumplimos nuestro primer mes. Una colección de recuerdos, canciones y palabras para ti, Mejor mi Amor 😬.",
+    "sinopsis": "Hoy cumplimos nuestro primer mes. Una colección de recuerdos, canciones y palabras para ti, mi amor.",
     "generos": [
       "Romance",
       "Primer mes",
@@ -227,7 +227,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -288,7 +288,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -358,7 +358,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -422,7 +422,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -493,7 +493,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -563,7 +563,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -631,7 +631,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -700,7 +700,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -761,7 +761,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -822,7 +822,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -883,7 +883,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -944,7 +944,7 @@ window.TDN={
       "creditos": [
         [
           "Para",
-          "Mejor mi Amor 😬"
+          "mi amor"
         ],
         [
           "Con amor",
@@ -1340,7 +1340,7 @@ window.TDN={
             {
               "img": "assets/ambiente/paisaje-2.webp",
               "texto": [
-                "Feliz primer mes, Mejor mi Amor 😬. Que vengan capítulos muy bonitos."
+                "Feliz primer mes, mi amor. Que vengan capítulos muy bonitos."
               ]
             }
           ],
@@ -1372,7 +1372,7 @@ window.TDN={
   "creditos": [
     [
       "Para",
-      "Mejor mi Amor 😬"
+      "mi amor"
     ],
     [
       "Con cariño",
