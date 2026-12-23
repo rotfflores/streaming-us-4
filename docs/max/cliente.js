@@ -1,12 +1,12 @@
 (() => { const c={
   "pareja": {
     "nombreA": "Tu amor",
-    "nombreB": "Max",
+    "nombreB": "Anay",
     "nombreCompletoA": "Tu amor",
-    "nombreCompletoB": "Max",
+    "nombreCompletoB": "Lizeht Anay",
     "apodos": [
       "Mi amor",
-      "Max"
+      "Anay"
     ],
     "fechaInicio": "2021-06-28",
     "fechaBoda": "",
@@ -26,7 +26,7 @@
       "Cuidar nuestro amor",
       "Crear nuevos recuerdos"
     ],
-    "mensajeFinal": "Max:\n\nA veces la vida cambia en el instante menos esperado. Para mí, todo empezó en aquel restaurante en febrero de 2021; bastó verte para saber que eras tú, en lo que fue un verdadero amor a primera vista. Aunque nuestros caminos tardaron unos meses en encontrarse por completo, el 28 de junio de 2021 comenzó oficialmente nuestra historia. Estas páginas son el recuerdo de todo lo que hemos construido desde ese primer flechazo.\n\nGracias por ser parte de esta historia. Por lo que hemos construido y por cada recuerdo que hoy podemos mirar con cariño. Hay momentos que una fotografía guarda y otros que viven en el corazón; tú tienes un lugar en ambos.\n\nQuiero seguir eligiéndote en lo cotidiano: escucharte con calma, cuidar nuestro amor y encontrar tiempo para nosotros. Me ilusiona pensar en las conversaciones, los abrazos y los nuevos recuerdos que todavía nos esperan.\n\nMi deseo es que sigamos creciendo juntos, que sepamos agradecer lo bonito y hablar con ternura cuando algo nos cueste. Que nuestros sueños encuentren compañía y nuestro amor encuentre cuidado.\n\nSi pudiera volver a aquel restaurante, volvería a mirar hacia ti. Porque desde aquel primer flechazo, esta historia lleva tu nombre.\n\nCon todo mi amor.\nAMOR ETERNO"
+    "mensajeFinal": "Anay:\n\nA veces la vida cambia en el instante menos esperado. Para mí, todo empezó en aquel restaurante en febrero de 2021; bastó verte para saber que eras tú, en lo que fue un verdadero amor a primera vista. Aunque nuestros caminos tardaron unos meses en encontrarse por completo, el 28 de junio de 2021 comenzó oficialmente nuestra historia. Estas páginas son el recuerdo de todo lo que hemos construido desde ese primer flechazo.\n\nGracias por ser parte de esta historia. Por lo que hemos construido y por cada recuerdo que hoy podemos mirar con cariño. Hay momentos que una fotografía guarda y otros que viven en el corazón; tú tienes un lugar en ambos.\n\nQuiero seguir eligiéndote en lo cotidiano: escucharte con calma, cuidar nuestro amor y encontrar tiempo para nosotros. Me ilusiona pensar en las conversaciones, los abrazos y los nuevos recuerdos que todavía nos esperan.\n\nMi deseo es que sigamos creciendo juntos, que sepamos agradecer lo bonito y hablar con ternura cuando algo nos cueste. Que nuestros sueños encuentren compañía y nuestro amor encuentre cuidado.\n\nSi pudiera volver a aquel restaurante, volvería a mirar hacia ti. Porque desde aquel primer flechazo, esta historia lleva tu nombre.\n\nCon todo mi amor.\nAMOR ETERNO"
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
@@ -49,11 +49,13 @@
     "intro": "assets/audio/intro.mp3",
     "temporadas": [
       "assets/audio/disename.mp3",
-      "assets/audio/brillas.mp3"
+      "assets/audio/brillas.mp3",
+      "assets/audio/no-me-dejes-nunca.mp3"
     ],
     "canciones": [
       "Diséñame — Joan Sebastian",
-      "Brillas — León Larregui"
+      "Brillas — León Larregui",
+      "No me dejes nunca — Fuerza Regida"
     ],
     "musica": "",
     "videoFinal": "",
@@ -77,7 +79,7 @@
     "coincidencia": 100,
     "clasificacion": "TP",
     "clasificacionTexto": "Un amor que sigue escribiéndose",
-    "heroTag": "UN ORIGINAL PARA MAX",
+    "heroTag": "UN ORIGINAL PARA ANAY",
     "heroTop": "Desde aquel primer flechazo",
     "sinopsis": "A veces la vida cambia en el instante menos esperado. Para mí, todo empezó en aquel restaurante en febrero de 2021; bastó verte para saber que eras tú, en lo que fue un verdadero amor a primera vista. Aunque nuestros caminos tardaron unos meses en encontrarse por completo, el 28 de junio de 2021 comenzó oficialmente nuestra historia. Estas páginas son el recuerdo de todo lo que hemos construido desde ese primer flechazo.",
     "generos": [
@@ -102,7 +104,7 @@
       "creditos": [
         [
           "Para",
-          "Max"
+          "Anay"
         ],
         [
           "Nuestra historia",
@@ -125,7 +127,7 @@
               "img": "assets/fotos/foto-06.webp",
               "poster": "assets/fotos/foto-06.webp",
               "texto": [
-                "Max, hay instantes que dividen la vida en un antes y un después.",
+                "Anay, hay instantes que dividen la vida en un antes y un después.",
                 "Para mí, uno de ellos fue verte en aquel restaurante.",
                 "Era febrero de 2021.",
                 "Y algo en mi corazón supo que eras tú."
@@ -171,7 +173,7 @@
       "creditos": [
         [
           "Para",
-          "Max"
+          "Anay"
         ],
         [
           "Nuestra historia",
@@ -229,18 +231,18 @@
     {
       "num": 2,
       "tipo": "pelicula",
-      "titulo": "Gracias por existir, Max",
+      "titulo": "Gracias por existir, Anay",
       "anio": 2026,
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-03.webp",
-      "musica": "assets/audio/brillas.mp3",
-      "cancion": "Brillas — León Larregui",
+      "musica": "assets/audio/no-me-dejes-nunca.mp3",
+      "cancion": "No me dejes nunca — Fuerza Regida",
       "top10": false,
       "sinopsis": "Una dedicatoria a tu presencia y a lo que significa compartir la vida contigo. Hay agradecimientos que merecen su propia película.",
       "creditos": [
         [
           "Para",
-          "Max"
+          "Anay"
         ],
         [
           "Nuestra historia",
@@ -248,22 +250,22 @@
         ],
         [
           "Banda sonora",
-          "Brillas — León Larregui"
+          "No me dejes nunca — Fuerza Regida"
         ]
       ],
       "episodios": [
         {
-          "titulo": "Gracias por existir, Max",
+          "titulo": "Gracias por existir, Anay",
           "descripcion": "Una dedicatoria a tu presencia y a lo que significa compartir la vida contigo. Hay agradecimientos que merecen su propia película.",
           "duracion": 96,
-          "musica": "assets/audio/brillas.mp3",
-          "cancion": "Brillas — León Larregui",
+          "musica": "assets/audio/no-me-dejes-nunca.mp3",
+          "cancion": "No me dejes nunca — Fuerza Regida",
           "escenas": [
             {
               "img": "assets/fotos/foto-03.webp",
               "poster": "assets/fotos/foto-03.webp",
               "texto": [
-                "Max, hoy quiero detenerme a decirte gracias.",
+                "Anay, hoy quiero detenerme a decirte gracias.",
                 "Por ser tú y por tener un lugar tan especial en mi vida.",
                 "Por todo lo que hemos construido desde aquel primer flechazo.",
                 "Por los recuerdos que puedo mirar y sentir nuestros."
@@ -286,7 +288,7 @@
                 "Ojalá estas palabras te acompañen cuando vuelvas a ellas.",
                 "Tu presencia tiene un significado enorme para mí.",
                 "No quiero esperar una fecha especial para recordártelo.",
-                "Te quiero, Max, y agradezco haberte encontrado."
+                "Te quiero, Anay, y agradezco haberte encontrado."
               ]
             }
           ],
@@ -309,7 +311,7 @@
       "creditos": [
         [
           "Para",
-          "Max"
+          "Anay"
         ],
         [
           "Nuestra historia",
@@ -377,7 +379,7 @@
       "creditos": [
         [
           "Para",
-          "Max"
+          "Anay"
         ],
         [
           "Nuestra próxima temporada",
@@ -498,7 +500,7 @@
               "img": "assets/ambiente/atardecer.mp4",
               "poster": "assets/ambiente/atardecer.webp",
               "texto": [
-                "Max, gracias por formar parte de mi historia.",
+                "Anay, gracias por formar parte de mi historia.",
                 "Por todo lo construido desde aquel primer flechazo.",
                 "Si volviera a ese instante, volvería a mirar hacia ti.",
                 "AMOR ETERNO: nuestras páginas siguen abiertas."
@@ -523,7 +525,7 @@
       "texto": "El comienzo oficial de nuestra historia."
     },
     {
-      "titulo": "Gracias, Max",
+      "titulo": "Gracias, Anay",
       "img": "assets/fotos/foto-03.webp",
       "texto": "Por todo lo que hemos construido desde aquel primer flechazo."
     },
@@ -534,7 +536,7 @@
     }
   ],
   "final": {
-    "titulo": "Max, de mi corazón al tuyo",
+    "titulo": "Anay, de mi corazón al tuyo",
     "imagen": "assets/fotos/foto-11.webp",
     "sinopsis": "Cinco preguntas para ti y una carta que guarda lo que siento por nosotros.",
     "preguntas": [
@@ -548,7 +550,7 @@
   "creditos": [
     [
       "Para",
-      "Max"
+      "Anay"
     ],
     [
       "Título",
@@ -564,7 +566,7 @@
     ],
     [
       "Banda sonora",
-      "Diséñame — Joan Sebastian · Brillas — León Larregui"
+      "Diséñame — Joan Sebastian · Brillas — León Larregui · No me dejes nunca — Fuerza Regida"
     ],
     [
       "Próximo capítulo",
@@ -574,9 +576,9 @@
   "postCreditos": {
     "imagen": "assets/fotos/foto-06.webp",
     "etiqueta": "NUESTRA HISTORIA CONTINÚA",
-    "texto": "Max, volvería a mirar hacia ti.",
+    "texto": "Anay, volvería a mirar hacia ti.",
     "anuncio": "AMOR ETERNO",
     "subtitulo": "Desde aquel primer flechazo.",
     "sorpresa": "Mi deseo es seguir construyendo contigo: cuidarnos, escucharnos y llenar de recuerdos las páginas que todavía nos esperan."
   }
-}; c.final.carta=()=>"Max:\n\nA veces la vida cambia en el instante menos esperado. Para mí, todo empezó en aquel restaurante en febrero de 2021; bastó verte para saber que eras tú, en lo que fue un verdadero amor a primera vista. Aunque nuestros caminos tardaron unos meses en encontrarse por completo, el 28 de junio de 2021 comenzó oficialmente nuestra historia. Estas páginas son el recuerdo de todo lo que hemos construido desde ese primer flechazo.\n\nGracias por ser parte de esta historia. Por lo que hemos construido y por cada recuerdo que hoy podemos mirar con cariño. Hay momentos que una fotografía guarda y otros que viven en el corazón; tú tienes un lugar en ambos.\n\nQuiero seguir eligiéndote en lo cotidiano: escucharte con calma, cuidar nuestro amor y encontrar tiempo para nosotros. Me ilusiona pensar en las conversaciones, los abrazos y los nuevos recuerdos que todavía nos esperan.\n\nMi deseo es que sigamos creciendo juntos, que sepamos agradecer lo bonito y hablar con ternura cuando algo nos cueste. Que nuestros sueños encuentren compañía y nuestro amor encuentre cuidado.\n\nSi pudiera volver a aquel restaurante, volvería a mirar hacia ti. Porque desde aquel primer flechazo, esta historia lleva tu nombre.\n\nCon todo mi amor.\nAMOR ETERNO"; Object.assign(window.TDN,c); })();
+}; c.final.carta=()=>"Anay:\n\nA veces la vida cambia en el instante menos esperado. Para mí, todo empezó en aquel restaurante en febrero de 2021; bastó verte para saber que eras tú, en lo que fue un verdadero amor a primera vista. Aunque nuestros caminos tardaron unos meses en encontrarse por completo, el 28 de junio de 2021 comenzó oficialmente nuestra historia. Estas páginas son el recuerdo de todo lo que hemos construido desde ese primer flechazo.\n\nGracias por ser parte de esta historia. Por lo que hemos construido y por cada recuerdo que hoy podemos mirar con cariño. Hay momentos que una fotografía guarda y otros que viven en el corazón; tú tienes un lugar en ambos.\n\nQuiero seguir eligiéndote en lo cotidiano: escucharte con calma, cuidar nuestro amor y encontrar tiempo para nosotros. Me ilusiona pensar en las conversaciones, los abrazos y los nuevos recuerdos que todavía nos esperan.\n\nMi deseo es que sigamos creciendo juntos, que sepamos agradecer lo bonito y hablar con ternura cuando algo nos cueste. Que nuestros sueños encuentren compañía y nuestro amor encuentre cuidado.\n\nSi pudiera volver a aquel restaurante, volvería a mirar hacia ti. Porque desde aquel primer flechazo, esta historia lleva tu nombre.\n\nCon todo mi amor.\nAMOR ETERNO"; Object.assign(window.TDN,c); })();

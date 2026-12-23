@@ -690,7 +690,7 @@
       `<a class="games-promo" href="juegos.html"><span class="games-promo-mark">🎮</span><span><b>Un juego de nuestra historia</b><small>Memorama con nuestras fotos · Juega cuando quieras</small></span><span class="games-promo-arrow">${I.right}</span></a>` +
       row("peliculas", "Películas de nosotros", SEASONS.filter(isMovie).map(seasonCard).join("")) +
       row("series", "Nuestra serie", SEASONS.filter((x) => !isMovie(x)).map(seasonCard).join("") + finalCard()) +
-      row("top10", "Hecho con amor para Max", tops.map((s, i) => topCard(s, i + 1)).join("")) +
+      row("top10", "Hecho con amor para Anay", tops.map((s, i) => topCard(s, i + 1)).join("")) +
       row("novedades", "Episodios de nuestras series", EPS.filter((e) => !isMovie(e.season)).map((e) => epCard(e)).join("")) +
       row("detras", "Detrás de cámaras", C.extras.map(extraCard).join("")) +
       row("porque", `Porque viste '${esc(C.sitio.filaRecomendada)}'`, later.map(seasonCard).join("") + finalCard()) +
@@ -1160,7 +1160,7 @@
       const yt = v && v.match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
       box.innerHTML = yt ? `<iframe src="https://www.youtube-nocookie.com/embed/${yt[1]}" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`
         : v ? `<video src="${esc(v)}" controls playsinline preload="metadata"></video>`
-        : `<img src="${esc(C.fotos.postCreditos)}" alt="Un recuerdo de nuestra historia" style="width:100%;max-height:70vh;object-fit:contain"><p style="padding:1rem;text-align:center">Max, desde aquel primer flechazo, mi lugar favorito es contigo.</p>`;
+        : `<img src="${esc(C.fotos.postCreditos)}" alt="Un recuerdo de nuestra historia" style="width:100%;max-height:70vh;object-fit:contain"><p style="padding:1rem;text-align:center">Anay, desde aquel primer flechazo, mi lugar favorito es contigo.</p>`;
       $("#videoBlock").classList.add("show");
     };
     if (S.final) reveal(S.final.respuestas, false);
