@@ -214,6 +214,8 @@ window.TDN = (function () {
           descripcion: "Lo que provocas en mí.",
           escenas: [
             V("amori", "Amori,", "eres mi persona favorita."),
+            V("bati", "Tu héroe favorito es Batman…", "y tú eres mi heroína."),
+            Fv("b1", "Tú y yo,", "el mejor dúo del universo. 🦇"),
             Fv("p02", "Abrazarte así", "es lo que más me gusta."),
             Fv("st02", "Me haces sentir", "que todo vale la pena."),
             V("hogar", "Contigo me siento", "en casa."),
@@ -228,6 +230,8 @@ window.TDN = (function () {
             V("gracias", "Gracias", "por llegar a mi vida."),
             Fv("p16", "Gracias por tu paciencia,", "por tu cariño y por tu apoyo."),
             Fv("p18", "Gracias por cada", "momento compartido."),
+            Fv("b2", "Cada detalle de Batman que te doy", "lleva todo mi amor."),
+            Fv("b3", "Y cada cumpleaños tuyo", "quiero celebrarlo contigo. 🦇"),
             V("navidad", "Gracias por estas fiestas", "a tu lado."),
             Fv("st03", "Gracias por hacerme", "tan feliz.")
           ],
@@ -255,7 +259,7 @@ window.TDN = (function () {
     { titulo: "Casting", img: fo("p21"), texto: "El papel principal siempre fue tuyo, amori." },
     { titulo: "Locaciones", img: fo("p24"), texto: "Plazas, carreteras, lunas, luces de diciembre… y todos los lugares que nos faltan." },
     { titulo: "Banda sonora", img: fo("p14"), texto: "Lo Tienes Todo · Can't Help Falling in Love · Just the Way You Are · A Thousand Years" },
-    { titulo: "Escenas eliminadas", img: fo("p30"), texto: "Ninguna. Cada momento contigo vale la pena. ✨" }
+    { titulo: "Escenas eliminadas", img: fo("b1"), texto: "Ninguna. Cada momento contigo vale la pena. ✨" }
   ];
 
   /* 7. TEMPORADA FINAL */
