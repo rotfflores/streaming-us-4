@@ -11,6 +11,18 @@
 (function () {
   "use strict";
 
+
+  // Mantener la revisión al navegar evita recuperar páginas de una edición anterior.
+  const releaseUrl = (value) => {
+    const u = new URL(value, location.href);
+    if (u.origin === location.origin && u.pathname.endsWith('.html')) u.searchParams.set('v', '20261223-foto3');
+    return u.href;
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href]');
+    if (a && !a.getAttribute('href').startsWith('#')) a.href = releaseUrl(a.href);
+  }, true);
+
   /* ================= 1. UTILIDADES ================= */
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -128,7 +140,7 @@
   // Devuelve false si redirige. Orden: estreno → intro → contraseña → perfil
   function gate(page) {
     if (page === "splash") return true;
-    const goTo = (u) => { const target = new URL(u, location.href); target.searchParams.set("acceso", "20261211-2"); location.replace(target.href); return false; };
+    const goTo = (u) => { const target = new URL(u, location.href); target.searchParams.set("acceso", "20261223-foto3"); location.replace(target.href); return false; };
     const here = (location.pathname.split("/").pop() || "index.html") + location.search;
     if (!estrenoOk()) return goTo("splash.html");
     if (!ss.get("daniel_intro")) { if (page !== "home") ss.set("daniel_return", here); return goTo("splash.html"); }
@@ -170,7 +182,7 @@
   /* ================= 5. TRANSICIONES Y TOAST ================= */
   function go(url) {
     document.body.classList.add("is-leaving");
-    setTimeout(() => (location.href = url), 260);
+    setTimeout(() => (location.href = releaseUrl(url)), 260);
   }
   // Efecto "card to fullscreen": la miniatura crece hasta cubrir la pantalla
   function expandTo(el, url) {
@@ -188,7 +200,7 @@
     wrap.offsetWidth; // fuerza reflow
     Object.assign(wrap.style, { top: "0px", left: "0px", width: "100vw", height: "100vh", borderRadius: "0" });
     wrap.classList.add("go");
-    setTimeout(() => (location.href = url), 560);
+    setTimeout(() => (location.href = releaseUrl(url)), 560);
   }
 
   let toastTimer;
@@ -357,7 +369,7 @@
     $$("[data-switch]", document).forEach((a) => a.addEventListener("click", () => ss.del("daniel_who")));
     $$("[data-reset]", document).forEach((b) => b.addEventListener("click", () => {
       if (confirm("¿Reiniciar todo el progreso de la serie? Se borrarán episodios vistos y respuestas.")) {
-        ls.del(KEY); location.href = "index.html";
+        ls.del(KEY); location.href = releaseUrl("index.html");
       }
     }));
     return nav;
@@ -576,7 +588,7 @@
       Sound.tadum();
       setTimeout(() => { $("#start").remove(); $("#tadum").classList.add("run"); }, 220);
       ss.set("daniel_intro", 1);
-      setTimeout(() => (location.href = authOk() ? "profiles.html?acceso=20261211-2" : "password.html?acceso=20261211-2"), 5000);
+      setTimeout(() => (location.href = authOk() ? "profiles.html?acceso=20261223-foto3" : "password.html?acceso=20261223-foto3"), 5000);
     };
     $("#go").onclick = start;
     $("#splash").addEventListener("click", (e) => { if (!e.target.closest(".splash-mute")) start(); });
@@ -605,7 +617,7 @@
       if ([C.acceso.password, ...(C.acceso.passwordAliases || [])].some(value => norm(value) === ok) || (C.acceso.demo && pw.value.trim())) {
         ls.set("daniel_auth", norm(C.acceso.password));
         ss.set("daniel_auth", norm(C.acceso.password));
-        showLoader(900, () => (location.href = "profiles.html?acceso=20261211-2"));
+        showLoader(900, () => (location.href = "profiles.html?acceso=20261223-foto3"));
       } else { f.classList.add("err"); $(".auth-box").classList.add("shake"); setTimeout(() => $(".auth-box").classList.remove("shake"), 500); }
     });
     pw.addEventListener("input", () => f.classList.remove("err"));
@@ -629,7 +641,7 @@
       b.classList.add("chosen"); $("#profiles").classList.add("leaving");
       setTimeout(() => showLoader(1100, () => {
         const back = ss.get("daniel_return"); ss.del("daniel_return");
-        location.href = back || "index.html";
+        location.href = releaseUrl(back || "index.html");
       }), 450);
     }));
   }
