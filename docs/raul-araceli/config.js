@@ -6,7 +6,7 @@
    Historia: "Cumplimos 26 años de casados". Contraseña: 231200.
    Canciones del cliente (desde su clímax): Unchained Melody (Ghost), Perfect (Ed Sheeran)
    y El Navajo Azul (instrumental). Relleno: canciones en inglés del proyecto original.
-   19 fotos del cliente (cada una una vez) + fotos de Unsplash (st-*) y videos de relleno
+   49 fotos del cliente (cada una una vez) + fotos de Unsplash (st-*) y videos de relleno
    hechos con fotos de Unsplash (kb-*).
    ===================================================================== */
 window.TDN = (function () {
@@ -143,12 +143,12 @@ window.TDN = (function () {
         V("perfecta", "Eres perfecta", "para mí."),
         Fv("p10", "Te miro", "y me sigo enamorando."),
         Fv("p05", "Cualquier comida contigo", "sabe mejor."),
-        Fv("st-baile2", "Bailar contigo", "sigue siendo mi plan favorito."),
+        Fv("p32", "Abrazarte así", "sigue siendo mi plan favorito."),
         Fv("p18", "Mi persona favorita", "en cada lugar."),
         V("mirada", "Tu mirada", "me sigue desarmando."),
         Fv("p09", "Contigo hasta un concierto", "se vuelve una aventura. 😂"),
-        Fv("st-mayor4", "Así quiero seguir:", "riendo a tu lado."),
-        Fv("st-rosa1", "Eres la flor", "más bonita de mi vida."),
+        Fv("p47", "Así quiero seguir:", "riendo a tu lado."),
+        Fv("p46", "Eres la flor", "más bonita de mi vida."),
         V("sonrisa", "Tu sonrisa", "es mi lugar favorito.")
       ], { recompensa: "Un ramo de flores, solo porque sí 🌹" }),
 
@@ -160,9 +160,9 @@ window.TDN = (function () {
         Fv("st-baile1", "En cualquier rincón", "bailaría contigo."),
         Fv("p06", "Bajo las luces", "todo brilla más contigo."),
         Fv("st-baile3", "26 años", "y seguimos bailando."),
-        Fv("st-cena1", "Nuestras cenas,", "nuestras pláticas."),
+        Fv("p42", "Nuestras comidas,", "nuestras pláticas."),
         V("kb-velas", "Las noches contigo", "son las más bonitas."),
-        Fv("st-cena3", "Brindo por ti", "y por todo lo que somos."),
+        Fv("p49", "Brindo por ti", "y por todo lo que somos."),
         V("noches", "Nuestras noches", "son las más bonitas.")
       ], { recompensa: "Un baile, aquí y ahora 💃" }),
 
@@ -173,11 +173,11 @@ window.TDN = (function () {
         Fv("p04", "Abrazados frente a la cascada,", "el mundo se detuvo."),
         Fv("p08", "Cada calle que caminamos juntos", "es un recuerdo."),
         Fv("p11", "Abrazarte en cualquier lugar", "es volver a casa."),
-        Fv("st-pueblo2", "Pueblos llenos de color", "como nuestra vida."),
+        Fv("p34", "Tepoztlán y sus colores,", "como nuestra vida."),
         Fv("p16", "Lugares que nos dejan sin palabras,", "y tú a mi lado."),
         V("kb-pueblo", "Y muchos caminos", "más por recorrer."),
         Fv("p14", "Mirar el paisaje", "y saber que lo mejor eres tú."),
-        Fv("st-atard3", "Contigo cada viaje", "es una historia."),
+        Fv("p39", "Contigo cada viaje", "es una historia."),
         V("juntos", "Juntos", "en todo.")
       ], {
         interaccion: {
@@ -196,12 +196,12 @@ window.TDN = (function () {
       "Todo lo que hemos construido juntos.", [
         V("hogar", "Contigo me siento", "en casa."),
         Fv("p13", "Cada viaje en familia", "es un tesoro."),
-        Fv("st-mayor2", "Un hogar se construye", "con paciencia y amor."),
+        Fv("p21", "Nuestra familia,", "nuestro mayor tesoro."),
         Fv("p12", "Hasta en el camino", "nos la pasamos bien."),
-        Fv("st-manos3", "En las buenas y en las malas,", "siempre juntos."),
+        Fv("p41", "En las buenas y en las malas,", "siempre juntos."),
         V("familia", "Nuestra familia,", "mi mayor tesoro."),
-        Fv("st-cena2", "Gracias por llenar la casa", "de amor."),
-        Fv("st-mayor9", "Lo que tenemos", "lo construimos los dos."),
+        Fv("p24", "Gracias por llenar nuestra vida", "de amor."),
+        Fv("p43", "Lo que tenemos", "lo construimos los dos."),
         V("esposa", "Mi esposa,", "mi compañera.")
       ], { recompensa: "Un día en familia, tú eliges el plan 🏡" }),
 
@@ -211,7 +211,7 @@ window.TDN = (function () {
         V("navidad", "Cada Navidad", "es mejor contigo."),
         Fv("p07", "Las luces de diciembre", "brillan más a tu lado."),
         V("aniversario", "¡Feliz aniversario,", "mi amor!"),
-        Fv("st-aniv2", "Brindo por nosotros", "y por todo lo que vivimos."),
+        Fv("p26", "Brindo por nosotros", "y por todo lo que vivimos."),
         Fv("st-aniv3", "Flores para la mujer", "que llena mi vida de alegría."),
         V("kb-rosas", "26 diciembres", "contigo."),
         Fv("st-rosa3", "Y todos los diciembres", "que nos faltan."),
@@ -224,14 +224,14 @@ window.TDN = (function () {
       "Nuestra meta más bonita: seguir juntos muchos años más y llegar a viejitos tomados de la mano.",
       "Quiero llegar a viejitos contigo.", [
         V("viejitos", "Y quiero llegar", "a viejitos contigo."),
-        Fv("st-mayor1", "Sentarnos a ver el mar", "como el primer día."),
+        Fv("p28", "Ver el mar contigo", "como el primer día."),
         V("kb-mayores", "Caminar juntos", "toda la vida."),
-        Fv("st-mayor3", "Seguir paseando", "de tu brazo."),
-        Fv("st-mayor5", "Reírnos de todo", "como siempre."),
+        Fv("p22", "Seguir paseando", "de tu brazo."),
+        Fv("p31", "Reírnos de todo", "como siempre."),
         Fv("st-manos2", "Tu mano en la mía,", "siempre."),
         Fv("st-mayor8", "Abrazarte igual", "dentro de muchos años."),
         V("metas", "Lo mejor", "está por venir."),
-        Fv("st-mayor11", "Tú y yo,", "contra todo."),
+        Fv("p37", "Tú y yo,", "contra todo."),
         V("siempre", "Contigo", "siempre.")
       ], { max: 105, recompensa: "Un paseo tomados de la mano 👫" }),
 
@@ -240,13 +240,13 @@ window.TDN = (function () {
       "Todo lo que quiero agradecerte.", [
         V("gracias", "Gracias", "por estos 26 años."),
         Fv("p15", "Gracias por tu fuerza", "y tu alegría."),
-        Fv("st-manos4", "Gracias por caminar", "a mi lado."),
-        Fv("st-mayor7", "Gracias por tu paciencia", "y tu cariño."),
+        Fv("p44", "Gracias por caminar", "a mi lado."),
+        Fv("p25", "Gracias por tu paciencia", "y tu cariño."),
         Fv("st-anillo2", "Gracias por decirme que sí", "aquel 23 de diciembre."),
         Fv("st-atard5", "Gracias por quedarte", "en lo bueno y en lo difícil."),
         V("eligiendo", "26 años después,", "te sigo eligiendo."),
         V("kb-atardecer", "No puedo evitar", "enamorarme de ti."),
-        Fv("st-atard7", "Gracias por ser", "mi esposa.")
+        Fv("p30", "Gracias por ser", "mi esposa.")
       ], {
         interaccion: {
           tipo: "ordenar", titulo: "Ordena la historia",
@@ -264,31 +264,31 @@ window.TDN = (function () {
     /* =================== SERIES =================== */
     {
       num: 8, tipo: "serie", titulo: "Lo Que Siento", anio: 2026, clasificacion: "TP",
-      imagen: fo("st-abrazo1"), ...T.perfect2, top10: false,
+      imagen: fo("p23"), ...T.perfect2, top10: false,
       sinopsis: "Lo que eres para mí, lo que te necesito y la canción que es nuestra, en tres episodios.",
       creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [PF, UM, NA].join(" · ")]),
       episodios: [
         ep("Mi Esposa", T.perfect2, "Lo que significa para mí que seas mi esposa.", [
           V("esposa", "Mi esposa,", "mi compañera."),
           Fv("st-anillo4", "Dos anillos,", "una sola vida."),
-          Fv("st-abrazo1", "Tus abrazos", "lo arreglan todo."),
-          Fv("st-manos5", "Contigo todo", "tiene sentido."),
+          Fv("p23", "Contigo a la orilla del mar,", "todo está bien."),
+          Fv("p38", "Contigo todo", "tiene sentido."),
           Fv("st-aniv4", "26 años y mi corazón", "sigue siendo tuyo."),
           V("teamo", "Te amo,", "Araceli. ❤️")
         ], "Una playlist con nuestras canciones 🎧"),
         ep("Te Necesito", T.unchained2, "Lo que siento cuando estás cerca.", [
           V("necesito", "Te necesito,", "mi amor."),
           Fv("st-atard2", "El tiempo pasa", "y te quiero más."),
-          Fv("st-abrazo2", "Cuando estás cerca,", "el mundo se detiene."),
-          Fv("st-beso1", "Tus besos", "siguen siendo mi debilidad."),
-          Fv("st-atard4", "No quiero estar", "en otro lugar."),
+          Fv("p20", "Orgullosos de todo", "lo que hemos formado juntos."),
+          Fv("p27", "Tus besos", "siguen siendo mi debilidad."),
+          Fv("p29", "No quiero estar", "en otro lugar."),
           V("beso", "Un beso tuyo", "y todo está bien.")
         ], "Un beso largo, sin prisa 💋"),
         ep("Nuestra Canción", T.navajo2, "Las cosas pequeñas que nos hacen felices.", [
           V("sonrisa", "Tu sonrisa", "es mi lugar favorito."),
           Fv("st-carta1", "Te escribiría", "una carta cada día."),
-          Fv("st-pueblo3", "Pasear contigo", "sin prisa."),
-          Fv("st-abrazo3", "Tu mano en mi brazo,", "mi lugar seguro."),
+          Fv("p45", "Pasear contigo", "sin prisa."),
+          Fv("p35", "Tu sonrisa junto a la mía,", "mi lugar seguro."),
           Fv("st-carta3", "Mi corazón", "colgado de ti."),
           V("continuara", "Esta historia", "continúa…")
         ], "Una tarde de café y pláticas ☕")
@@ -296,22 +296,22 @@ window.TDN = (function () {
     },
     {
       num: 9, tipo: "serie", titulo: "Para Toda la Vida", anio: 2026, clasificacion: "TP",
-      imagen: fo("st-abrazo4"), ...T.thousand2, top10: false,
+      imagen: fo("p36"), ...T.thousand2, top10: false,
       sinopsis: "Lo que admiro de ti, lo que soñamos juntos y lo que siempre será. El último capítulo antes del final.",
       creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [TY, PH, UM].join(" · ")]),
       episodios: [
         ep("Lo Que Admiro de Ti", T.thousand2, "Todo lo que admiro de ti.", [
           V("mirada", "Tu mirada", "me desarma."),
-          Fv("st-rosa4", "Admiro tu ternura", "y tu fuerza."),
-          Fv("st-abrazo4", "Tu manera de cuidar", "a quienes amas."),
+          Fv("p33", "Admiro tu ternura", "y tu fuerza."),
+          Fv("p36", "Tu manera de brillar", "en cualquier lugar."),
           Fv("st-carta4", "Tus detalles", "que nadie más ve."),
-          Fv("st-pueblo4", "Y tu alegría,", "que llena cualquier lugar."),
+          Fv("p40", "Y tu alegría,", "que llena cualquier camino."),
           V("perfecta", "Eres perfecta", "para mí.")
         ], "Una tarde de risas, tú eliges el plan 😄"),
         ep("Nuestras Metas", T.photograph2, "Todo lo que soñamos juntos.", [
           V("metas", "Lo mejor", "está por venir."),
           Fv("st-anillo5", "Muchos aniversarios", "más a tu lado."),
-          Fv("st-beso2", "Seguir enamorados", "como el primer día."),
+          Fv("p48", "Seguir conociendo", "lugares juntos."),
           Fv("st-carta5", "Seguir escribiendo", "nuestra historia."),
           Fv("st-abrazo5", "Y abrazarte", "toda la vida."),
           V("viejitos", "Y quiero llegar", "a viejitos contigo.")
