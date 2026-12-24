@@ -1,7 +1,7 @@
-# Para Brinda Anaí — Temporadas de Nosotros ($79)
+# Para Brenda Anaí — Temporadas de Nosotros ($79)
 
 - Enlace: https://streaming-us-4.rotfstudio.com/silverio-brinda/ · Contraseña: brinda
-- Envía: Silverio · Recibe: Brinda Anaí · WhatsApp 52 951 100 5087 · Sin aniversario ni historia (textos hechos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
+- Envía: Silverio · Recibe: Brenda Anaí · WhatsApp 52 951 100 5087 · Sin aniversario ni historia (textos hechos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
 - 4 películas (Mi Superestrella, Vámonos de Viaje, Ser Parte de Ti, Que la Envidia los Mate) + serie Para Siempre (Tu Mano en la Mía, Nuestras Metas, Para Siempre) + memorama.
 - 16 fotos del cliente (p01–p16; una foto venía repetida) y 1 video (vid-mirador, en el mirador, sin sonido), cada uno una sola vez en las escenas.
 - Canciones del cliente, desde su clímax (coro): Superestrella (Aitana) 55.5–175.5 s, Vámonos de Viaje (Bandalos Chinos) 84–204 s, Ser Parte (Siddhartha) 51.5–171.5 s y 132.5–228.5 s (serie), Que La Envidia Los Mate (Keith Nieto) 45.5–162 s.

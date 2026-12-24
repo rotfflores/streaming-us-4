@@ -1,7 +1,7 @@
 /* =====================================================================
-   TEMPORADAS DE NOSOTROS — Para Brinda Anaí
+   TEMPORADAS DE NOSOTROS — Para Brenda Anaí
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
-   Envía: Silverio. Recibe: Brinda Anaí. Sin fecha de aniversario ni historia. Contraseña: brinda.
+   Envía: Silverio. Recibe: Brenda Anaí. Sin fecha de aniversario ni historia. Contraseña: brinda.
    16 fotos + 1 video del cliente (cada uno una sola vez en las escenas) + fotos de relleno de Unsplash
    (licencia Unsplash) + animaciones hechas para este pedido.
    Canciones del cliente, desde su clímax: Superestrella (Aitana), Vámonos de Viaje (Bandalos Chinos),
@@ -12,8 +12,8 @@ window.TDN = (function () {
   /* 1. DATOS */
   const P = {
     nombreA: "Silverio",
-    nombreB: "Brinda Anaí",
-    apodos: ["Brinda", "mi amor"],
+    nombreB: "Brenda Anaí",
+    apodos: ["Brenda", "mi amor"],
     fechaInicio: "",
     aniosManual: 1,
     ciudad: "Donde estés tú",
@@ -26,7 +26,7 @@ window.TDN = (function () {
     culpableAnecdota: 0,
     gustosB: ["Tu sonrisa", "Tus ojos", "Tu forma de ser"],
     suenos: ["Conocer muchos lugares juntos", "Cumplir juntos nuestras metas", "Llegar a viejitos contigo"],
-    mensajeFinal: "Brinda Anaí, gracias por llegar a mi vida y por dejarme ser parte de la tuya. Eres mi superestrella, la que ilumina mis días. Quiero seguir viajando contigo, cumplir juntos cada sueño y tomar tu mano hoy y siempre. Te amo. ❤"
+    mensajeFinal: "Brenda Anaí, gracias por llegar a mi vida y por dejarme ser parte de la tuya. Eres mi superestrella, la que ilumina mis días. Quiero seguir viajando contigo, cumplir juntos cada sueño y tomar tu mano hoy y siempre. Te amo. ❤"
   };
   P.anioInicio = 2026;
   P.anios = P.aniosManual || 1;
@@ -90,18 +90,18 @@ window.TDN = (function () {
     heroTag: "NUESTRA HISTORIA",
     heroTop: "N.º 1 en mi corazón",
     sinopsis: `Eres mi superestrella, la que ilumina mis días. ` +
-              `4 películas y 1 serie de nuestra historia, para ti, Brinda Anaí.`,
+              `4 películas y 1 serie de nuestra historia, para ti, Brenda Anaí.`,
     estrenoTexto: `4 películas y 1 serie de nuestra historia, solo para ti`,
     generos: ["Romance", "Aventura", "Basada en una historia real"],
-    filaRecomendada: "Para Brinda Anaí, con todo mi amor"
+    filaRecomendada: "Para Brenda Anaí, con todo mi amor"
   };
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o clip vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/v/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
   const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=1", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
-  const cred = (...extra) => [["Protagonizada por", "Brinda Anaí"], ...extra, ["Dirección", "Silverio"]];
+  const cred = (...extra) => [["Protagonizada por", "Brenda Anaí"], ...extra, ["Dirección", "Silverio"]];
 
   const temporadas = [
     /* =================== PELÍCULAS =================== */
@@ -114,7 +114,7 @@ window.TDN = (function () {
         titulo: "Mi Superestrella", duracion: 110,
         descripcion: "La que ilumina mi vida.",
         escenas: [
-          V("titulo", "Brinda Anaí,", "esta historia es para ti."),
+          V("titulo", "Brenda Anaí,", "esta historia es para ti."),
           Fv("p01", "Desde que llegaste,", "todo brilla más."),
           V("superestrella", "Eres mi superestrella,", "la que ilumina mis días."),
           Fv("st10", "Entre millones de estrellas,", "yo te elegí a ti."),
@@ -239,7 +239,7 @@ window.TDN = (function () {
             V("kb02", "Bajo el mismo cielo,", "siempre tú y yo."),
             V("viejitos", "Quiero llegar", "a viejitos contigo."),
             Fv("st12", "Eres mi estrella", "más bonita."),
-            V("teamo", "Te amo, Brinda Anaí.", "❤ Ahora ve a El Final.")
+            V("teamo", "Te amo, Brenda Anaí.", "❤ Ahora ve a El Final.")
           ],
           recompensa: "Ya puedes ver: EL FINAL 🔴"
         }
@@ -249,7 +249,7 @@ window.TDN = (function () {
 
   /* 6. DETRÁS DE CÁMARAS */
   const extras = [
-    { titulo: "Casting", img: fo("perfil-brinda"), texto: "El papel principal siempre fue tuyo, Brinda Anaí." },
+    { titulo: "Casting", img: fo("perfil-brinda"), texto: "El papel principal siempre fue tuyo, Brenda Anaí." },
     { titulo: "Locaciones", img: fo("st01"), texto: "Montañas, caminos y cielos azules, y todos los lugares que nos faltan por conocer." },
     { titulo: "Banda sonora", img: fo("st11"), texto: "Superestrella · Vámonos de Viaje · Ser Parte · Que La Envidia Los Mate" },
     { titulo: "Escenas eliminadas", img: fo("st16"), texto: "Ninguna. Cada momento a tu lado vale la pena. ✨" }
@@ -268,7 +268,7 @@ window.TDN = (function () {
       "Escribe algo que quieras decirme."
     ],
     carta: (r) =>
-`Para Brinda Anaí:
+`Para Brenda Anaí:
 
 Llegaste al final del catálogo, pero no de nuestra historia.
 
@@ -289,7 +289,7 @@ Silverio`
   /* 8. CRÉDITOS Y POST-CRÉDITOS */
   const creditos = [
     ["Una producción original de", "Silverio"],
-    ["Protagonizada por", "Brinda Anaí"],
+    ["Protagonizada por", "Brenda Anaí"],
     ["Dirección", "Silverio"],
     ["Guion", "Ser parte de ti"],
     ["Banda sonora", "Superestrella · Vámonos de Viaje · Ser Parte · Que La Envidia Los Mate"],
@@ -297,9 +297,9 @@ Silverio`
     ["Efectos especiales", "Tu sonrisa"],
     ["Iluminación", "Tu mirada"],
     ["Dobles de riesgo", "Ninguno. Todo lo que sentimos es real."],
-    ["Agradecimientos especiales", "A ti, Brinda Anaí, por dejarme ser parte de tu vida."],
+    ["Agradecimientos especiales", "A ti, Brenda Anaí, por dejarme ser parte de tu vida."],
     ["", "Ningún corazón fue dañado durante la filmación de estas películas y series."],
-    ["", `© ${new Date().getFullYear()} Para Brinda Anaí. Todos los derechos reservados (para nosotros).`]
+    ["", `© ${new Date().getFullYear()} Para Brenda Anaí. Todos los derechos reservados (para nosotros).`]
   ];
 
   const postCreditos = {
@@ -308,7 +308,7 @@ Silverio`
     texto: "Esta historia no ha terminado… todavía nos quedan muchos momentos por vivir juntos.",
     anuncio: "Nueva temporada",
     subtitulo: "Más viajes, más abrazos, más amor. ✨",
-    sorpresa: "Te amo, Brinda Anaí ❤"
+    sorpresa: "Te amo, Brenda Anaí ❤"
   };
 
   // Paquete de $79: solo el memorama de fotos en Juegos
