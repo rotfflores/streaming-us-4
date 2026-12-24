@@ -564,7 +564,7 @@
     root.innerHTML = `<div class="splash" id="splash">${muteBtn()}
       <div class="splash-start" id="start">
         <div class="logo" data-logo="TEMPORADAS DE NOSOTROS"></div>
-        <p>Películas y series originales para <b style="color:#fff">${esc(P.nombreB)}</b></p>
+        <p>Películas y series originales para <b style="color:#fff">${esc(C.sitio.splashPara || P.nombreB)}</b></p>
         <button class="btn btn-red" id="go">${I.play} Comenzar</button>
         <p style="font-size:.8rem">Mejor con sonido 🔊</p>
       </div>

@@ -3,7 +3,7 @@
    Paquete Nuestra Temporada ($149): 8 películas, 2 series (3 episodios c/u) y 3 juegos
    como retos (Trivia, Código secreto, Ordena la historia). Sin juegos arcade.
    Pedido: Envía Rene, recibe Perla (Cielo). Sin aniversario ni historia escrita.
-   Dedicatoria del cliente: palabra por palabra en la película 1. Contraseña: cielo.
+   Dedicatoria del cliente: palabra por palabra en la película 1. Contraseña: NOCTA.
    Canciones del cliente (desde su clímax): Ángel (Elefante), You're Beautiful (James Blunt),
    Razón (Los Caligaris), Y Si Te Quedas, ¿Qué? (Santiago Cruz), I Have Nothing (Whitney Houston).
    42 fotos del cliente (cada una una vez en las escenas) + fotos de Unsplash (st-*)
@@ -40,7 +40,7 @@ window.TDN = (function () {
   const F = {
     hero: "assets/fotos/hero.webp?v=1",
     perfilB: "assets/fotos/perfil-perla.webp?v=1",
-    perfilPareja: "assets/fotos/perfil-pareja.webp?v=1",
+    perfilPareja: "assets/fotos/perfil-rene.webp?v=2",
     t0: fo("p01"), t1: fo("p17"), t2: fo("p12"), t3: fo("p24"),
     t4: fo("p05"), t5: fo("p41"), t6: fo("p14"), t7: fo("p23"),
     final: fo("p18"),
@@ -74,8 +74,8 @@ window.TDN = (function () {
   const acceso = {
     demo: false,
     cualquierClave: false,
-    password: "cielo",
-    pistaPassword: "Como te digo siempre (en minúsculas)",
+    password: "NOCTA",
+    pistaPassword: "La palabra que te dije",
     estreno: ""
   };
 
@@ -93,7 +93,8 @@ window.TDN = (function () {
     estrenoTexto: `8 películas y 2 series originales para ti, ${P.nombreB}`,
     generos: ["Romance", "Drama romántico", "Basada en hechos reales"],
     filaRecomendada: "Para Perla, mi Cielo, con amor",
-    perfilParejaNombre: "Rene"
+    perfilParejaNombre: "Rene",
+    splashPara: "Cielo hermoso"
   };
 
   /* 5. PELÍCULAS Y SERIES */
@@ -156,7 +157,6 @@ window.TDN = (function () {
         V("peor", "pero no tenerte en mi vida", "sería 100 veces peor."),
         Fv("p32", "Por eso cada momento contigo", "lo guardo como un tesoro."),
         Fv("p39", "Cerquita de ti", "todo está bien."),
-        Fv("st-par2", "Quédate", "en mis abrazos."),
         V("juntos", "Juntos", "en todo.")
       ], { max: 94, recompensa: "Un día entero juntos, sin prisas ⏳" }),
 
@@ -220,7 +220,6 @@ window.TDN = (function () {
         V("navidad", "Cada Navidad", "es mejor contigo."),
         Fv("p36", "Al volante,", "contando los kilómetros para verte."),
         Fv("p13", "Tu cabello al viento", "me encanta."),
-        Fv("p34", "Y en los días de ¡ay diosito!,", "contigo todo se puede. 😂"),
         Fv("st-auto2", "Cualquier camino", "es mejor contigo."),
         V("kb-camino", "Y muchos caminos", "más por recorrer.")
       ], { max: 110, recompensa: "Un paseo en carretera, tú eliges el destino 🚗" }),
