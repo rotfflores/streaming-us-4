@@ -1,0 +1,40 @@
+# Para Flaquita — Temporadas de Nosotros ($199)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/flaquita/ · Contraseña: flaquita
+- Envía: n/a (firma "Quien te ama") · Recibe: Flaquita · WhatsApp 52 55 8204 9937 · Sin aniversario ni historia.
+- Dedicatoria del cliente, textual, en la película 0 "Si Fuera una Serie" (y en el mensaje final).
+- Fotos con año (2017, 2018, 2019, 2020, 2021, 2022, 2023, 2025; no llegó 2024) = collages separados en fotos sueltas → serie "Nuestras Temporadas" (a17a…a25c). 2019 = captura de historia "Xcaret 2019".
+- No se usan: foto de pasaportes (datos personales) y dos documentos con nombre que venían dentro de los collages 2023 y 2025.
+- 12 películas + 3 series (3 episodios c/u) + 7 retos (código "2017", adivinanza, memorama, trivia "todas", completa la frase, trivia, ordena la historia).
+- Canciones del cliente, desde el coro (inicio–fin en s): Las Páginas de Mi Vida 100–220 / 115–225; Te Amo (Alexander Acha) 138–228 / 62–152; A la Antigüita (Calibre 50) 49–155 / 63–145; Para Qué Pensarla Tanto (Calibre 50) 58–135 / 32–112; Primera Cita (Carín León) 59–179 / 110–205; Qué Más Puedo Pedir (Carín León) 59–179 / 123–195; Cómo Te Hago Entender 173–293 / 257–340; Cómo Te Lo Digo 84–204 / 136–256 (venía dos veces, mismo archivo); La Magia de Conectar (Edén Muñoz) 51–152 / 70–150; Peca de Bonita (Edén Muñoz) 53–147 / 30–110.
+- Relleno: 30 fotos de Unsplash (licencia Unsplash):
+  - st01: https://images.unsplash.com/photo-1560025404-9395caba4f06
+  - st02: https://images.unsplash.com/photo-1555426559-85ac903bc0c1
+  - st03: https://images.unsplash.com/photo-1727713943310-843eaf0bddc6
+  - st04: https://images.unsplash.com/photo-1615966650071-855b15f29ad1
+  - st05: https://images.unsplash.com/photo-1540076156429-35ffe82b7870
+  - st06: https://images.unsplash.com/photo-1506014299253-3725319c0f69
+  - st07: https://images.unsplash.com/photo-1519307212971-dd9561667ffb
+  - st08: https://images.unsplash.com/photo-1535615615570-3b839f4359be
+  - st09: https://images.unsplash.com/photo-1759357001109-7c4f09b78b33
+  - st10: https://images.unsplash.com/photo-1476275466078-4007374efbbe
+  - st11: https://images.unsplash.com/photo-1517770413964-df8ca61194a6
+  - st12: https://images.unsplash.com/photo-1741156386380-0236c72eb6f9
+  - st13: https://images.unsplash.com/photo-1744782351841-9cc6b86a5add
+  - st14: https://images.unsplash.com/photo-1497206365907-f5e630693df0
+  - st15: https://images.unsplash.com/photo-1524272332618-3a94122bb0c1
+  - st16: https://images.unsplash.com/photo-1536060311845-1278df8e1010
+  - st17: https://images.unsplash.com/photo-1529521001454-2cf987c34008
+  - st18: https://images.unsplash.com/photo-1627556704302-624286467c65
+  - st19: https://images.unsplash.com/photo-1541339907198-e08756dedf3f
+  - st20: https://images.unsplash.com/photo-1548291616-bfccc8db731d
+  - st21: https://images.unsplash.com/photo-1757681843238-dd02aee97906
+  - st22: https://images.unsplash.com/photo-1771945484043-3a17fbf57a4b
+  - st23: https://images.unsplash.com/photo-1506953823976-52e1fdc0149a
+  - st24: https://images.unsplash.com/photo-1549194400-06e6874c2fd1
+  - st25: https://images.unsplash.com/photo-1533230408708-8f9f91d1235a
+  - st26: https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00
+  - st27: https://images.unsplash.com/photo-1770733696519-bb15e439b0b1
+  - st28: https://images.unsplash.com/photo-1620177088258-c84147ee601f
+  - st29: https://images.unsplash.com/photo-1426543881949-cbd9a76740a4
+  - st30: https://images.unsplash.com/photo-1541089404510-5c9a779841fc
