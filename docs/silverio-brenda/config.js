@@ -1,7 +1,7 @@
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Brenda Anaí
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
-   Envía: Silverio. Recibe: Brenda Anaí. Sin fecha de aniversario ni historia. Contraseña: brinda.
+   Envía: Silverio. Recibe: Brenda Anaí. Sin fecha de aniversario ni historia. Contraseña: brenda.
    16 fotos + 1 video del cliente (cada uno una sola vez en las escenas) + fotos de relleno de Unsplash
    (licencia Unsplash) + animaciones hechas para este pedido.
    Canciones del cliente, desde su clímax: Superestrella (Aitana), Vámonos de Viaje (Bandalos Chinos),
@@ -75,7 +75,7 @@ window.TDN = (function () {
   const acceso = {
     demo: false,
     cualquierClave: false,
-    password: "brinda",
+    password: "brenda",
     pistaPassword: "Tu nombre",
     estreno: ""
   };

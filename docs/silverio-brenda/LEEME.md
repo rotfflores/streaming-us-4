@@ -1,6 +1,6 @@
 # Para Brenda Anaí — Temporadas de Nosotros ($79)
 
-- Enlace: https://streaming-us-4.rotfstudio.com/silverio-brenda/ · Contraseña: brinda
+- Enlace: https://streaming-us-4.rotfstudio.com/silverio-brenda/ · Contraseña: brenda
 - Envía: Silverio · Recibe: Brenda Anaí · WhatsApp 52 951 100 5087 · Sin aniversario ni historia (textos hechos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
 - 4 películas (Mi Superestrella, Vámonos de Viaje, Ser Parte de Ti, Que la Envidia los Mate) + serie Para Siempre (Tu Mano en la Mía, Nuestras Metas, Para Siempre) + memorama.
 - 16 fotos del cliente (p01–p16; una foto venía repetida) y 1 video (vid-mirador, en el mirador, sin sonido), cada uno una sola vez en las escenas.
