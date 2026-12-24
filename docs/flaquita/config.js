@@ -17,7 +17,7 @@ window.TDN = (function () {
     nombreB: "Flaquita",
     apodos: ["Flaquita", "mi vida"],
     fechaInicio: "",
-    aniosManual: 1,
+    aniosManual: 10,
     ciudad: "Donde estés tú",
     primeraCita: "",
     cancion: "Las Páginas de Mi Vida",
@@ -128,7 +128,7 @@ window.TDN = (function () {
         Fv("p23", "y por hacer que un día cualquiera", "se sienta especial."),
         Fv("p15", "No sé qué traiga la próxima temporada,", "pero sé con quién quiero vivirla."),
         Fv("p31", "Te amo hoy,", "mañana y siempre."),
-        V("hoymanana", "Te amo hoy,", "mañana y siempre.")
+        V("diez", "Gracias por estos 10 años.", "Feliz aniversario, mi vida.")
       ], {
         max: 116,
         interaccion: {
