@@ -1,0 +1,28 @@
+# Para Brinda Anaí — Temporadas de Nosotros ($79)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/silverio-brinda/ · Contraseña: brinda
+- Envía: Silverio · Recibe: Brinda Anaí · WhatsApp 52 951 100 5087 · Sin aniversario ni historia (textos hechos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
+- 4 películas (Mi Superestrella, Vámonos de Viaje, Ser Parte de Ti, Que la Envidia los Mate) + serie Para Siempre (Tu Mano en la Mía, Nuestras Metas, Para Siempre) + memorama.
+- 16 fotos del cliente (p01–p16; una foto venía repetida) y 1 video (vid-mirador, en el mirador, sin sonido), cada uno una sola vez en las escenas.
+- Canciones del cliente, desde su clímax (coro): Superestrella (Aitana) 55.5–175.5 s, Vámonos de Viaje (Bandalos Chinos) 84–204 s, Ser Parte (Siddhartha) 51.5–171.5 s y 132.5–228.5 s (serie), Que La Envidia Los Mate (Keith Nieto) 45.5–162 s.
+- Relleno: 17 fotos de Unsplash (st01–st17) y 3 videos animados hechos con fotos de Unsplash (kb01–kb03), licencia Unsplash:
+  - st01: https://images.unsplash.com/photo-1529566321973-795c4f4138bb
+  - st02: https://images.unsplash.com/photo-1548455491-3dbb61128f53
+  - st03: https://images.unsplash.com/photo-1626233563542-148409467765
+  - st04: https://images.unsplash.com/photo-1594987899470-f5c256263bfe
+  - st05: https://images.unsplash.com/photo-1501631259223-89d4e246ed23
+  - st06: https://images.unsplash.com/photo-1530227222086-4037fdd5e723
+  - st07: https://images.unsplash.com/photo-1553875722-54793bce0406
+  - st08: https://images.unsplash.com/photo-1564591167348-6a45f42dc223
+  - st09: https://images.unsplash.com/photo-1783602451869-84b885ff6889
+  - st10: https://images.unsplash.com/photo-1488866022504-f2584929ca5f
+  - st11: https://images.unsplash.com/photo-1606247357835-d27fe83fc6a3
+  - st12: https://images.unsplash.com/photo-1534796636912-3b95b3ab5986
+  - st13: https://images.unsplash.com/photo-1529634806980-85c3dd6d34ac
+  - st14: https://images.unsplash.com/photo-1564020435666-f67ed5319a32
+  - st15: https://images.unsplash.com/photo-1588814096146-e7c56156f9f8
+  - st16: https://images.unsplash.com/photo-1490723186985-6d7672633c86
+  - st17: https://images.unsplash.com/photo-1612163762743-8de75f14535d
+  - kb01: https://images.unsplash.com/photo-1559435578-231f6137aac5
+  - kb02: https://images.unsplash.com/photo-1641895958846-19dab3471449
+  - kb03: https://images.unsplash.com/photo-1566759996874-04d713cc224a
