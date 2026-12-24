@@ -1,0 +1,38 @@
+# Para Michell — Temporadas de Nosotros ($79)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/michell/ · Contraseña: michell
+- Envía: n/a (aparece como "Quien te ama") · Recibe: Michell · WhatsApp 52 55 7847 4519 · Sin aniversario.
+- Historia (literal en la película "Gracias por Existir" y en el mensaje final): "Michell, gracias por existir y por ser una bendición en mi vida. Cada instante vale la pena a tu lado, y quiero que nunca olvides algo: nunca estarás sola. Aquí estoy para ti, hoy y siempre. Te amo." (el formulario dice Michell; la historia decía Michel).
+- 4 películas (Eres Perfecta, Como Este Loco, Mi Bonita Casualidad, Gracias por Existir) + serie Nunca Estarás Sola (Aquí Estoy Para Ti, Nuestras Metas, Hoy y Siempre) + memorama.
+- 2 fotos del cliente (p01 ella, p02 él), cada una una sola vez en las escenas.
+- Canciones del cliente, desde su clímax: Perfecta (Banda Los Recoditos) 112.5–234.5 s, Como Este Loco (Julio Preciado) 63.5–183.5 s, Mi Bonita Casualidad (Grupo Firme ft. Yuridia) 94–214 s y 172.5–262.5 s (serie), Perfecta (Los Alameños de la Sierra) 89.5–209.5 s.
+- Relleno: 25 fotos de Unsplash (st01–st25) y 4 videos animados hechos con fotos de Unsplash (kb01–kb04), licencia Unsplash:
+  - st01: https://images.unsplash.com/photo-1506014299253-3725319c0f69
+  - st02: https://images.unsplash.com/photo-1782786660893-d2fd16cb49b7
+  - st03: https://images.unsplash.com/photo-1484876632310-ddb3b48133cc
+  - st04: https://images.unsplash.com/photo-1480618376353-2950ee462b17
+  - st05: https://images.unsplash.com/photo-1541679368093-5c967ac6de11
+  - st06: https://images.unsplash.com/photo-1575388104683-e076ee9ccaa0
+  - st07: https://images.unsplash.com/photo-1591969851586-adbbd4accf81
+  - st08: https://images.unsplash.com/photo-1541089404510-5c9a779841fc
+  - st09: https://images.unsplash.com/photo-1499568509606-4f9b771232ed
+  - st10: https://images.unsplash.com/photo-1782786660912-d3cb05d25bd9
+  - st11: https://images.unsplash.com/photo-1555689070-b25ef81cc3ea
+  - st12: https://images.unsplash.com/photo-1520975408777-d189f6edc46d
+  - st13: https://images.unsplash.com/photo-1641617254442-30e517accac0
+  - st14: https://images.unsplash.com/photo-1615966650071-855b15f29ad1
+  - st15: https://images.unsplash.com/photo-1496602910407-bacda74a0fe4
+  - st16: https://images.unsplash.com/photo-1513279922550-250c2129b13a
+  - st17: https://images.unsplash.com/photo-1511405889574-b01de1da5441
+  - st18: https://images.unsplash.com/photo-1489094889106-39069373d6ef
+  - st19: https://images.unsplash.com/photo-1646949169893-04a3cc28a1aa
+  - st20: https://images.unsplash.com/photo-1743018266688-abb9298fcbe3
+  - st21: https://images.unsplash.com/photo-1548428938-b1063c60f386
+  - st22: https://images.unsplash.com/photo-1518709779341-56cf4535e94b
+  - st23: https://images.unsplash.com/photo-1762444015432-bf564dc27613
+  - st24: https://images.unsplash.com/photo-1480631798479-b2343c556630
+  - st25: https://images.unsplash.com/photo-1670786611555-5218c1407492
+  - kb01: https://images.unsplash.com/photo-1765830692670-aca2d0091cdc
+  - kb02: https://images.unsplash.com/photo-1426543881949-cbd9a76740a4
+  - kb03: https://images.unsplash.com/photo-1640273296013-e4b54eaf52eb
+  - kb04: https://images.unsplash.com/photo-1517867065801-e20f409696b0
