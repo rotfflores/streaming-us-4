@@ -40,11 +40,11 @@ window.TDN = (function () {
   /* 2. FOTOS */
   const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
   const F = {
-    hero: fo("hero"),
+    hero: fo("hero").replace("v=1","v=2"),
     perfilB: fo("perfil-karen"),
     perfilPareja: fo("perfil-pareja"),
     // t0..t5 también son las cartas del memorama de fotos
-    t0: fo("p21"), t1: fo("p03"), t2: fo("p15"),
+    t0: fo("b1"), t1: fo("p03"), t2: fo("p15"),
     t3: fo("p24"), t4: fo("p28"), t5: fo("p20"),
     t6: fo("p22"), t7: fo("p08"),
     final: fo("p04"),
@@ -118,7 +118,7 @@ window.TDN = (function () {
         titulo: "Lo Tienes Todo", duracion: 110,
         descripcion: "Mi dedicatoria para ti.",
         escenas: [
-          V("titulo", "Amori, mi cielo bello,", "esta historia es para ti."),
+          Fv("b1", "Amori, mi cielo bello,", "esta historia es para ti. 🦇"),
           Fv("p21", "Desde el 22 de mayo de 2021", "mi vida tiene otro color."),
           V("lotienes", "Lo tienes todo,", "y todo lo que eres me enamora."),
           Fv("p28", "Gracias por cada abrazo, cada risa", "y cada día a mi lado."),
@@ -126,7 +126,7 @@ window.TDN = (function () {
           Fv("p04", "Contigo aprendí que el amor", "es calma, es risa y es hogar."),
           Fv("st01", "Eres mi persona favorita", "y lo mejor que me ha pasado."),
           Fv("p08", "Amori,", "contigo todo brilla más."),
-          Fv("p01", "Te quiero, Karen,", "hoy y siempre."),
+          V("titulo", "Te quiero, Karen,", "hoy y siempre."),
           V("cielo", "Te amo, mi cielo bello,", "y te voy a amar siempre.")
         ],
         recompensa: "Cupón: una cena romántica, tú eliges el lugar 🥂"
@@ -215,7 +215,7 @@ window.TDN = (function () {
           escenas: [
             V("amori", "Amori,", "eres mi persona favorita."),
             V("bati", "Tu héroe favorito es Batman…", "y tú eres mi heroína."),
-            Fv("b1", "Tú y yo,", "el mejor dúo del universo. 🦇"),
+            Fv("p01", "Tú y yo,", "el mejor dúo del universo."),
             Fv("p02", "Abrazarte así", "es lo que más me gusta."),
             Fv("st02", "Me haces sentir", "que todo vale la pena."),
             V("hogar", "Contigo me siento", "en casa."),
