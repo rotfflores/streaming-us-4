@@ -1,0 +1,29 @@
+# Para Ross — Temporadas de Nosotros ($79)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/ross/ · Contraseña: ross
+- Envía: n/a ("Quien te ama") · Recibe: Ross 🖤💛 · WhatsApp 52 999 279 0703 · Sin aniversario ni historia (textos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares). Textos neutros en género.
+- 4 películas (Nada es Como Tú, Mi Meta Contigo, Mi Lugar Favorito, Gracias por Todo) + serie Para Siempre (Tu Mano en la Mía, Nuestras Metas, Para Siempre) + memorama.
+- 16 fotos del cliente (p01–p16; p04 recortada de una captura de WhatsApp, p05 girada) y 1 video (vid-ross, sin sonido), cada uno una sola vez en las escenas.
+- Canciones del cliente, desde su clímax: Nada es como tú (Ricardo Arjona) 74–194 s y 126–209 s (serie), Mi Meta Contigo (Banda Los Sebastianes) 52–172 s.
+- Relleno (regla: solo canciones en inglés del proyecto original): Just the Way You Are (Bruno Mars) y A Thousand Years (Christina Perri), cortes desde el clímax.
+- Relleno: 17 fotos de Unsplash (st01–st17) y 3 videos animados hechos con fotos de Unsplash (kb01–kb03), licencia Unsplash:
+  - st01: https://images.unsplash.com/photo-1615966650071-855b15f29ad1
+  - st02: https://images.unsplash.com/photo-1776620688995-49164dded1a7
+  - st03: https://images.unsplash.com/photo-1783816297548-372473ee9392
+  - st04: https://images.unsplash.com/photo-1591969851586-adbbd4accf81
+  - st05: https://images.unsplash.com/photo-1782786661303-d6b44bfd858f
+  - st06: https://images.unsplash.com/photo-1787839947919-f3651f829c35
+  - st07: https://images.unsplash.com/photo-1535615615570-3b839f4359be
+  - st08: https://images.unsplash.com/photo-1782786660912-d3cb05d25bd9
+  - st09: https://images.unsplash.com/photo-1540076156429-35ffe82b7870
+  - st10: https://images.unsplash.com/photo-1474552226712-ac0f0961a954
+  - st11: https://images.unsplash.com/photo-1541089404510-5c9a779841fc
+  - st12: https://images.unsplash.com/photo-1513279922550-250c2129b13a
+  - st13: https://images.unsplash.com/photo-1496602910407-bacda74a0fe4
+  - st14: https://images.unsplash.com/photo-1524194838522-6264794f485d
+  - st15: https://images.unsplash.com/photo-1604881991720-f91add269bed
+  - st16: https://images.unsplash.com/photo-1786090746625-ee5f32bb9895
+  - st17: https://images.unsplash.com/photo-1640273296013-e4b54eaf52eb
+  - kb01: https://images.unsplash.com/photo-1494774157365-9e04c6720e47
+  - kb02: https://images.unsplash.com/photo-1561570541-aaba21a3ecf0
+  - kb03: https://images.unsplash.com/photo-1495653797063-114787b77b23
