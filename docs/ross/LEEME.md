@@ -4,8 +4,8 @@
 - Envía: n/a ("Quien te ama") · Recibe: Ross 🖤💛 · WhatsApp 52 999 279 0703 · Sin aniversario ni historia (textos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares). Textos neutros en género.
 - 4 películas (Nada es Como Tú, Mi Meta Contigo, Mi Lugar Favorito, Gracias por Todo) + serie Para Siempre (Tu Mano en la Mía, Nuestras Metas, Para Siempre) + memorama.
 - 16 fotos del cliente (p01–p16; p04 recortada de una captura de WhatsApp, p05 girada) y 1 video (vid-ross, sin sonido), cada uno una sola vez en las escenas.
-- Canciones del cliente, desde su clímax: Nada es como tú (Ricardo Arjona) 74–194 s y 126–209 s (serie), Mi Meta Contigo (Banda Los Sebastianes) 52–172 s.
-- Relleno (regla: solo canciones en inglés del proyecto original): Just the Way You Are (Bruno Mars) y A Thousand Years (Christina Perri), cortes desde el clímax.
+- Canciones del cliente, desde su clímax: Nada es como tú (Ricardo Arjona) 74–194 s y 126–209 s (serie), Mi Meta Contigo (Banda Los Sebastianes) 52–172 s, Quiero (Ricardo Arjona) 104–224 s (película Mi Lugar Favorito, agregada después).
+- Relleno (regla: solo canciones en inglés del proyecto original): A Thousand Years (Christina Perri), corte desde el clímax.
 - Relleno: 17 fotos de Unsplash (st01–st17) y 3 videos animados hechos con fotos de Unsplash (kb01–kb03), licencia Unsplash:
   - st01: https://images.unsplash.com/photo-1615966650071-855b15f29ad1
   - st02: https://images.unsplash.com/photo-1776620688995-49164dded1a7

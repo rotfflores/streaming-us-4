@@ -55,14 +55,14 @@ window.TDN = (function () {
     temporadas: [
       "assets/audio/nadaescomotu.mp3",
       "assets/audio/mimeta.mp3",
-      "assets/audio/justway.mp3",
+      "assets/audio/quiero.mp3",
       "assets/audio/thousand.mp3",
       "assets/audio/nadaescomotu2.mp3"
     ],
     canciones: [
       "Nada es como tú · Ricardo Arjona",
       "Mi Meta Contigo · Banda Los Sebastianes",
-      "Just the Way You Are · Bruno Mars",
+      "Quiero · Ricardo Arjona",
       "A Thousand Years · Christina Perri",
       "Nada es como tú · Ricardo Arjona"
     ],
@@ -249,7 +249,7 @@ window.TDN = (function () {
   const extras = [
     { titulo: "Casting", img: fo("perfil-ross"), texto: "El papel principal siempre fue tuyo, Ross." },
     { titulo: "Locaciones", img: fo("st01"), texto: "Cada lugar donde reímos juntos, y todos los que nos faltan por conocer." },
-    { titulo: "Banda sonora", img: fo("st11"), texto: "Nada es como tú · Mi Meta Contigo · Just the Way You Are · A Thousand Years" },
+    { titulo: "Banda sonora", img: fo("st11"), texto: "Nada es como tú · Mi Meta Contigo · Quiero · A Thousand Years" },
     { titulo: "Escenas eliminadas", img: fo("st16"), texto: "Ninguna. Cada momento a tu lado vale la pena. ✨" }
   ];
 
@@ -290,7 +290,7 @@ Quien te ama`
     ["Protagonizada por", "Ross"],
     ["Dirección", "Quien te ama"],
     ["Guion", "Nada es como tú"],
-    ["Banda sonora", "Nada es como tú · Mi Meta Contigo · Just the Way You Are · A Thousand Years"],
+    ["Banda sonora", "Nada es como tú · Mi Meta Contigo · Quiero · A Thousand Years"],
     ["Locaciones", "Cada lugar donde fuimos felices"],
     ["Efectos especiales", "Tu sonrisa"],
     ["Iluminación", "Tu mirada"],
