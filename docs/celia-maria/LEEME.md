@@ -1,0 +1,27 @@
+# Para Celia María — Temporadas de Nosotros ($79)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/celia-maria/ · Contraseña: maria
+- Envía: n/a ("Quien te ama") · Recibe: Celia María Acosta · WhatsApp 52 986 103 2867 · Sin aniversario ni historia (textos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
+- 4 películas (Tu Perfume, Mi Razón de Ser, Te Lo Estoy Afirmando, Lo Tienes Todo) + serie Para Siempre (Nuestro Paraíso, Nuestras Metas, Para Siempre) + memorama.
+- 26 fotos del cliente (p01–p26) y 4 videos (vid-playa, vid-mar, vid-cumple, vid-deseos; sin sonido), cada uno una sola vez en las escenas.
+- Canciones del cliente, desde su clímax: Tu Perfume (Banda MS) 37–157 s, Mi Razón de Ser (Banda MS) 69–189 s y 140–218 s (serie), Yo Te Lo Estoy Afirmando (Julión Álvarez) 56–176 s, Lo Tienes Todo (Julión Álvarez) 41–161 s.
+- Relleno: fotos de Unsplash (st01–st18 sin st11/st16) y 3 videos animados con fotos de Unsplash (kb01–kb03), licencia Unsplash:
+  - st01: https://images.unsplash.com/photo-1778097866468-d1f0580da2fc
+  - st02: https://images.unsplash.com/photo-1771258241968-f2d3612213e0
+  - st03: https://images.unsplash.com/photo-1790271974659-0e6b21b489dd
+  - st04: https://images.unsplash.com/photo-1516872905660-e96c01ac5ada
+  - st05: https://images.unsplash.com/photo-1575388104683-e076ee9ccaa0
+  - st06: https://images.unsplash.com/photo-1561287495-a3fe1fd28504
+  - st07: https://images.unsplash.com/photo-1514446750685-c27ac87a4403
+  - st08: https://images.unsplash.com/photo-1481152508843-1ec796b30a8b
+  - st09: https://images.unsplash.com/photo-1426543881949-cbd9a76740a4
+  - st10: https://images.unsplash.com/photo-1563196638-8c9457546e5f
+  - st12: https://images.unsplash.com/photo-1545696563-af8f6ec2295a
+  - st13: https://images.unsplash.com/photo-1464349153735-7db50ed83c84
+  - st14: https://images.unsplash.com/photo-1762162623066-89e462b3d8f0
+  - st15: https://images.unsplash.com/photo-1578439231583-9eca0a363860
+  - st17: https://images.unsplash.com/photo-1581264692636-3cf6f29655c2
+  - st18: https://images.unsplash.com/photo-1512056495345-913a0c261dc8
+  - kb01: https://images.unsplash.com/photo-1494972308805-463bc619d34e
+  - kb02: https://images.unsplash.com/photo-1550713450-94c9b4fc9f25
+  - kb03: https://images.unsplash.com/photo-1629970815849-402b18449245
