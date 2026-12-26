@@ -29,7 +29,7 @@
  [5,'Que celebres cada paso que te haga bien.','Incluso esos avances pequeños que solo tú sabes cuánto cuestan.'],
  [8,'Que la alegría encuentre un lugar en tus días.','En una charla, una canción o un rato sin prisa.'],
  [ambiente('olas'),'Y cuando llegue una nueva oportunidad,','que tengas ilusión para descubrirla a tu ritmo.']]),
- film(2,'Lo bonito de compartir',10,2,'Fotografías y gratitud para recordar cuánto puede significar la compañía.',[
+ film(2,'Lo bonito de compartir',10,4,'Fotografías y gratitud para recordar cuánto puede significar la compañía.',[
  [9,'A veces basta una fotografía','para detenernos un instante y mirar con cariño.'],
  [10,'Gracias por los momentos que quedan en este álbum.','Por todo lo que estas imágenes pueden significar para ti.'],
  ['rosas','Que hoy recibas palabras bonitas.','De esas que se sienten sinceras y se guardan cerca.'],

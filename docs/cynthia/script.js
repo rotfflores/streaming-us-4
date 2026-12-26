@@ -1233,7 +1233,7 @@
           </div></div></div>`;
     renderLogos();
     // Nuestra canción acompaña los créditos
-    const songSrc = C.media.temporadas?.[1];
+    const songSrc = C.media.temporadas?.[2];
     if (songSrc && !Sound.muted) { const song = new Audio(songSrc); song.loop = true; song.volume = 0.7; song.play().catch(() => {}); }
     const roll = $("#roll"), H = roll.offsetHeight + innerHeight;
     let y = 0, speed = 48, last = 0, done = false;
