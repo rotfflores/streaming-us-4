@@ -1,0 +1,29 @@
+# Para Arturo — Temporadas de Nosotros ($79)
+
+- Enlace: https://streaming-us-4.rotfstudio.com/arturo/ · Contraseña: arturo
+- Envía: n/a ("Quien te ama") · Recibe: Arturo · WhatsApp 52 33 3302 2505 · Sin aniversario ni historia (textos con sentimientos, agradecimientos y metas, sin inventar fechas ni lugares).
+- 4 películas (Mis Momentos Favoritos, Te Regalo, No Puedo Evitar Enamorarme, Mil Años Más) + serie Para Siempre (Nuestros Viajes, Nuestras Metas, Para Siempre) + memorama.
+- 10 fotos del cliente (p01–p10), cada una una sola vez en las escenas. No llegaron videos del cliente.
+- Canciones principales del cliente, desde su clímax: Me Hace Tanto Bien (Yuridia, Eden Muñoz) 83–203 s; Te Regalo (Carla Morrison) 128.5–232 s y 49.5–169.5 s (serie).
+- Del proyecto original: Can't Help Falling in Love (Elvis Presley) y A Thousand Years (Christina Perri).
+- Relleno: fotos de Unsplash (licencia Unsplash) y 3 videos animados con fotos de Unsplash (kb01 = st06, kb02 = st08, kb03 = st17):
+  - st01: https://images.unsplash.com/photo-1687992176093-6417a93fa3d0
+  - st02: https://images.unsplash.com/photo-1762094769582-01864102de45
+  - st03: https://images.unsplash.com/photo-1762094769338-f08bab7738ad
+  - st04: https://images.unsplash.com/photo-1565444007614-6b38c78224df
+  - st05: https://images.unsplash.com/photo-1729350038150-495c628bd695
+  - st06: https://images.unsplash.com/photo-1539612793508-4539a972242b
+  - st07: https://images.unsplash.com/photo-1543964020-2e785e66f2cc
+  - st08: https://images.unsplash.com/photo-1576223150845-fad82ce76fed
+  - st09: https://images.unsplash.com/photo-1763401214270-29cc6947b57d
+  - st10: https://images.unsplash.com/photo-1514997217392-69e76db80ab7
+  - st11: https://images.unsplash.com/photo-1513279922550-250c2129b13a
+  - st12: https://images.unsplash.com/photo-1548428938-b1063c60f386
+  - st13: https://images.unsplash.com/photo-1611765083444-a3ce30f1c885
+  - st14: https://images.unsplash.com/photo-1506014299253-3725319c0f69
+  - st15: https://images.unsplash.com/photo-1782786660893-d2fd16cb49b7
+  - st16: https://images.unsplash.com/photo-1761206518179-1c36d002e349
+  - st17: https://images.unsplash.com/photo-1575980202155-18b6c1e49169
+  - st18: https://images.unsplash.com/photo-1519766030446-ae88fde27309
+  - st19: https://images.unsplash.com/photo-1782174177181-8c2898264d35
+  - st20: https://images.unsplash.com/photo-1543932927-a9def13a0e7c
