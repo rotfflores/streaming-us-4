@@ -1,8 +1,8 @@
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Nancy
    Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
-   Envía: n/a (él, "Quien te ama"). Recibe: Nancy. Novios desde el 7/07/2022 (4 años).
-   Contraseña: nancy. Historia del cliente (un malentendido, un beso robado, 7 de julio de 2022).
+   Envía: n/a (él, "Quien te ama"). Recibe: Nancy. Novios desde el 7/09/2022 (4 años).
+   Contraseña: nancy. Historia del cliente (un malentendido, un beso robado, 7 de septiembre de 2022).
    30 fotos del cliente (cada una una sola vez en las escenas) + fotos de relleno de Unsplash
    (licencia Unsplash) + animaciones hechas para este pedido.
    Canciones del cliente, desde su clímax: No Paras de Hacerme Feliz (La Fiera de Ojinaga),
@@ -16,7 +16,7 @@ window.TDN = (function () {
     nombreA: "Quien te ama",
     nombreB: "Nancy",
     apodos: ["Nancy", "mi amor"],
-    fechaInicio: "2022-07-07",
+    fechaInicio: "2022-09-07",
     aniosManual: 4,
     ciudad: "Donde estés tú",
     primeraCita: "",
@@ -28,7 +28,7 @@ window.TDN = (function () {
     culpableAnecdota: 0,
     gustosB: ["Tu sonrisa", "El color de tus ojos", "Que me quieras tal como soy"],
     suenos: ["Muchos años más juntos", "Seguir viviendo aventuras", "Llegar a viejitos juntos"],
-    mensajeFinal: "Nancy, todo empezó con un malentendido y un beso que te robé el 7 de julio de 2022. Hoy, 4 años después, te doy gracias por cada día a mi lado, por tu sonrisa y por hacerme tan feliz. Quiero seguir robándote besos toda la vida. Te amo. ❤"
+    mensajeFinal: "Nancy, todo empezó con un malentendido y un beso que te robé el 7 de septiembre de 2022. Hoy, 4 años después, te doy gracias por cada día a mi lado, por tu sonrisa y por hacerme tan feliz. Quiero seguir robándote besos toda la vida. Te amo. ❤"
   };
   P.anioInicio = 2022;
   P.anios = P.aniosManual || 1;
@@ -91,7 +91,7 @@ window.TDN = (function () {
     clasificacionTexto: "Historia de amor",
     heroTag: "NUESTRA HISTORIA",
     heroTop: "N.º 1 en mi corazón",
-    sinopsis: `Un malentendido, un beso robado y un 7 de julio. 4 años después, ` +
+    sinopsis: `Un malentendido, un beso robado y un 7 de septiembre. 4 años después, ` +
               `4 películas y 1 serie de nuestra historia, para ti, Nancy.`,
     estrenoTexto: `4 películas y 1 serie de nuestra historia, solo para ti`,
     generos: ["Romance", "Basada en una historia real", "Comedia romántica"],
@@ -110,7 +110,7 @@ window.TDN = (function () {
     {
       num: 0, tipo: "pelicula", titulo: "Un Beso Robado", anio: 2022, clasificacion: "TP",
       imagen: F.t0, ...son(0), top10: true,
-      sinopsis: "Un malentendido nos hizo vernos ese día. Un beso robado lo cambió todo. 7 de julio de 2022.",
+      sinopsis: "Un malentendido nos hizo vernos ese día. Un beso robado lo cambió todo. 7 de septiembre de 2022.",
       creditos: cred(["Guion", "Nuestra historia real"], ["Banda sonora", M.canciones[0]]),
       episodios: [{
         titulo: "Un Beso Robado", duracion: 100,
@@ -123,7 +123,7 @@ window.TDN = (function () {
           Fv("p02", "Platicamos, nos reímos…", "y yo no dejaba de mirarte."),
           V("robado", "Y entonces te robé un beso…", "el mejor robo de mi vida. 🤭"),
           Fv("st01", "Con ese beso", "empezó nuestra historia."),
-          V("fecha", "Era el 7 de julio de 2022,", "el día que empezó todo."),
+          V("fecha2", "Era el 7 de septiembre de 2022,", "el día que empezó todo."),
           Fv("p03", "Desde ese día", "no has dejado de hacerme feliz."),
           Fv("p04", "Y yo no he dejado", "de robarte besos. 😘"),
           V("feliz", "No paras", "de hacerme feliz.")
