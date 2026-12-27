@@ -829,7 +829,7 @@
     const sceneHtml = (sc, i) => {
       const textOnly = !("img" in sc) && !sc.video;
       return `<div class="scene ${textOnly ? "text-only" : ""}" data-i="${i}">
-        <div class="media-wrap">${sc.video ? `<video src="${esc(sc.video)}" playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster)}</div>
+        <div class="media-wrap">${sc.video ? `<video src="${esc(sc.video)}" muted playsinline preload="metadata"></video>` : media(sc.img, ep.season.titulo, ep.id + i, sc.poster).replace(" autoplay", "")}</div>
         ${textOnly ? `<div class="scene-card"><p>${esc(sc.texto)}</p></div>` : ""}</div>`;
     };
     $("#app").innerHTML = `<div class="player controls-on" id="player">
@@ -861,50 +861,93 @@
     const player = $("#player"), sceneEls = $$(".scene"), sub = $("#sub"), intro = $("#intro"), skip = $("#skip");
     const fill = $("#fill"), knob = $("#knob"), buf = $("#buf"), timeEl = $("#time"), bar = $("#bar");
     const playBtn = $('[data-a="play"]'), muteBtn = $('[data-a="mute"]'), volR = $("#volR");
-    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0;
+    let playRequest = 0, starting = false, playerMuted = false, fadeTimer;
 
     // --- Audio (música opcional) ---
-    let vol = ls.get("adonis79_vol", 0.8);
+    let vol = Number(ls.get("adonis79_vol", 0.8));
+    if (!Number.isFinite(vol) || vol <= 0 || vol > 1) vol = 0.8;
     const musicSrc = ep.musica || ep.season.musica || C.media.musica;
     const music = musicSrc ? new Audio(musicSrc) : null;
-    if (music) { music.loop = true; music.preload = "auto"; }
+    if (music) { music.loop = false; music.preload = "auto"; }
     const applyVol = () => {
-      const v = Sound.muted ? 0 : vol;
+      const v = playerMuted ? 0 : vol;
       if (music) music.volume = v;
       $$("video", player).forEach((vd) => { vd.volume = v; vd.muted = vd.classList.contains("media-img") || v === 0; });
       muteBtn.innerHTML = v === 0 ? I.mute : I.vol;
       volR.value = vol;
     };
     applyVol();
-    volR.addEventListener("input", () => { vol = +volR.value; ls.set("adonis79_vol", vol); if (vol > 0) Sound.muted = false; applyVol(); });
+    volR.addEventListener("input", () => { vol = +volR.value; ls.set("adonis79_vol", vol); if (vol > 0) playerMuted = false; applyVol(); });
 
     const subsOn = () => ls.get("adonis79_subs", true);
     player.classList.toggle("no-subs", !subsOn());
     $('[data-a="subs"]').classList.toggle("off", !subsOn());
 
+    function syncVideo(v = $(".scene.on video"), index = cur) {
+      if (!v || !playing || music?.paused || music?.seeking || (music && music.readyState < 2)) return;
+      const offset = Math.max(0, t - INTRO - Math.max(0, index) * per);
+      if (Number.isFinite(v.duration) && v.duration > 0) {
+        const target = v.loop ? offset % v.duration : Math.min(offset, Math.max(0, v.duration - 0.05));
+        if (Math.abs(v.currentTime - target) > 0.25) v.currentTime = target;
+      }
+      v.play().catch(() => {});
+    }
+    function syncMusic() {
+      if (music && music.readyState > 0 && Math.abs(music.currentTime - t) > 0.2) music.currentTime = t;
+    }
     function play() {
       if (ended) return;
-      playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
-      const v = $(".scene.on video"); v?.play().catch(() => {});
-      flash(I.play); poke();
+      const request = ++playRequest;
+      starting = true;
+      clearInterval(fadeTimer);
+      Sound.introAudio?.pause();
+      applyVol();
+      syncMusic();
+      if (music) music.loop = false;
+      // Invoke play directly in the tap/click handler, before awaiting anything.
+      const attempt = music ? music.play() : Promise.resolve();
+      Promise.resolve(attempt).then(() => {
+        if (request !== playRequest || ended) return;
+        starting = false;
+        playing = true; playBtn.innerHTML = I.pause;
+        player.classList.remove("awaiting-play");
+        player.classList.add("is-playing");
+        last = 0;
+        render(true);
+        syncVideo();
+        flash(I.play); poke();
+      }).catch((error) => {
+        if (request !== playRequest || ended) return;
+        starting = false; playing = false; playBtn.innerHTML = I.play;
+        music?.pause();
+        $(".scene.on video")?.pause();
+        player.classList.remove("is-playing");
+        player.classList.add("awaiting-play", "controls-on");
+        $("#bigPlay").classList.remove("flash");
+        $("#bigPlay span").innerHTML = I.play;
+        if (error.name !== "NotAllowedError" && error.name !== "AbortError") toast("No se pudo cargar la música. Toca reproducir para reintentar.");
+      });
     }
     function pause(showFlash = true) {
+      ++playRequest; starting = false;
       playing = false; playBtn.innerHTML = I.play;
+      player.classList.remove("is-playing");
       music?.pause();
       $(".scene.on video")?.pause();
       if (showFlash) flash(I.pause);
       player.classList.add("controls-on");
       saveWatch(true);
     }
-    const toggle = () => (playing ? pause() : play());
+    const toggle = () => (playing || starting ? pause() : play());
     function flash(icon) { const b = $("#bigPlay"); $("span", b).innerHTML = icon; b.classList.remove("flash"); b.offsetWidth; b.classList.add("flash"); }
 
     function seek(to) {
       if (ended) return;
       t = clamp(to, 0, D - 0.2);
+      syncMusic();
       render(true);
+      syncVideo();
     }
     function saveWatch(force) {
       if (isDone(ep.id) || ended) return;
@@ -928,7 +971,7 @@
         if (i !== cur) {
           sceneEls.forEach((el, k) => {
             const on = k === i; el.classList.toggle("on", on);
-            const v = $("video", el); if (v) { if (on && playing) { v.currentTime = 0; v.play().catch(() => {}); } else v.pause(); }
+            const v = $("video", el); if (v) { if (on && playing) syncVideo(v, k); else v.pause(); }
           });
           cur = i;
         }
@@ -936,14 +979,16 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
       if (playing) saveWatch();
     }
 
     function frame(ts) {
       const dt = last ? Math.min(0.25, (ts - last) / 1000) : 0; last = ts;
       if (playing) {
-        t += dt;
+        // The soundtrack is the clock: stalled or blocked audio cannot leave silent video running.
+        if (music) {
+          if (!music.paused && !music.seeking && music.readyState >= 2) t = music.currentTime;
+        } else t += dt;
         if (t >= D) { t = D; finish(); }
         render();
       }
@@ -982,7 +1027,7 @@
       play: toggle,
       back10: () => seek(t - 10),
       fwd10: () => seek(t + 10),
-      mute: () => { Sound.muted = !Sound.muted; if (!Sound.muted && vol === 0) vol = 0.8; applyVol(); },
+      mute: () => { playerMuted = !playerMuted; if (!playerMuted && vol === 0) vol = 0.8; applyVol(); },
       next: () => { saveWatch(true); go(nxt ? epUrl(nxt) : "final.html"); },
       subs: () => { const on = !subsOn(); ls.set("adonis79_subs", on); player.classList.toggle("no-subs", !on); $('[data-a="subs"]').classList.toggle("off", !on); toast(on ? "Subtítulos: Español" : "Subtítulos desactivados"); },
       full: () => {
@@ -1006,20 +1051,32 @@
       else if (k === "escape" && !isFs()) $("#back").click();
       poke();
     });
-    addEventListener("pagehide", () => saveWatch(true));
+    addEventListener("pagehide", () => { saveWatch(true); pause(false); });
+    music?.addEventListener("pause", () => { if (playing && !ended) { if (music.ended) { t = D; finish(); } else pause(false); } });
+    const holdVideo = () => { player.classList.remove("is-playing"); $(".scene.on video")?.pause(); };
+    const resumeVideo = () => { if (playing) { player.classList.add("is-playing"); syncVideo(); } };
+    music?.addEventListener("waiting", holdVideo);
+    music?.addEventListener("seeking", holdVideo);
+    music?.addEventListener("playing", resumeVideo);
+    music?.addEventListener("seeked", resumeVideo);
+    music?.addEventListener("loadedmetadata", syncMusic);
+    music?.addEventListener("ended", () => { if (!ended) { t = D; finish(); } });
+    $$("video", player).forEach(v => v.addEventListener("loadedmetadata", () => { if (v.closest(".scene.on")) syncVideo(v); }));
 
     // --- Final del episodio ---
     function finish() {
       if (ended) return;
       ended = true; playing = false; playBtn.innerHTML = I.play;
+      player.classList.remove("is-playing");
       S.done[ep.id] = true; delete S.watch[ep.id]; save();
       const seasonEnd = ep.e === ep.season.episodios.length;
-      if (seasonEnd) { music?.play().catch(() => {}); rollCredits(() => { fadeMusic(); endScreen(); }); }
+      if (seasonEnd) { if (music) { music.loop = true; music.play().catch(() => {}); } rollCredits(() => { fadeMusic(); endScreen(); }); }
       else { fadeMusic(); endScreen(); }
     }
     function fadeMusic() {
       if (!music) return;
-      const fade = setInterval(() => { music.volume = Math.max(0, music.volume - 0.05); if (music.volume <= 0.01) { music.pause(); clearInterval(fade); } }, 80);
+      clearInterval(fadeTimer);
+      fadeTimer = setInterval(() => { music.volume = Math.max(0, music.volume - 0.05); if (music.volume <= 0.01) { music.pause(); clearInterval(fadeTimer); } }, 80);
     }
 
     // Créditos de cada película o serie
@@ -1086,7 +1143,7 @@
 
     render(true);
     requestAnimationFrame(frame);
-    setTimeout(play, 350);
+    setTimeout(() => { if (playRequest === 0) play(); }, 350);
   }
 
   /* ---------- TEMPORADA FINAL ---------- */
