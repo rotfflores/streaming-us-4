@@ -661,7 +661,7 @@ window.TDN = {
     "etiqueta": "TODAVÍA QUEDAN MÁS CAPÍTULOS",
     "texto": "Robin, este regalo lleva un deseo: seguir compartiendo contigo.",
     "anuncio": "Continuará, contigo",
-    "subtitulo": "Más tiempo, más sonrisas y nuevos recuerdos.",
+    "subtitulo": "Más tiempo contigo y recuerdos que aún nos esperan.",
     "sorpresa": "Te quiero. Que lo bonito siga creciendo. ♡"
   }
 };
