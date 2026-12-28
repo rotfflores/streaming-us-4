@@ -863,7 +863,7 @@
     const player = $("#player"), sceneEls = $$(".scene"), sub = $("#sub"), intro = $("#intro"), skip = $("#skip");
     const fill = $("#fill"), knob = $("#knob"), buf = $("#buf"), timeEl = $("#time"), bar = $("#bar");
     const playBtn = $('[data-a="play"]'), muteBtn = $('[data-a="mute"]'), volR = $("#volR");
-    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    let playing = false, starting = false, playRequest = 0, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0;
 
     // --- Audio (música opcional) ---
     let vol = ls.get("dey_vol", 0.8);
@@ -884,28 +884,56 @@
     player.classList.toggle("no-subs", !subsOn());
     $('[data-a="subs"]').classList.toggle("off", !subsOn());
 
-    function play() {
-      if (ended) return;
-      playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
-      const v = $(".scene.on video"); v?.play().catch(() => {});
-      flash(I.play); poke();
+    function showStart(visible) {
+      const b = $("#bigPlay"), icon = $("span", b);
+      b.classList.remove("flash");
+      if (visible) {
+        icon.innerHTML = I.play;
+        icon.style.opacity = "1"; icon.style.transform = "scale(1)";
+      } else {
+        icon.style.removeProperty("opacity"); icon.style.removeProperty("transform");
+      }
+    }
+    async function play() {
+      if (ended || starting || playing) return;
+      const request = ++playRequest;
+      starting = true;
+      try {
+        // El audio es el reloj de las imágenes, incluida la intro.
+        // play() se invoca directamente en el gesto cuando hace falta permiso.
+        if (music) {
+          if (Math.abs(music.currentTime - t) > 0.15) music.currentTime = t;
+          await music.play();
+        }
+        if (request !== playRequest || ended) return;
+        starting = false; playing = true; last = 0;
+        showStart(false); playBtn.innerHTML = I.pause;
+        $(".scene.on video")?.play().catch(() => {});
+        flash(I.play); poke();
+      } catch {
+        if (request !== playRequest) return;
+        starting = false; playing = false; playBtn.innerHTML = I.play;
+        // Si se bloquea el inicio automático, el mismo control permite
+        // arrancar sonido e imágenes juntos con un toque.
+        showStart(true); poke();
+      }
     }
     function pause(showFlash = true) {
-      playing = false; playBtn.innerHTML = I.play;
+      ++playRequest; starting = false; playing = false; playBtn.innerHTML = I.play;
+      showStart(false);
       music?.pause();
       $(".scene.on video")?.pause();
       if (showFlash) flash(I.pause);
       player.classList.add("controls-on");
       saveWatch(true);
     }
-    const toggle = () => (playing ? pause() : play());
+    const toggle = () => (playing || starting ? pause() : play());
     function flash(icon) { const b = $("#bigPlay"); $("span", b).innerHTML = icon; b.classList.remove("flash"); b.offsetWidth; b.classList.add("flash"); }
 
     function seek(to) {
       if (ended) return;
       t = clamp(to, 0, D - 0.2);
+      if (music) { try { music.currentTime = t; } catch { /* Se sincroniza al reproducir. */ } }
       render(true);
     }
     function saveWatch(force) {
@@ -938,14 +966,13 @@
         sub.classList.remove("beat-in"); sub.offsetWidth; sub.classList.add("beat-in");
         curBeat = beat;
       }
-      if (playing && t >= INTRO && music?.paused) { Sound.introAudio?.pause(); music.play().catch(() => {}); }
       if (playing) saveWatch();
     }
 
     function frame(ts) {
       const dt = last ? Math.min(0.25, (ts - last) / 1000) : 0; last = ts;
       if (playing) {
-        t += dt;
+        t = music ? music.currentTime : t + dt;
         if (t >= D) { t = D; finish(); }
         render();
       }
