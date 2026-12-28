@@ -814,11 +814,33 @@
   }
 
   /* ================= 10. REPRODUCTOR ================= */
+  function pageOriginalMovie(ep) {
+    document.title = `${ep.titulo} | Hija de mi alma`;
+    $("#app").innerHTML = `<main class="original-movie">
+      <header class="original-movie-header"><a href="temporada.html?t=${ep.t}" class="btn btn-gray" aria-label="Volver a la película">${I.back} Volver</a><h1>${esc(ep.titulo)}</h1></header>
+      <div class="original-movie-stage"><video id="originalVideo" controls playsinline preload="metadata" poster="${esc(ep.imagen || ep.season.imagen)}" aria-label="${esc(ep.titulo)} · Audio original"><source src="${esc(ep.videoOriginal)}" type="video/mp4"></video>
+        <button id="originalPlay" class="btn btn-play original-movie-play">${I.play} Reproducir película</button>
+        <section id="originalEnd" class="original-movie-end" hidden><h2>${esc(ep.titulo)}</h2><p>Un recuerdo para volver a sentir.</p><div class="actions"><button id="originalAgain" class="btn btn-play">${I.replay} Volver a ver</button><a href="index.html" class="btn btn-gray">Más películas</a><a href="final.html" class="btn btn-gray">La carta de mamá</a></div></section>
+      </div></main>`;
+    const video = $("#originalVideo"), start = $("#originalPlay"), end = $("#originalEnd");
+    let savedAt = 0;
+    const remember = () => { if (video.duration && !video.ended) { S.watch[ep.id] = video.currentTime / video.duration; save(); } };
+    video.addEventListener("loadedmetadata", () => { if (!isDone(ep.id) && S.watch[ep.id]) video.currentTime = Math.min(S.watch[ep.id] * video.duration, Math.max(0, video.duration - 1)); });
+    start.onclick = () => video.play().catch(() => { start.hidden = false; toast("Pulsa el control de reproducción del video para comenzar."); });
+    video.addEventListener("play", () => { start.hidden = true; end.hidden = true; });
+    video.addEventListener("pause", remember);
+    video.addEventListener("timeupdate", () => { if (performance.now() - savedAt > 2000) { remember(); savedAt = performance.now(); } });
+    video.addEventListener("ended", () => { S.done[ep.id] = true; delete S.watch[ep.id]; save(); end.hidden = false; });
+    $("#originalAgain").onclick = () => { end.hidden = true; video.currentTime = 0; video.play().catch(() => { start.hidden = false; }); };
+    addEventListener("pagehide", remember);
+  }
+
   function pagePlayer() {
     document.body.classList.add("player-page");
     const ep = epById(`${param("t")}-${param("e")}`);
     if (!ep) return location.replace("index.html");
     if (!unlocked(ep)) { ss.set("hija_alma_toast", "🔒 Ese episodio aún está bloqueado"); return location.replace(`temporada.html?t=${ep.t}`); }
+    if (ep.videoOriginal) return pageOriginalMovie(ep);
     document.title = `${epFull(ep)} | Temporadas de Nosotras`;
 
     const D = ep.duracion || 75, INTRO = 6;
