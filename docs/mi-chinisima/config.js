@@ -1,6 +1,6 @@
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Mi Chinísima, en su cumpleaños
-   Paquete $199 (ampliado desde $149 el 27/12/2026): 12 películas, 3 series (3 episodios c/u) y 7 juegos
+   Paquete $199 (ampliado desde $149 el 27/12/2026): 12 películas, 3 series y 7 juegos
    como retos (Trivia, Código secreto, Adivinanza, Memorama, Completa la frase, Trivia "todas", Ordena).
    Sin juegos arcade. Sus símbolos: gerberas, gardenias y cerezos (sin girasoles, a petición de la clienta).
    Sin historia escrita: nota del cliente "Será el cumpleaños de mi pareja" (pareja de dos mujeres).
@@ -36,17 +36,17 @@ window.TDN = (function () {
   P.apodo = P.apodos[0];
 
   /* 2. FOTOS */
-  const fo = (n) => "assets/fotos/" + n + ".webp?v=2";
+  const fo = (n) => "assets/fotos/" + n + ".webp?v=3";
   const F = {
-    hero: "assets/fotos/hero.webp?v=2",
-    perfilB: "assets/fotos/perfil-chinisima.webp?v=2",
-    perfilPareja: "assets/fotos/perfil-pareja.webp?v=2",
+    hero: "assets/fotos/hero.webp?v=3",
+    perfilB: "assets/fotos/perfil-chinisima.webp?v=3",
+    perfilPareja: "assets/fotos/perfil-pareja.webp?v=3",
     t0: fo("p01"), t1: fo("p06"), t2: fo("p39"), t3: fo("p42"),
     t4: fo("p09"), t5: fo("p16"), t6: fo("p28"), t7: fo("p20"),
     final: fo("p24"),
     puzzle: fo("p30"),
     puzzle2: "",
-    postCreditos: "assets/video/v/celebrar.webp?v=2"
+    postCreditos: "assets/video/v/celebrar.webp?v=3"
   };
 
   /* 3. AUDIO / VIDEO (cada canción empieza en su clímax) */
@@ -70,7 +70,7 @@ window.TDN = (function () {
     thousand: tr("thousand", TH), thousand2: tr("thousand-2", TH),
     tequiero: tr("tequiero", TQ), tequiero2: tr("tequiero-2", TQ),
     smile: tr("smile", DS), smile2: tr("smile-2", DS),
-    viernes: tr("viernes", PV),
+    viernes: tr("viernes", PV), viernes2: tr("viernes-2", PV), smile3: tr("smile-3", DS),
     cerezo: tr("cerezo", CR), cerezo2: tr("cerezo-2", CR)
   };
   const M = {
@@ -78,7 +78,7 @@ window.TDN = (function () {
     temporadas: [T.cambiaste.musica, T.alcance.musica, T.perfume.musica, T.hasta.musica],
     canciones: [CV, AV, PG, HQ, TQ, DS, PV, CR, FL, JW, PH, LV, TH],
     musica: "",
-    videoFinal: "assets/video/v/final.mp4?v=2",
+    videoFinal: "assets/video/v/final.mp4?v=3",
     audioRemitente: ""
   };
 
@@ -111,8 +111,8 @@ window.TDN = (function () {
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o video vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/o/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=3", poster: "assets/video/v/" + n + ".webp?v=3", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=3", texto: t });
   const cred = (...extra) => [["Protagonizada por", "Mi Chinísima"], ...extra, ["Dirección", "Quien te ama"]];
   const dur = (escenas, max) => Math.min(6 + 11 * escenas.length, max || 999);
   const peli = (num, titulo, track, imagen, sinopsis, descripcion, escenas, extra = {}) => ({
@@ -373,7 +373,7 @@ window.TDN = (function () {
         ], "Un ramo de gerberas para ti 💐"),
         ep("Tus Risas", T.hasta2, "Lo que tu risa hace conmigo.", [
           V("risas", "Contigo me río", "como con nadie."),
-          Fv("st-gerbera1", "Tu alegría", "es como una gerbera al sol."),
+          Fv("st-gerbera-r7", "Tu alegría", "es como una gerbera rosa al sol."),
           Fv("st-globos2", "Contigo todo", "es más divertido."),
           Fv("st-pastel3", "Hasta un pastel", "sabe mejor contigo."),
           Fv("st-rosa5", "Y cada día", "te quiero más."),
@@ -416,18 +416,19 @@ window.TDN = (function () {
     },
     {
       num: 14, tipo: "serie", titulo: "Nuestros Símbolos", anio: 2026, clasificacion: "TP",
-      imagen: fo("st-gerbera4"), ...T.tequiero2, top10: false,
-      sinopsis: "Gerberas, gardenias y cerezos: las flores que cuentan nuestra historia.",
-      creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [TQ, DS, CR].join(" · ")]),
+      imagen: fo("st-gerbera-r1"), ...T.tequiero2, top10: false,
+      sinopsis: "Gerberas rosas y blancas, gardenias, cerezos, el infinito, el arcoíris, el caracol, el torito y la cabrita: los símbolos que cuentan nuestra historia.",
+      creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [TQ, DS, CR, PV].join(" · ")]),
       episodios: [
-        ep("Gerberas", T.tequiero2, "Alegres, coloridas y llenas de vida, como tú.", [
-          V("gerberas", "Como una gerbera:", "alegre y radiante."),
-          Fv("st-gerbera4", "Rojas,", "como lo que siento por ti."),
-          Fv("st-gerbera3", "Coloridas,", "como cada día contigo."),
-          Fv("st-gerbera7", "Juntas,", "como nosotras."),
-          Fv("st-gerbera5", "Sencillas y bonitas,", "como tú."),
-          Fv("st-gerbera8", "Una flor para cada día", "que te quiero.")
-        ], "Una gerbera de cada color para ti 💐"),
+        ep("Gerberas", T.tequiero2, "Rosas y blancas, alegres y llenas de vida, como nosotras.", [
+          V("gerberas", "Gerberas rosas y blancas,", "como tú y yo."),
+          Fv("st-gerbera-r1", "Rosas y blancas,", "como lo que siento por ti."),
+          Fv("st-gerbera-r2", "Una junto a la otra,", "como nosotras."),
+          Fv("st-gerbera-b1", "Blanca y sencilla,", "como tu corazón."),
+          Fv("st-gerbera-r3", "Delicadas y bonitas,", "como tú."),
+          Fv("st-gerbera-b2", "Brillan hasta", "en la noche."),
+          Fv("st-gerbera-r6", "Un ramo de gerberas", "para cada día que te quiero.")
+        ], "Un ramo de gerberas rosas y blancas para ti 💐"),
         ep("Gardenias", T.smile2, "El perfume que me recuerda a ti.", [
           V("gardenia2", "Tu perfume,", "de gardenias."),
           Fv("st-gardenia5", "Blancas y delicadas,", "como tus caricias."),
@@ -440,7 +441,25 @@ window.TDN = (function () {
           Fv("st-cerezo8", "Ramitas en flor,", "como nuestros días."),
           Fv("st-cerezo9", "Un camino de luces y flores", "contigo de la mano."),
           V("simbolos", "Gerberas, gardenias y cerezos:", "nuestros símbolos.")
-        ], "Un paseo entre flores, juntas 🌸")
+        ], "Un paseo entre flores, juntas 🌸"),
+        ep("Infinito y Arcoíris", T.viernes2, "Lo nuestro no tiene final, y siempre sale el sol.", [
+          V("infinito", "Infinito,", "como lo nuestro."),
+          Fv("st-infinito1", "Sin principio ni final:", "así te quiero."),
+          V("arcoiris", "Después de la lluvia,", "siempre tú."),
+          Fv("st-arcoiris1", "Un arcoíris", "en cada día contigo."),
+          Fv("st-arcoiris2", "Todos los colores", "caben en lo nuestro."),
+          Fv("st-arcoiris3", "Y después de cada tormenta,", "salimos más fuertes.")
+        ], "Un día entero para nosotras, pase lo que pase 🌈"),
+        ep("Caracol, Torito y Cabrita", T.smile3, "Nuestros pequeños símbolos, los más tiernos.", [
+          V("caracol", "Sin prisa,", "pero siempre juntas."),
+          Fv("st-caracol1", "Paso a pasito,", "a nuestro ritmo."),
+          Fv("st-caracol2", "Con nuestra casita", "a cuestas."),
+          Fv("st-caracol3", "Pequeñito,", "pero lleno de amor."),
+          V("torcab", "Un torito y una cabrita,", "juntitos siempre."),
+          Fv("st-torito1", "Un torito", "tierno y fuerte."),
+          Fv("st-cabrita1", "Y una cabrita", "que no se rinde."),
+          Fv("st-cabrita2", "Juntos son", "nuestra parte más tierna. ❤️")
+        ], "Un peluche de nuestros símbolos 🧸")
       ]
     }
   ];
