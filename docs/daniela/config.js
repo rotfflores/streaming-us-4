@@ -24,7 +24,7 @@ window.TDN = {
     ],
     "anecdota": "",
     "mensajeFinal": "Dany, gracias por dejarme ser parte de tu vida. Te quiero mucho.",
-    "fechaPrimerBeso": "2026-11-05"
+    "fechaPrimerBeso": "2026-10-19"
   },
   "fotos": {
     "hero": "assets/fotos/hero.webp",
@@ -34,7 +34,7 @@ window.TDN = {
     "t1": "assets/fotos/foto-02.webp",
     "t2": "assets/fotos/foto-03.webp",
     "t3": "assets/fotos/foto-04.webp",
-    "t4": "assets/ambiente/rosas.webp",
+    "t4": "assets/ambiente/tulipanes-1.webp",
     "t5": "assets/ambiente/horizonte.webp",
     "t6": "assets/fotos/foto-01.webp",
     "t7": "assets/fotos/foto-04.webp",
@@ -58,7 +58,7 @@ window.TDN = {
       "Can't Help Falling in Love — Elvis Presley"
     ],
     "musica": "assets/audio/te-amo.mp3",
-    "videoFinal": "assets/video/para-daniela.mp4",
+    "videoFinal": "assets/video/para-daniela-19-octubre.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -145,7 +145,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-1.webp",
               "texto": [
                 "Mi corazón, que ahora es tuyo,",
                 "encontró una razón para abrirse de nuevo."
@@ -213,7 +213,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-2.webp",
               "texto": [
                 "Con cada mirada,",
                 "me has dado una razón para acercarme."
@@ -222,7 +222,7 @@ window.TDN = {
             {
               "img": "assets/ambiente/cielo.webp",
               "texto": [
-                "5 de noviembre de 2026.",
+                "19 de octubre de 2026.",
                 "La fecha de nuestro primer beso."
               ]
             },
@@ -317,7 +317,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-1.webp",
               "texto": [
                 "Deseo que mi agradecimiento se note",
                 "en los detalles y en mi manera de estar."
@@ -399,7 +399,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-2.webp",
               "texto": [
                 "Deseo cuidar esta oportunidad",
                 "con palabras honestas y pequeños hechos."
@@ -474,7 +474,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-1.webp",
               "texto": [
                 "Quiero mirarte con atención,",
                 "con curiosidad y con mucho cariño."
@@ -536,7 +536,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-2.webp",
               "texto": [
                 "Un paso, una conversación, un detalle.",
                 "Así me gustaría construir contigo."
@@ -576,7 +576,7 @@ window.TDN = {
               ]
             },
             {
-              "img": "assets/ambiente/rosas.webp",
+              "img": "assets/ambiente/tulipanes-1.webp",
               "texto": [
                 "Gracias por cada mirada y cada abrazo,",
                 "por lo que me has enseñado a sentir."
@@ -613,7 +613,7 @@ window.TDN = {
     {
       "titulo": "Nuestro primer beso",
       "img": "assets/fotos/foto-03.webp",
-      "texto": "5 de noviembre de 2026. Una fecha que se queda en el corazón."
+      "texto": "19 de octubre de 2026. Una fecha que se queda en el corazón."
     },
     {
       "titulo": "Seguir conociéndote",
