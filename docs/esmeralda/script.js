@@ -863,7 +863,7 @@
     const player = $("#player"), sceneEls = $$(".scene"), sub = $("#sub"), intro = $("#intro"), skip = $("#skip");
     const fill = $("#fill"), knob = $("#knob"), buf = $("#buf"), timeEl = $("#time"), bar = $("#bar");
     const playBtn = $('[data-a="play"]'), muteBtn = $('[data-a="mute"]'), volR = $("#volR");
-    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0, introSound = false;
+    let playing = false, last = 0, cur = -1, curBeat = -1, ended = false, savedAt = 0;
 
     // --- Audio (música opcional) ---
     let vol = ls.get("esmeralda_vol", 0.8);
@@ -887,8 +887,8 @@
     function play() {
       if (ended) return;
       playing = true; playBtn.innerHTML = I.pause;
-      if (t < INTRO && !introSound) { introSound = true; Sound.tadum(); }
-      if (t >= INTRO) music?.play().catch(() => {});
+      // Cada título comienza con su propia banda sonora, también durante su portada.
+      music?.play().catch(() => {});
       const v = $(".scene.on video"); v?.play().catch(() => {});
       flash(I.play); poke();
     }
