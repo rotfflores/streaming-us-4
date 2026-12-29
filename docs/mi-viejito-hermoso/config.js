@@ -45,18 +45,18 @@ window.TDN = {
   "media": {
     "intro": "",
     "temporadas": [
-      "assets/audio/la-distancia-climax.mp3",
+      "assets/audio/una-y-otra-vez-climax.mp3",
       "assets/audio/y-si-te-quedas-climax.mp3",
       "assets/audio/coincidir-climax.mp3",
       "assets/audio/te-regalo-climax.mp3"
     ],
     "canciones": [
-      "La Distancia — Manuel Medrano",
+      "Una y Otra Vez — Manuel Medrano",
       "Y Si Te Quedas, ¿qué? — Santiago Cruz",
       "Coincidir — Macaco",
       "Te Regalo — Carla Morrison"
     ],
-    "musica": "assets/audio/la-distancia-climax.mp3",
+    "musica": "assets/audio/una-y-otra-vez-climax.mp3",
     "videoFinal": "assets/video/para-ti.mp4",
     "audioRemitente": ""
   },
@@ -100,8 +100,8 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/portada-01.webp",
-      "musica": "assets/audio/la-distancia-climax.mp3",
-      "cancion": "La Distancia — Manuel Medrano",
+      "musica": "assets/audio/una-y-otra-vez-climax.mp3",
+      "cancion": "Una y Otra Vez — Manuel Medrano",
       "top10": true,
       "sinopsis": "Nuestra historia también atraviesa días difíciles. Entre todo lo que sentimos, sigue aquí mi deseo de estar contigo y de apostar por nosotros.",
       "creditos": [
@@ -127,8 +127,8 @@ window.TDN = {
           "titulo": "A pesar de todo, te elijo",
           "descripcion": "Nuestra historia también atraviesa días difíciles. Entre todo lo que sentimos, sigue aquí mi deseo de estar contigo y de apostar por nosotros.",
           "duracion": 105,
-          "musica": "assets/audio/la-distancia-climax.mp3",
-          "cancion": "La Distancia — Manuel Medrano",
+          "musica": "assets/audio/una-y-otra-vez-climax.mp3",
+          "cancion": "Una y Otra Vez — Manuel Medrano",
           "escenas": [
             {
               "img": "assets/fotos/foto-01.webp",
@@ -694,7 +694,7 @@ window.TDN = {
     ],
     [
       "Banda sonora",
-      "La Distancia — Manuel Medrano · Y Si Te Quedas, ¿qué? — Santiago Cruz · Coincidir — Macaco · Te Regalo — Carla Morrison"
+      "Una y Otra Vez — Manuel Medrano · Y Si Te Quedas, ¿qué? — Santiago Cruz · Coincidir — Macaco · Te Regalo — Carla Morrison"
     ],
     [
       "Paisajes simbólicos de apoyo",
