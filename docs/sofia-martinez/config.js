@@ -46,19 +46,19 @@ window.TDN = {
     "postCreditos": "assets/fotos/foto-02.webp"
   },
   "media": {
-    "intro": "assets/audio/intro.mp3",
+    "intro": "assets/audio/intro-v2.mp3",
     "temporadas": [
-      "assets/audio/desde-cuando.mp3",
-      "assets/audio/que-quede-claro.mp3",
-      "assets/audio/cama-y-mesa.mp3"
+      "assets/audio/desde-cuando-alejandro-sanz-v2.mp3",
+      "assets/audio/que-quede-claro-v2.mp3",
+      "assets/audio/cama-y-mesa-v2.mp3"
     ],
     "canciones": [
-      "Desde cuándo — Cartel de Santa",
+      "Desde cuándo — Alejandro Sanz",
       "Y que quede claro — La Arrolladora Banda El Limón",
       "Cama y mesa — Roberto Carlos"
     ],
-    "musica": "assets/audio/que-quede-claro.mp3",
-    "videoFinal": "assets/video/para-sofia.mp4",
+    "musica": "assets/audio/que-quede-claro-v2.mp3",
+    "videoFinal": "assets/video/para-sofia-v2.mp4",
     "audioRemitente": ""
   },
   "acceso": {
@@ -96,7 +96,7 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-02.webp",
-      "musica": "assets/audio/que-quede-claro.mp3",
+      "musica": "assets/audio/que-quede-claro-v2.mp3",
       "cancion": "Y que quede claro — La Arrolladora Banda El Limón",
       "top10": true,
       "sinopsis": "Un detalle para que nunca dudes de cuánto te amo.",
@@ -119,7 +119,7 @@ window.TDN = {
           "titulo": "Mi reina hermosa",
           "descripcion": "Un detalle para que nunca dudes de cuánto te amo.",
           "duracion": 88,
-          "musica": "assets/audio/que-quede-claro.mp3",
+          "musica": "assets/audio/que-quede-claro-v2.mp3",
           "cancion": "Y que quede claro — La Arrolladora Banda El Limón",
           "escenas": [
             {
@@ -180,8 +180,8 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-03.webp",
-      "musica": "assets/audio/desde-cuando.mp3",
-      "cancion": "Desde cuándo — Cartel de Santa",
+      "musica": "assets/audio/desde-cuando-alejandro-sanz-v2.mp3",
+      "cancion": "Desde cuándo — Alejandro Sanz",
       "top10": false,
       "sinopsis": "Lo que siento por ti y las ganas de aprender a cuidarnos mejor.",
       "creditos": [
@@ -195,7 +195,7 @@ window.TDN = {
         ],
         [
           "Banda sonora",
-          "Desde cuándo — Cartel de Santa"
+          "Desde cuándo — Alejandro Sanz"
         ]
       ],
       "episodios": [
@@ -203,8 +203,8 @@ window.TDN = {
           "titulo": "Incluso en los días difíciles",
           "descripcion": "Lo que siento por ti y las ganas de aprender a cuidarnos mejor.",
           "duracion": 88,
-          "musica": "assets/audio/desde-cuando.mp3",
-          "cancion": "Desde cuándo — Cartel de Santa",
+          "musica": "assets/audio/desde-cuando-alejandro-sanz-v2.mp3",
+          "cancion": "Desde cuándo — Alejandro Sanz",
           "escenas": [
             {
               "texto": [
@@ -263,7 +263,7 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-01.webp",
-      "musica": "assets/audio/cama-y-mesa.mp3",
+      "musica": "assets/audio/cama-y-mesa-v2.mp3",
       "cancion": "Cama y mesa — Roberto Carlos",
       "top10": false,
       "sinopsis": "Tu inteligencia, tu fuerza y ese corazón enorme que admiro.",
@@ -286,7 +286,7 @@ window.TDN = {
           "titulo": "Mi orgullo, mi futura doctora",
           "descripcion": "Tu inteligencia, tu fuerza y ese corazón enorme que admiro.",
           "duracion": 88,
-          "musica": "assets/audio/cama-y-mesa.mp3",
+          "musica": "assets/audio/cama-y-mesa-v2.mp3",
           "cancion": "Cama y mesa — Roberto Carlos",
           "escenas": [
             {
@@ -346,7 +346,7 @@ window.TDN = {
       "anio": "",
       "clasificacion": "TP",
       "imagen": "assets/fotos/foto-04.webp",
-      "musica": "assets/audio/que-quede-claro.mp3",
+      "musica": "assets/audio/que-quede-claro-v2.mp3",
       "cancion": "Y que quede claro — La Arrolladora Banda El Limón",
       "top10": false,
       "sinopsis": "El amor que quiero seguir construyendo contigo.",
@@ -369,7 +369,7 @@ window.TDN = {
           "titulo": "Hoy, mañana y siempre",
           "descripcion": "El amor que quiero seguir construyendo contigo.",
           "duracion": 88,
-          "musica": "assets/audio/que-quede-claro.mp3",
+          "musica": "assets/audio/que-quede-claro-v2.mp3",
           "cancion": "Y que quede claro — La Arrolladora Banda El Limón",
           "escenas": [
             {
@@ -449,7 +449,7 @@ window.TDN = {
           "titulo": "Gracias por ser tú",
           "descripcion": "Gratitud, apoyo y promesas que quiero convertir en hechos.",
           "duracion": 88,
-          "musica": "assets/audio/cama-y-mesa.mp3",
+          "musica": "assets/audio/cama-y-mesa-v2.mp3",
           "cancion": "Cama y mesa — Roberto Carlos",
           "escenas": [
             {
@@ -504,8 +504,8 @@ window.TDN = {
           "titulo": "Cuando necesites ánimo",
           "descripcion": "Gratitud, apoyo y promesas que quiero convertir en hechos.",
           "duracion": 88,
-          "musica": "assets/audio/desde-cuando.mp3",
-          "cancion": "Desde cuándo — Cartel de Santa",
+          "musica": "assets/audio/desde-cuando-alejandro-sanz-v2.mp3",
+          "cancion": "Desde cuándo — Alejandro Sanz",
           "escenas": [
             {
               "texto": [
@@ -559,7 +559,7 @@ window.TDN = {
           "titulo": "Los sueños que vienen",
           "descripcion": "Gratitud, apoyo y promesas que quiero convertir en hechos.",
           "duracion": 88,
-          "musica": "assets/audio/que-quede-claro.mp3",
+          "musica": "assets/audio/que-quede-claro-v2.mp3",
           "cancion": "Y que quede claro — La Arrolladora Banda El Limón",
           "escenas": [
             {
@@ -653,7 +653,7 @@ window.TDN = {
     ],
     [
       "Banda sonora",
-      "Desde cuándo — Cartel de Santa · Y que quede claro — La Arrolladora Banda El Limón · Cama y mesa — Roberto Carlos"
+      "Desde cuándo — Alejandro Sanz · Y que quede claro — La Arrolladora Banda El Limón · Cama y mesa — Roberto Carlos"
     ],
     [
       "Paisajes de ambiente",
