@@ -14,7 +14,7 @@ window.TDN = (function () {
   const P = {
     nombreA: "Quien te ama",
     nombreB: "Edson",
-    apodos: ["Mi sol"],
+    apodos: ["Mi amor"],
     fechaInicio: "",
     aniosManual: 0,
     ciudad: "",
@@ -27,7 +27,7 @@ window.TDN = (function () {
     culpableAnecdota: 0,
     gustosB: ["Tu paz", "Tu verdad", "Tu sonrisa", "Tu música"],
     suenos: ["Seguir siendo dueños del tiempo", "Más viajes, conciertos y atardeceres", "Llegar a viejitos juntos"],
-    mensajeFinal: "Edson, mi sol: gracias por estos días y por los que están por venir. Somos dueños del tiempo, y lo nuestro siempre será veritas, honoris y amares: verdad, honor y amor. Te elijo cada día. Te amo. ❤️"
+    mensajeFinal: "Edson, mi amor: gracias por estos días y por los que están por venir. Somos dueños del tiempo, y lo nuestro siempre será veritas, honoris y amares: verdad, honor y amor. Te elijo cada día. Te amo. ❤️"
   };
   P.anioInicio = 2019;
   P.anios = 1;
@@ -35,21 +35,21 @@ window.TDN = (function () {
   P.apodo = P.apodos[0];
 
   /* 2. FOTOS */
-  const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
+  const fo = (n) => "assets/fotos/" + n + ".webp?v=2";
   const F = {
-    hero: "assets/fotos/hero.webp?v=1",
-    perfilB: "assets/fotos/perfil-edson.webp?v=1",
-    perfilPareja: "assets/fotos/perfil-pareja.webp?v=1",
+    hero: "assets/fotos/hero.webp?v=2",
+    perfilB: "assets/fotos/perfil-edson.webp?v=2",
+    perfilPareja: "assets/fotos/perfil-pareja.webp?v=2",
     t0: fo("p12"), t1: fo("p04"), t2: fo("p06"), t3: fo("p17"),
     t4: fo("p44"), t5: fo("p30"), t6: fo("p37"), t7: fo("p48"),
     final: fo("p61"),
     puzzle: fo("p39"),
     puzzle2: "",
-    postCreditos: "assets/video/v/tiempo3.webp?v=1"
+    postCreditos: "assets/video/v/tiempo3.webp?v=2"
   };
 
   /* 3. AUDIO / VIDEO (cada canción empieza en su clímax) */
-  const A = (n) => "assets/audio/" + n + ".mp3?v=1";
+  const A = (n) => "assets/audio/" + n + ".mp3?v=2";
   const tr = (n, c) => ({ musica: A(n), cancion: c });
   const AL = "Mi Alejandro · Canción especial", AD = "Adoro · Bronco ft. Julieta Venegas",
         AV = "Amar y Vivir · La Santa Cecilia", CO = "Estar Contigo",
@@ -76,7 +76,7 @@ window.TDN = (function () {
     temporadas: [T.alejandro.musica, T.entretuyyo.musica, T.porsiempre.musica, T.adoro.musica],
     canciones: [AL, ET, PS, AD, AV, VA, CC, DM, AM, QC, CM, CO],
     musica: "",
-    videoFinal: "assets/video/v/final.mp4?v=1",
+    videoFinal: "assets/video/v/final.mp4?v=2",
     audioRemitente: ""
   };
 
@@ -102,24 +102,25 @@ window.TDN = (function () {
               `12 películas y 3 series de nuestra historia, solo para ti, Edson.`,
     estrenoTexto: `12 películas y 3 series originales`,
     generos: ["Romance", "Música", "Basada en hechos reales"],
-    filaRecomendada: "Para Edson, mi sol",
+    filaRecomendada: "Para Edson, mi amor",
     perfilParejaNombre: "Quien te ama",
     splashPara: "Edson"
   };
 
   /* 5. PELÍCULAS Y SERIES */
   // V(n): animación o video vertical en assets/video/v/ · Fv(n): foto completa en assets/fotos/o/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=2", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
   const cred = (...extra) => [["Protagonizada por", "Edson"], ...extra, ["Dirección", "Quien te ama"]];
   const dur = (escenas, max) => Math.min(6 + 11 * escenas.length, max || 999);
   const peli = (num, titulo, track, imagen, sinopsis, descripcion, escenas, extra = {}) => ({
     num, tipo: "pelicula", titulo, anio: 2026, clasificacion: "TP", imagen, ...track, top10: num < 5,
     sinopsis, creditos: cred(["Banda sonora", track.cancion]),
-    episodios: [{ titulo, descripcion, duracion: dur(escenas, extra.max), escenas, ...(extra.interaccion ? { interaccion: extra.interaccion } : {}), recompensa: extra.recompensa }]
+    episodios: [{ titulo, imagen, descripcion, duracion: dur(escenas, extra.max), escenas, ...(extra.interaccion ? { interaccion: extra.interaccion } : {}), recompensa: extra.recompensa }]
   });
-  const ep = (titulo, track, descripcion, escenas, recompensa) => ({ titulo, descripcion, duracion: dur(escenas), escenas, ...track, recompensa });
-  const vp = (n) => "assets/video/v/" + n + ".webp?v=1";
+  const fotoDe = (escenas) => { const fs = escenas.filter((x) => x.img && x.img.includes("assets/fotos/o/")), f = fs.find((x) => x.img.includes("/o/p")) || fs[0]; return f ? f.img.replace("assets/fotos/o/", "assets/fotos/") : ""; };
+  const ep = (titulo, track, descripcion, escenas, recompensa) => ({ titulo, imagen: fotoDe(escenas), descripcion, duracion: dur(escenas), escenas, ...track, recompensa });
+  const vp = (n) => "assets/video/v/" + n + ".webp?v=2";
 
   const temporadas = [
     /* =================== PELÍCULAS =================== */
@@ -321,7 +322,7 @@ window.TDN = (function () {
         V("hogar", "En tus ojos", "encontré mi hogar.")
       ], { recompensa: "Cupón: una tarde de lo que tú quieras 🏡" }),
 
-    peli(10, "Cuando Manda el Corazón", T.cuandomanda, assetsVid("vid-juntos"),
+    peli(10, "Cuando Manda el Corazón", T.cuandomanda, fo("st-rosa3"),
       "Cuando manda el corazón no hay distancia, ni prisa, ni duda. Solo tú.",
       "Cuando manda el corazón.", [
         V("corazon", "Cuando manda", "el corazón."),
@@ -348,13 +349,13 @@ window.TDN = (function () {
         recompensa: "Cupón: un ramo de rosas para ti, porque tú también mereces flores 🌹"
       }),
 
-    peli(11, "Gracias por Todo, Mi Sol", T.contigo, fo("p67"),
+    peli(11, "Gracias por Todo, Mi Amor", T.contigo, fo("p67"),
       "Gracias por estos días y por los que están por venir. Estar contigo es todo lo que quiero.",
-      "Gracias por todo, mi sol.", [
+      "Gracias por todo, mi amor.", [
         V("gracias", "Gracias", "por estos días."),
-        Fv("p67", "Y por los que están por venir…", "gracias por todo, mi sol."),
+        Fv("p67", "Y por los que están por venir…", "gracias por todo, mi amor."),
         V("kb-sol", "Tú iluminas", "cada uno de mis días."),
-        Fv("st-sol1", "Mi sol,", "mi luz."),
+        Fv("st-sol1", "Mi amor,", "mi luz."),
         V("luz", "Eres la luz", "de mis días."),
         Fv("st-sol3", "Gracias por cuidarme", "y por quedarte."),
         V("contigo", "Estar contigo", "es todo lo que quiero."),
@@ -397,13 +398,13 @@ window.TDN = (function () {
       ]
     },
     {
-      num: 13, tipo: "serie", titulo: "Mi Sol", anio: 2026, clasificacion: "TP",
-      imagen: fo("st-sol4"), ...T.contigo2, top10: false,
+      num: 13, tipo: "serie", titulo: "Mi Amor", anio: 2026, clasificacion: "TP",
+      imagen: fo("st-rosa4"), ...T.contigo2, top10: false,
       sinopsis: "Lo que me das cada día: luz, calma, risas y canciones.",
       creditos: cred(["Guion", "Escrito con el corazón"], ["Banda sonora", [CO, ET, AD].join(" · ")]),
       episodios: [
         ep("Tu Luz", T.contigo2, "Cómo iluminas mis días.", [
-          V("sol", "Gracias por todo,", "mi sol."),
+          V("sol", "Gracias por todo,", "mi amor."),
           Fv("st-sol2", "Cuando sales tú,", "se despeja todo."),
           Fv("st-sol4", "Tu calma", "me da paz."),
           V("segura", "Contigo", "me siento segura."),
@@ -453,7 +454,7 @@ window.TDN = (function () {
         ep("Hoy y Siempre", T.vamonos2, "El final de esta serie y lo que siempre será.", [
           V("siempre", "Hoy, mañana", "y siempre."),
           Fv("st-navidad2", "Gracias por elegirme", "cada día."),
-          Fv("st-navidad4", "Gracias por ser", "mi sol."),
+          Fv("st-navidad4", "Gracias por ser", "mi amor."),
           Fv("st-reloj8", "Seguiremos siendo", "dueños del tiempo."),
           V("teamo", "Te amo,", "Edson. ❤️"),
           V("final", "Te amo, Edson…", "Ahora te toca a ti: ve a El Final. ❤️")
@@ -461,7 +462,7 @@ window.TDN = (function () {
       ]
     }
   ];
-  function assetsVid(n) { return "assets/video/v/" + n + ".webp?v=1"; }
+  function assetsVid(n) { return "assets/video/v/" + n + ".webp?v=2"; }
 
   /* 6. DETRÁS DE CÁMARAS */
   const extras = [
@@ -481,11 +482,11 @@ window.TDN = (function () {
       "¿Cuál es tu película o serie favorita de este regalo y por qué?",
       "¿Cuál es tu recuerdo favorito de nosotros?",
       "¿Qué canción de este regalo te recuerda más a mí?",
-      "¿Qué significa para ti \"dueños del tiempo\"?",
+      "¿Qué significa para ti \"Guárdame en tu corazón y entiérrame en él\"?",
       "Escribe algo que quieras decirme."
     ],
     carta: (r) =>
-`Edson, mi sol:
+`Edson, mi amor:
 
 Llegaste al final del catálogo, pero no de lo que siento.
 
@@ -494,7 +495,7 @@ Dices que tu título favorito es "${r[0]}". El mío es cualquiera en el que sale
 Tu recuerdo favorito: ${r[1]}. Yo también lo guardo en el corazón.
 
 La canción que te recuerda a mí: ${r[2]}.
-Y para ti, "dueños del tiempo" es: ${r[3]}. Para mí es cada minuto contigo.
+Y para ti, "Guárdame en tu corazón y entiérrame en él" significa: ${r[3]}. Para mí significa que mi lugar siempre será contigo.
 
 ${P.mensajeFinal}
 
@@ -514,7 +515,7 @@ Quien te ama`
     ["Efectos especiales", "Tu sonrisa"],
     ["Lema de la producción", "Veritas, honoris y amares"],
     ["Dobles de riesgo", "Ninguno. Todo lo que vivimos es real."],
-    ["Agradecimientos especiales", "A ti, mi sol, por estos días y por los que están por venir."],
+    ["Agradecimientos especiales", "A ti, mi amor, por estos días y por los que están por venir."],
     ["", "Ningún corazón fue dañado durante la filmación de estas películas y series."],
     ["", `© ${new Date().getFullYear()} Para Edson. Todos los derechos reservados (para nosotros).`]
   ];
