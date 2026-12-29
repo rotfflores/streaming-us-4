@@ -69,7 +69,7 @@ window.TDN = (function () {
     temporadas: [T.mabel2.musica, T.chap.musica, T.quedarte.musica, T.chapv.musica],
     canciones: [MV, CH, GQ, "Hermoso Cariño · serenata para Mabel", JW, FL, TH],
     musica: "",
-    videoFinal: "assets/video/v/serenata.mp4?v=1",
+    videoFinal: "assets/video/v/serenata-completa.mp4?v=1",
     audioRemitente: ""
   };
 
