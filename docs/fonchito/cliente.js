@@ -14,7 +14,7 @@
  const ep=(titulo,descripcion,tr,rows,duracion=96)=>({titulo,descripcion,duracion,musica:tracks[tr].src,cancion:tracks[tr].titulo,escenas:scenes(rows),interaccion:null,recompensa:''});
  const film=(num,titulo,n,tr,sinopsis,rows)=>({num,tipo:'pelicula',titulo,anio:2026,clasificacion:'TP',imagen:foto(n),musica:tracks[tr].src,cancion:tracks[tr].titulo,top10:num===0,sinopsis,creditos:[['Para','Fonchito'],['Con todo mi amor','Hoy y siempre'],['Nuestra historia','De la salsa a una vida compartida']],episodios:[ep(titulo,sinopsis,tr,rows)]});
  c.temporadas=[
- film(0,'La suerte de coincidir',1,0,'Todo empezó bailando salsa. Hoy celebro la fortuna de compartir mi vida contigo.',[
+ film(0,'La suerte de coincidir',1,4,'Todo empezó bailando salsa. Hoy celebro la fortuna de compartir mi vida contigo.',[
  [1,'¡Feliz cumpleaños, mi amor!','Hoy celebro tu vida y la alegría de tenerte en la mía.'],
  [2,'Nos conocimos bailando salsa.','Qué bonito que aquel encuentro se convirtiera en tantos recuerdos.'],
  ['camino','La vida nos puso en el mismo camino.','Y a mí me sigue dando ilusión recorrerlo contigo.'],
