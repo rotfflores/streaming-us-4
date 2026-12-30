@@ -5,7 +5,7 @@
    Contraseña: didier.
    26 fotos del cliente (cada una una sola vez en las escenas) + fotos de relleno de Unsplash
    (licencia Unsplash) + videos de relleno de Mixkit (licencia Mixkit). Sin animaciones generadas.
-   Canciones del proyecto original, desde su clímax: Can't Help Falling in Love (Elvis Presley),
+   Te Esperaba (Carlos Rivera, canción del cliente, película 3) y canciones del proyecto original, desde su clímax: Can't Help Falling in Love (Elvis Presley),
    Just the Way You Are (Bruno Mars), Lover (Taylor Swift) y A Thousand Years (Christina Perri).
    ===================================================================== */
 window.TDN = (function () {
@@ -57,15 +57,15 @@ window.TDN = (function () {
       "assets/audio/falling.mp3",
       "assets/audio/justway.mp3",
       "assets/audio/lover.mp3",
-      "assets/audio/thousand.mp3",
-      "assets/audio/falling-2.mp3"
+      "assets/audio/teesperaba.mp3",
+      "assets/audio/thousand.mp3"
     ],
     canciones: [
       "Can't Help Falling in Love · Elvis Presley",
       "Just the Way You Are · Bruno Mars",
       "Lover · Taylor Swift",
-      "A Thousand Years · Christina Perri",
-      "Can't Help Falling in Love · Elvis Presley"
+      "Te Esperaba · Carlos Rivera",
+      "A Thousand Years · Christina Perri"
     ],
     musica: "",
     videoFinal: "assets/video/v/vid-atardecer.mp4?v=1",
@@ -175,12 +175,12 @@ window.TDN = (function () {
       }]
     },
     {
-      num: 3, tipo: "pelicula", titulo: "Mil Años Más", anio: 2026, clasificacion: "TP",
+      num: 3, tipo: "pelicula", titulo: "Te Esperaba", anio: 2026, clasificacion: "TP",
       imagen: fo("p21"), ...son(3), top10: true,
-      sinopsis: "Lo que mi corazón quiere decirte: gracias, te admiro y te amo.",
+      sinopsis: "Te esperaba, y llegaste. Lo que mi corazón quiere decirte: gracias, te admiro y te amo.",
       creditos: cred(["Guion", "Mi carta para ti"], ["Banda sonora", M.canciones[3]]),
       episodios: [{
-        titulo: "Mil Años Más", duracion: 110, imagen: fo("p21"),
+        titulo: "Te Esperaba", duracion: 110, imagen: fo("p21"),
         descripcion: "Mi carta para ti.",
         escenas: [
           Fv("st19", "Didier, quiero decirte algo", "con todo mi corazón:"),
@@ -190,7 +190,7 @@ window.TDN = (function () {
           Fv("st14", "Admiro al hombre", "que eres."),
           V("vid-palmera", "Contigo aprendí", "lo que es el amor bonito."),
           Fv("p21", "Un beso tuyo", "y todo está bien."),
-          Fv("st03", "Te amaré hoy", "y mil años más."),
+          Fv("st03", "Te esperaba…", "y llegaste tú."),
           Fv("st20", "Eres mi compañero,", "mi orgullo y mi amor."),
           V("vid-atardecer", "Te amo,", "Didier.")
         ],
@@ -254,7 +254,7 @@ window.TDN = (function () {
   const extras = [
     { titulo: "Casting", img: fo("perfil-didier"), texto: "Para el papel principal solo había un candidato: tú, Didier." },
     { titulo: "Locaciones", img: fo("st05"), texto: "Fiestas de gala, una playa al atardecer, montañas con neblina y luces de Navidad." },
-    { titulo: "Banda sonora", img: fo("st17"), texto: "Can't Help Falling in Love · Just the Way You Are · Lover · A Thousand Years" },
+    { titulo: "Banda sonora", img: fo("st17"), texto: "Can't Help Falling in Love · Just the Way You Are · Lover · Te Esperaba · A Thousand Years" },
     { titulo: "Escenas eliminadas", img: fo("st13"), texto: "Las mil selfies que tomamos hasta que salió la buena 🤭." }
   ];
 
@@ -295,7 +295,7 @@ Quien te ama`
     ["Protagonizada por", "Didier"],
     ["Dirección", "Quien te ama"],
     ["Guion", "Nuestra historia real"],
-    ["Banda sonora", "Can't Help Falling in Love · Just the Way You Are · Lover · A Thousand Years"],
+    ["Banda sonora", "Can't Help Falling in Love · Just the Way You Are · Lover · Te Esperaba · A Thousand Years"],
     ["Locaciones", "Fiestas, playas, montañas y cada lugar donde fuimos felices"],
     ["Vestuario", "Nuestros trajes de gala 💃🕺"],
     ["Efectos especiales", "Tu sonrisa"],
