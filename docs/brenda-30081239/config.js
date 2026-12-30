@@ -22,7 +22,7 @@ window.TDN = (() => {
       { img: `assets/video/${clip}.mp4`, poster: `assets/fotos/ambiente-${clip}.webp`, texto: otras } ]
   });
   const movie = (num, titulo, sinopsis, episodio, i) => ({
-    num, tipo: 'pelicula', titulo, anio: 2026, clasificacion: 'TP', imagen: foto(num+1),
+    num, tipo: 'pelicula', titulo, anio: 2026, clasificacion: 'TP', imagen: episodio.imagen,
     top10: true, sinopsis, ...sound(i),
     creditos: [['Para', 'Brenda'], ['Guion', 'Una conexión que apenas empieza'], ['Ambientación', 'Imágenes simbólicas; no representan recuerdos personales']],
     episodios: [episodio]
@@ -30,7 +30,7 @@ window.TDN = (() => {
   const temporadas = [
     movie(0, 'El destino ya sabía',
       'Dos personas y una conexión que parece tener su propio guion. A veces, el comienzo es la parte más bonita.',
-      ep(1, 'El destino ya sabía', 'Una historia que apenas empieza.',
+      ep(8, 'El destino ya sabía', 'Una historia que apenas empieza.',
         ['Hay encuentros que parecen traer su propia señal.', 'Como si el destino ya hubiera dejado una pista.'],
         'encuentro', ['No necesito adelantarme al final.', 'Me gusta descubrir este comienzo contigo, Bren.'], 0), 0),
     movie(1, 'Se nos borró el reloj',
@@ -65,6 +65,11 @@ window.TDN = (() => {
       ]
     }
   ];
+  // La foto anterior del primer título pasa a la segunda película.
+  const segunda = temporadas[1].episodios[0];
+  const frases = segunda.escenas[0].texto;
+  segunda.escenas[0].texto = [frases[0]];
+  segunda.escenas.splice(1, 0, { img: foto(1), texto: [frases[1]] });
   return {
     pareja: P, fotos: F, temporadas, arcades: ['memory'],
     media: { intro: '', temporadas: tracks.map(x=>x[0]), canciones: tracks.map(x=>x[1]), musica: '',
