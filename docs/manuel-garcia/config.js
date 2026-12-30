@@ -4,7 +4,7 @@
    Envía: n/a (ella, "Quien te ama"). Recibe: Manuel García. Sin fecha de aniversario.
    Historia: "un año más juntos y los que faltan" + "esta historia continuará……".
    Contraseña: manuel.
-   28 fotos y 2 videos del cliente (cada uno una sola vez en las escenas) + fotos de relleno de
+   28 fotos y 3 videos del cliente (cada uno una sola vez en las escenas) + fotos de relleno de
    Unsplash (licencia Unsplash) + videos de relleno de Mixkit (licencia Mixkit). Sin animaciones generadas.
    Canciones del cliente, desde su clímax: Making Love Out of Nothing at All (Air Supply),
    Without You (Mariah Carey), Stand By Me (Ben E. King), How Deep Is Your Love (Bee Gees).
@@ -27,8 +27,8 @@ window.TDN = (function () {
     anecdota: "",
     culpableAnecdota: 0,
     gustosB: ["Tu sonrisa", "Tus abrazos", "Tu forma de cuidarme"],
-    suenos: ["Recibir juntos a nuestro bebé", "Muchos años más a tu lado", "Seguir escribiendo nuestra historia"],
-    mensajeFinal: "Manuel, hoy celebramos un año más juntos… y los que faltan. Gracias por cada abrazo, cada domingo, cada atardecer y por el amor tan bonito que me das. Ahora nuestro mayor amor está en camino y no hay nadie con quien quisiera vivirlo más que contigo. Te amo con todo mi corazón. Esta historia continuará…… ❤"
+    suenos: ["Recibir juntos a Abad Mateo", "Muchos años más a tu lado", "Seguir escribiendo nuestra historia"],
+    mensajeFinal: "Manuel, un año más juntos… y los que faltan. Gracias por cada abrazo, cada domingo, cada atardecer y por el amor tan bonito que me das. Ahora Abad Mateo, nuestro mayor amor, está en camino y no hay nadie con quien quisiera vivirlo más que contigo. Te amo con todo mi corazón. Esta historia continuará…… ❤"
   };
   P.anioInicio = new Date().getFullYear();
   P.anios = P.aniosManual || 1;
@@ -36,7 +36,7 @@ window.TDN = (function () {
   P.apodo = P.apodos[0];
 
   /* 2. FOTOS */
-  const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
+  const fo = (n) => "assets/fotos/" + n + ".webp?v=2";
   const F = {
     hero: fo("hero"),
     perfilB: fo("perfil-manuel"),
@@ -101,7 +101,7 @@ window.TDN = (function () {
 /* 5. PELÍCULAS Y SERIES */
   // V(n): video en assets/video/v/ · Fv(n): foto completa en assets/fotos/o/
   const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=1", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
   const cred = (...extra) => [["Protagonizada por", "Manuel García"], ...extra, ["Dirección", "Quien te ama"]];
 
@@ -110,24 +110,24 @@ window.TDN = (function () {
     {
       num: 0, tipo: "pelicula", titulo: "Un Año Más Juntos", anio: 2026, clasificacion: "TP",
       imagen: fo("p02"), ...son(0), top10: true,
-      sinopsis: "Un año de risas, salidas y abrazos. Un año más juntos… y los que faltan.",
+      sinopsis: "Risas, salidas y abrazos. Un año más juntos… y los que faltan.",
       creditos: cred(["Guion", "Nuestra historia real"], ["Banda sonora", M.canciones[0]]),
       episodios: [{
         titulo: "Un Año Más Juntos", duracion: 110, imagen: fo("p02"),
-        descripcion: "Celebramos un año más.",
+        descripcion: "Un año más juntos.",
         escenas: [
-          Fv("st14", "Manuel,", "hoy celebramos un año más juntos."),
-          Fv("p01", "Un año de risas,", "de salidas y de abrazos."),
-          Fv("p02", "Un año eligiéndonos", "todos los días."),
+          Fv("st16", "Manuel,", "un año más juntos…"),
+          Fv("p01", "Risas, salidas", "y muchos abrazos."),
+          Fv("p02", "Eligiéndonos", "todos los días."),
           V("cv-camino", "Contigo, cualquier camino", "es mi favorito."),
           Fv("p05", "Cada salida contigo", "se vuelve un recuerdo bonito."),
           Fv("p06", "Tus besos", "son mi lugar seguro."),
-          Fv("st17", "Brindo por nosotros:", "por un año más…"),
+          Fv("st17", "Brindo por nosotros:", "por un año más juntos…"),
           Fv("p07", "…y por todos", "los que faltan."),
           Fv("p08", "Gracias por cada momento", "a tu lado."),
-          Fv("st16", "Un año más juntos,", "y los que faltan. ❤")
+          Fv("st03", "Un año más juntos,", "y los que faltan. ❤")
         ],
-        recompensa: "Cupón: una salida a donde tú quieras para celebrar nuestro año 🥂"
+        recompensa: "Cupón: una salida a donde tú quieras, solo tú y yo 🥂"
       }]
     },
     {
@@ -179,7 +179,7 @@ window.TDN = (function () {
     {
       num: 3, tipo: "pelicula", titulo: "Nuestro Mayor Amor", anio: 2026, clasificacion: "TP",
       imagen: fo("p24"), ...son(3), top10: true,
-      sinopsis: "La noticia más bonita de nuestras vidas: nuestro mayor amor está en camino.",
+      sinopsis: "La noticia más bonita de nuestras vidas: nuestro mayor amor, Abad Mateo, está en camino.",
       creditos: cred(["Guion", "Lo más bonito que nos ha pasado"], ["Banda sonora", M.canciones[3]]),
       episodios: [{
         titulo: "Nuestro Mayor Amor", duracion: 110, imagen: fo("p24"),
@@ -188,15 +188,15 @@ window.TDN = (function () {
           Fv("st01", "Y entonces llegó la noticia", "más bonita de nuestras vidas…"),
           Fv("p24", "Nuestro mayor amor", "está en camino."),
           Fv("st02", "Una vida nueva", "nacida de nuestro amor."),
-          Fv("st03", "Ya lo amamos", "sin conocerlo."),
-          Fv("p25", "¿Niña o niño?", "Lo que sea, será muy amado."),
+          V("cv-bebe", "Abad Mateo,", "ya te amamos sin conocerte."),
+          Fv("p25", "¿Niña o niño?", "¡Es Abad Mateo! 💙"),
           Fv("st05", "Manuel, gracias", "por vivir esto conmigo."),
-          Fv("p26", "Rodeados de cariño,", "esperando a nuestro bebé."),
+          Fv("p26", "Rodeados de cariño,", "esperando a Abad Mateo."),
           Fv("st07", "Vas a ser", "el mejor papá del mundo."),
           Fv("st06", "Nuestra familia", "está creciendo."),
           Fv("st04", "Y lo mejor", "está por venir.")
         ],
-        recompensa: "Cupón: un día para consentirnos y soñar con nuestro bebé 👶"
+        recompensa: "Cupón: un día para consentirnos y soñar con Abad Mateo 👶"
       }]
     },
 
@@ -312,7 +312,7 @@ Quien te ama`
     etiqueta: "ESCENA POST-CRÉDITOS",
     texto: "Un año más juntos… y los que faltan.",
     anuncio: "Esta historia continuará……",
-    subtitulo: "Próximamente: nuestro mayor amor. ✨",
+    subtitulo: "Próximamente: Abad Mateo. ✨",
     sorpresa: "Te amo, Manuel ❤"
   };
 
