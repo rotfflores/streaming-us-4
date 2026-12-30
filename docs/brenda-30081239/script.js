@@ -487,7 +487,7 @@
         <span class="grow"></span>
         <button class="icon-btn" data-a="more" aria-label="Más información">${I.down}</button>
       </div>
-      <div class="meta"><span class="match">${C.sitio.coincidencia}% para ti</span><span class="age-box">${esc(C.sitio.clasificacion)}</span>${meta}<span class="hd">HD</span><span class="hd">5.1</span></div>
+      <div class="meta"><span class="match">${C.sitio.coincidencia}% para ti</span><span class="age-box">${esc(C.sitio.clasificacion)}</span>${meta}</div>
       <div class="pop-tags">${C.sitio.generos.map((g) => `<span>${esc(g)}</span>`).join("")}</div>
       ${w ? `<div class="pop-progress"><i style="width:${w * 100}%"></i></div>` : ""}
       <div class="pop-sub">${sub}</div></div>`));
@@ -516,7 +516,7 @@
     const bd = h(`<div class="modal-backdrop" role="dialog" aria-modal="true" aria-label="${esc(x.titulo)}"><div class="modal">
       <button class="icon-btn modal-close" aria-label="Cerrar">${I.close}</button>
       <div class="modal-media">${media(x.img, x.titulo, seed)}</div>
-      <div class="modal-body"><div class="meta" style="margin-bottom:.8rem"><span class="match">${C.sitio.coincidencia}% para ti</span><span class="hd">HD</span><span>Detrás de cámaras</span></div>
+      <div class="modal-body"><div class="meta" style="margin-bottom:.8rem"><span class="match">${C.sitio.coincidencia}% para ti</span><span>Detrás de cámaras</span></div>
       <h2>${esc(x.titulo)}</h2><p>${esc(x.texto)}</p></div></div></div>`);
     document.body.append(bd);
     document.body.style.overflow = "hidden";
@@ -759,7 +759,7 @@
         <div class="hero-content">
           <div class="hero-kicker"><span class="logo-mono">T</span>${kindName(s)}</div>
           <h1 class="hero-title">${esc(s.titulo)}</h1>
-          <div class="meta season-meta"><span class="match">${C.sitio.coincidencia}% para ti</span><span>${s.anio}</span><span class="age-box">${esc(s.clasificacion || C.sitio.clasificacion)}</span><span>${countLabel(s)}</span><span class="hd">HD</span><span class="hd">5.1</span></div>
+          <div class="meta season-meta"><span class="match">${C.sitio.coincidencia}% para ti</span><span>${s.anio}</span><span class="age-box">${esc(s.clasificacion || C.sitio.clasificacion)}</span><span>${countLabel(s)}</span></div>
           ${s.top10 ? `<div class="hero-tags"><span class="top10-mini">TOP<b>10</b></span><span>Top 10 en momentos inolvidables</span></div>` : ""}
           <p class="hero-synopsis">${esc(s.sinopsis)}</p>
           <p class="season-song">♫ Banda sonora: <strong>${esc(s.cancion || s.titulo)}</strong></p>
@@ -787,7 +787,7 @@
               ${w || d ? `<div class="ep-progress"><i style="width:${d ? 100 : w * 100}%"></i></div>` : ""}</div>
             <div class="ep-info"><div class="ep-top"><span>${ep.e}. ${esc(ep.titulo)}</span><span class="dur">${epMin(ep)}</span></div>
               <p class="ep-desc">${esc(ep.descripcion)}</p>
-              <div class="ep-flags">${l ? '<span class="done">🔒 Bloqueado</span>' : d ? '<span class="done">✓ Visto</span>' : '<span class="new">Nuevo episodio</span>'}<span class="hd">HD</span></div></div>
+              <div class="ep-flags">${l ? '<span class="done">🔒 Bloqueado</span>' : d ? '<span class="done">✓ Visto</span>' : '<span class="new">Nuevo episodio</span>'}</div></div>
             <p class="ep-desc mobile">${esc(ep.descripcion)}</p>
           </div>`;
         }).join("")}</div>`}
@@ -1114,7 +1114,7 @@
           <div class="hero-kicker"><span class="logo-mono">T</span>Serie</div>
           <div class="hero-tags"><span class="tag-red">EL FINAL</span></div>
           <h1 class="hero-title">${esc(fin.titulo)}</h1>
-          <div class="meta season-meta"><span class="match">100% para ti</span><span>${new Date().getFullYear()}</span><span class="age-box">TP</span><span>1 episodio</span><span class="hd">HD</span></div>
+          <div class="meta season-meta"><span class="match">100% para ti</span><span>${new Date().getFullYear()}</span><span class="age-box">TP</span><span>1 episodio</span></div>
           <p class="hero-synopsis">${esc(fin.sinopsis)}</p>
           <div class="hero-btns"><button class="btn btn-play" id="fStart">${I.play} Comenzar</button></div>
         </div></section>
