@@ -35,7 +35,7 @@ window.TDN = (function () {
   P.apodo = P.apodos[0];
 
   /* 2. FOTOS */
-  const fo = (n) => "assets/fotos/" + n + ".webp?v=1";
+  const fo = (n) => "assets/fotos/" + n + ".webp?v=2";
   const F = {
     hero: fo("hero"),
     perfilB: fo("perfil-isito"),
@@ -99,8 +99,8 @@ window.TDN = (function () {
 
 /* 5. PELÍCULAS Y SERIES */
   // V(n): video de relleno en assets/video/v/ · Fv(n): foto completa en assets/fotos/o/
-  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=1", texto: t });
-  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=1", texto: t });
+  const V = (n, ...t) => ({ img: "assets/video/v/" + n + ".mp4?v=1", poster: "assets/video/v/" + n + ".webp?v=2", texto: t });
+  const Fv = (n, ...t) => ({ img: "assets/fotos/o/" + n + ".webp?v=2", texto: t });
   const son = (i) => ({ musica: M.temporadas[i], cancion: M.canciones[i] });
   const cred = (...extra) => [["Protagonizada por", "Didier"], ...extra, ["Dirección", "Quien te ama"]];
 
