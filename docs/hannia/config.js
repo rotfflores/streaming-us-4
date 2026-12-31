@@ -160,11 +160,11 @@ window.TDN = (function () {
           V("cv-selfie", "Cualquier momento contigo", "es especial."),
           Fv("p09", "Citas, antojos", "y pláticas sin fin."),
           Fv("p10", "Me encanta verte", "disfrutar cada momento."),
-          Fv("st16", "Tacos, risas y tú:", "mi combinación favorita."),
+          Fv("p20", "Sushi, risas y tú:", "mi combinación favorita."),
           V("cv-juntos", "Juntos todo", "es más divertido."),
           Fv("p18", "Tú y yo,", "el mejor equipo."),
           V("cv-escaleras", "Contigo me río", "como con nadie."),
-          Fv("st17", "Esto se llama amor,", "y es contigo. ❤")
+          V("cv-cena1", "Esto se llama amor,", "y es contigo. ❤")
         ],
         recompensa: "Cupón: una cena de tacos, invito yo 🌮"
       }]
@@ -276,7 +276,7 @@ window.TDN = (function () {
         titulo: "Hecha Pa' Mí", duracion: 100, imagen: fo("p19"),
         descripcion: "Tú estás hecha pa' mí.",
         escenas: [
-          Fv("st41", "Hannia,", "tú estás hecha pa' mí."),
+          V("cv-cena2", "Hannia,", "tú estás hecha pa' mí."),
           V("cv-contigo", "La vida es más bonita", "cuando estoy contigo."),
           Fv("p19", "Tus locuras", "y las mías."),
           Fv("st42", "Bailar contigo,", "aunque sea en la cocina."),
