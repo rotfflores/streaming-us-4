@@ -1514,7 +1514,7 @@
       { id: "flappy", name: "Vuelo de corazones", type: "Acción", desc: "Vuela entre huecos estrechos a toda velocidad.", img: F.t1 },
       { id: "sopa", name: "Sopa de nuestra historia", type: "Palabras", desc: "Encuentra lugares y recuerdos escondidos.", img: F.t2 },
       { id: "racha", name: "Atrapa el Instante", type: "Récord infinito", desc: "Atrapa fotos rápidas y esquiva tormentas con solo dos vidas.", img: F.t5 },
-      { id: "memory", name: "Memorama de fotos", type: "Memoria", desc: "Encuentra las parejas con tus fotos.", img: F.t3 },
+      { id: "memory", name: "Memorama de fotos", type: "Memoria", desc: "Encuentra las parejas entre las fotos que elegí para ti.", img: F.t3 },
       { id: "puzzle", name: "Rompecabezas de recuerdos", type: "Puzzle", desc: "Elige una imagen y arma sus nueve piezas.", img: F.puzzle }
     ].filter((x) => !Array.isArray(C.arcades) || C.arcades.includes(x.id)); // config.js puede limitar los juegos según el paquete
     const arcade = arcades.find((x) => x.id === arcadeId);
