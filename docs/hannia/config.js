@@ -1,6 +1,7 @@
 /* =====================================================================
    TEMPORADAS DE NOSOTROS — Para Hannia
-   Paquete Nuestro Capítulo ($79): 4 películas, 1 serie (3 episodios), 1 juego (memorama).
+   Paquete Nuestra Temporada ($149): 8 películas, 2 series (3 episodios c/u) y 3 juegos como retos
+   (Trivia, Código secreto, Ordena la historia). Subido de $79 el 30/12/2026. Nube = su perrita.
    Envía: n/a (él, "Quien te ama"). Recibe: su novia, Hannia Idalid Hernandez Nuñez. Sin aniversario ni historia.
    Contraseña: hannia.
    17 fotos y 11 videos del cliente (cada uno una sola vez en las escenas) + fotos de relleno de
@@ -58,14 +59,24 @@ window.TDN = (function () {
       "assets/audio/ithink.mp3",
       "assets/audio/standbyme.mp3",
       "assets/audio/heaven.mp3",
-      "assets/audio/perfect2.mp3"
+      "assets/audio/perfect2.mp3",
+      "assets/audio/hecha.mp3",
+      "assets/audio/favorito.mp3",
+      "assets/audio/falling.mp3",
+      "assets/audio/thousand.mp3",
+      "assets/audio/favorito2.mp3"
     ],
     canciones: [
       "Perfect · Ed Sheeran",
       "I Think They Call This Love",
       "Stand By Me · Ben E. King",
       "Heaven · Bryan Adams",
-      "Perfect · Ed Sheeran"
+      "Perfect · Ed Sheeran",
+      "Hecha Pa' Mí · Grupo Frontera",
+      "Favorito · Camilo",
+      "Can't Help Falling in Love · Elvis Presley",
+      "A Thousand Years · Christina Perri",
+      "Favorito · Camilo"
     ],
     musica: "",
     videoFinal: "assets/video/v/vid-atardecer.mp4?v=1",
@@ -91,8 +102,8 @@ window.TDN = (function () {
     heroTag: "NUESTRA HISTORIA",
     heroTop: "N.º 1 en mi corazón",
     sinopsis: `Para mi novia, Hannia Idalid. ` +
-              `4 películas y 1 serie de nuestra historia, hechas con todo mi amor.`,
-    estrenoTexto: `4 películas y 1 serie de nuestra historia, solo para ti`,
+              `8 películas y 2 series de nuestra historia, hechas con todo mi amor.`,
+    estrenoTexto: `8 películas y 2 series de nuestra historia, solo para ti`,
     generos: ["Romance", "Amor verdadero", "Basada en una historia real"],
     filaRecomendada: "Para Hannia, con todo mi amor"
   };
@@ -126,6 +137,12 @@ window.TDN = (function () {
           V("cv-beso", "Tus besos", "son mi lugar favorito."),
           Fv("st19", "Hannia, para mí", "eres perfecta. ❤")
         ],
+        interaccion: {
+          tipo: "quiz", titulo: "Trivia: lo que eres para mí",
+          pregunta: "Según esta película, ¿qué eres para mí?",
+          opciones: ["Perfecta para mí", "Una amiga más", "Es un secreto"], correcta: 0,
+          ok: "¡Eso eres, Hannia! Perfecta para mí. ❤️"
+        },
         recompensa: "Cupón: una cita a donde tú quieras, mi reina 🌹"
       }]
     },
@@ -224,7 +241,7 @@ window.TDN = (function () {
           titulo: "Gracias", duracion: 80, imagen: fo("p03"),
           descripcion: "Todo lo que te agradezco.",
           escenas: [
-            V("vid-manos", "Gracias, Hannia…", ""),
+            V("vid-manos", "Gracias, Hannia…"),
             Fv("st08", "por elegirme", "cada día."),
             Fv("p03", "por cada momento", "a mi lado."),
             Fv("st07", "por tu cariño", "y tu paciencia."),
@@ -242,7 +259,157 @@ window.TDN = (function () {
             Fv("st12", "la persona con la que", "quiero estar siempre."),
             V("vid-atardecer", "Te amo hoy,", "mañana y siempre."),
             Fv("st23", "Esta historia", "apenas comienza."),
-            V("vid-sol", "Te amo, Hannia. ❤", "Ahora ve a El Final.")
+            V("vid-sol", "Te amo, Hannia. ❤", "Y esta historia continúa…")
+          ],
+          recompensa: "Cupón: una noche de película, tú eliges 🍿"
+        }
+      ]
+    },
+
+    /* =================== PELÍCULAS NUEVAS ($149) =================== */
+    {
+      num: 5, tipo: "pelicula", titulo: "Hecha Pa' Mí", anio: 2026, clasificacion: "TP",
+      imagen: fo("p19"), ...son(5), top10: true,
+      sinopsis: "Selfies, besos y locuras. La vida es más bonita cuando estoy contigo.",
+      creditos: cred(["Guion", "Lo que siento por ti"], ["Banda sonora", M.canciones[5]]),
+      episodios: [{
+        titulo: "Hecha Pa' Mí", duracion: 100, imagen: fo("p19"),
+        descripcion: "Tú estás hecha pa' mí.",
+        escenas: [
+          Fv("st41", "Hannia,", "tú estás hecha pa' mí."),
+          V("cv-contigo", "La vida es más bonita", "cuando estoy contigo."),
+          Fv("p19", "Tus locuras", "y las mías."),
+          Fv("st42", "Bailar contigo,", "aunque sea en la cocina."),
+          V("cv-beso3", "Tus besos", "me alegran el día."),
+          Fv("st43", "Contigo todo", "encaja perfecto."),
+          V("cv-cerca", "Tan cerquita de ti", "es donde quiero estar."),
+          Fv("st54", "Hecha pa' mí,", "y yo hecho pa' ti. ❤")
+        ],
+        recompensa: "Cupón: una noche de baile, solo tú y yo 💃"
+      }]
+    },
+    {
+      num: 6, tipo: "pelicula", titulo: "Mi Favorito", anio: 2026, clasificacion: "TP",
+      imagen: fo("st47"), ...son(6), top10: true,
+      sinopsis: "Paseos en carro, caminos y paisajes. Mi plan favorito siempre eres tú.",
+      creditos: cred(["Guion", "Nuestros caminos"], ["Banda sonora", M.canciones[6]]),
+      episodios: [{
+        titulo: "Mi Favorito", duracion: 100, imagen: fo("st47"),
+        descripcion: "Mi plan favorito eres tú.",
+        escenas: [
+          Fv("st47", "Mi plan favorito:", "cualquiera contigo."),
+          V("cv-carro", "Hasta un viaje en carro", "es mi favorito si vas tú."),
+          Fv("st48", "Ventanas abajo,", "música y tú."),
+          Fv("st49", "Cada camino", "es mejor a tu lado."),
+          V("cv-llegando", "Siempre camino hacia ti", "con el corazón en la mano."),
+          Fv("st50", "Contigo quiero ver", "todos los paisajes."),
+          Fv("st59", "Tú eres", "mi persona favorita."),
+          Fv("st56", "Mi favorito", "eres tú. ❤")
+        ],
+        recompensa: "Cupón: un paseo en carro a donde tú digas 🚗"
+      }]
+    },
+    {
+      num: 7, tipo: "pelicula", titulo: "Nube", anio: 2026, clasificacion: "TP",
+      imagen: fo("n01"), ...son(7), top10: true,
+      sinopsis: "Pequeñita, blanca y consentida. Una película para Nube, tu perrita.",
+      creditos: [["Protagonizada por", "Nube"], ["Coprotagonista", "Hannia Idalid Hernandez Nuñez"], ["Banda sonora", M.canciones[7]], ["Dirección", "Quien te ama"]],
+      episodios: [{
+        titulo: "Nube", duracion: 110, imagen: fo("n01"),
+        descripcion: "La consentida de la casa.",
+        escenas: [
+          Fv("n01", "Y en esta historia", "también está Nube."),
+          Fv("n04", "Pequeñita,", "blanca como una nube."),
+          Fv("st27", "Tu compañera", "de cada día."),
+          V("cv-nube2", "Tierna", "y consentida."),
+          Fv("n03", "Durmiendo como", "una nube de verdad."),
+          Fv("st30", "Quien te quiere,", "quiere a Nube."),
+          Fv("n02", "Con su moño rojo,", "lista para posar."),
+          V("cv-nube1", "Traviesa", "y llena de energía."),
+          Fv("n05", "La sonrisa", "más bonita de la casa."),
+          Fv("st32", "Gracias por compartir", "tu mundo conmigo. ❤")
+        ],
+        interaccion: {
+          tipo: "codigo", modo: "texto", titulo: "Código secreto: la consentida",
+          pregunta: "Escribe el nombre de la consentida de la casa",
+          placeholder: "Escribe el nombre", respuestas: ["nube", "nubecita"],
+          pista: "Es blanquita, como algo que flota en el cielo ☁️",
+          ok: "¡Nube! La perrita más bonita. 🐶"
+        },
+        recompensa: "Cupón: un paseo con Nube, los tres juntos 🐾"
+      }]
+    },
+    {
+      num: 8, tipo: "pelicula", titulo: "Mil Años Más", anio: 2026, clasificacion: "TP",
+      imagen: fo("st38"), ...son(8), top10: true,
+      sinopsis: "Sorpresas, flores y una promesa: te amaré mil años más.",
+      creditos: cred(["Guion", "Mi promesa para ti"], ["Banda sonora", M.canciones[8]]),
+      episodios: [{
+        titulo: "Mil Años Más", duracion: 100, imagen: fo("st38"),
+        descripcion: "Te amaré mil años más.",
+        escenas: [
+          V("cv-sorpresa", "Cada sorpresa contigo", "se queda en mi corazón."),
+          Fv("st38", "Mereces flores", "todos los días."),
+          Fv("st36", "Y detalles", "hechos con amor."),
+          Fv("st51", "Te he amado", "cada día un poquito más."),
+          Fv("st05", "Y te amaré", "mil años más."),
+          Fv("st52", "Prometo cuidarte", "y hacerte feliz."),
+          Fv("st58", "Mil años", "no serían suficientes."),
+          Fv("st57", "Te amo, Hannia,", "hoy y mil años más. ❤")
+        ],
+        interaccion: {
+          tipo: "ordenar", titulo: "Ordena la historia",
+          eventos: [
+            "Te encontré y todo brilló,",
+            "nos llenamos de color y risas,",
+            "te volviste mi persona favorita",
+            "y te amaré mil años más. ❤️"
+          ],
+          ok: "¡Historia completa! Así lo siento, Hannia."
+        },
+        recompensa: "Cupón: un ramo de flores sorpresa 💐"
+      }]
+    },
+
+    /* =================== SERIE 2 =================== */
+    {
+      num: 9, tipo: "serie", titulo: "Mi Lugar Favorito", anio: 2026, clasificacion: "TP",
+      imagen: fo("st44"), ...son(9), top10: true,
+      sinopsis: "Momentos que quiero repetir, lo que siento y una promesa. En 3 episodios.",
+      creditos: cred(["Guion", "Escrito con todo mi amor"], ["Banda sonora", M.canciones[9]]),
+      episodios: [
+        {
+          titulo: "Momentos", duracion: 70, imagen: fo("st44"),
+          descripcion: "Lo que quiero repetir para siempre.",
+          escenas: [
+            Fv("st44", "Hay momentos", "que quiero repetir para siempre:"),
+            Fv("st45", "bailar contigo,"),
+            Fv("st46", "reír en casa,"),
+            Fv("st55", "abrazarte fuerte"),
+            Fv("st53", "y mirarte a los ojos.")
+          ],
+          recompensa: "Cupón: una cena con velitas 🕯️"
+        },
+        {
+          titulo: "Lo Que Siento", duracion: 70, imagen: fo("st61"),
+          descripcion: "Lo que no cabe en palabras.",
+          escenas: [
+            Fv("st61", "Lo que siento por ti", "no cabe en palabras."),
+            Fv("st34", "Eres", "mi mejor regalo."),
+            Fv("st35", "Cada día contigo", "es un regalo de la vida."),
+            Fv("st37", "Quiero darte", "lo mejor de mí."),
+            Fv("st39", "Eres lo más bonito", "que tengo.")
+          ],
+          recompensa: "Cupón: un detalle sorpresa 🎁"
+        },
+        {
+          titulo: "Siempre Contigo", duracion: 70, imagen: fo("st60"),
+          descripcion: "Mi lugar favorito eres tú.",
+          escenas: [
+            Fv("st40", "Hannia,", "gracias por existir."),
+            Fv("st31", "Nuestras pequeñas alegrías", "son lo que más quiero."),
+            Fv("st60", "Bajo cualquier cielo,", "te elijo a ti."),
+            V("vid-palmera", "Mi lugar favorito eres tú. ❤", "Ahora ve a El Final.")
           ],
           recompensa: "Ya puedes ver: EL FINAL 🔴"
         }
@@ -254,14 +421,14 @@ window.TDN = (function () {
   const extras = [
     { titulo: "Casting", img: fo("perfil-hannia"), texto: "Para el papel principal solo había una candidata: tú, Hannia." },
     { titulo: "Locaciones", img: fo("st02"), texto: "Ferias, citas, noches de pintura y cada lugar donde fuimos felices." },
-    { titulo: "Banda sonora", img: fo("st26"), texto: "Perfect · I Think They Call This Love · Stand By Me · Heaven" },
+    { titulo: "Banda sonora", img: fo("st26"), texto: "Perfect · I Think They Call This Love · Stand By Me · Heaven · Hecha Pa' Mí · Favorito · Can't Help Falling in Love · A Thousand Years" },
     { titulo: "Escenas eliminadas", img: fo("st13"), texto: "Las mil selfies que tomamos hasta que salió la buena 🤭." }
   ];
 
   /* 7. TEMPORADA FINAL */
   const final = {
     titulo: "El Final: Tu Turno",
-    sinopsis: `Después de 4 películas y 1 serie, la historia continúa. En este final, tú escribes el siguiente capítulo.`,
+    sinopsis: `Después de 8 películas y 2 series, la historia continúa. En este final, tú escribes el siguiente capítulo.`,
     imagen: F.final,
     preguntas: [
       "¿Cuál es tu película o serie favorita de este regalo y por qué?",
@@ -295,7 +462,8 @@ Quien te ama`
     ["Protagonizada por", "Hannia Idalid Hernandez Nuñez"],
     ["Dirección", "Quien te ama"],
     ["Guion", "Nuestra historia real"],
-    ["Banda sonora", "Perfect · I Think They Call This Love · Stand By Me · Heaven"],
+    ["Banda sonora", "Perfect · I Think They Call This Love · Stand By Me · Heaven · Hecha Pa' Mí · Favorito · Can't Help Falling in Love · A Thousand Years"],
+    ["Con la participación especial de", "Nube 🐶"],
     ["Locaciones", "Ferias, citas, noches de pintura y cada lugar donde fuimos felices"],
     ["Efectos especiales", "Tu sonrisa"],
     ["Iluminación", "Las luces de la feria y tus ojos"],
@@ -314,8 +482,8 @@ Quien te ama`
     sorpresa: "Te amo, Hannia ❤"
   };
 
-  // Paquete de $79: solo el memorama de fotos en Juegos
-  const arcades = ["memory"];
+  // Paquete de $149: los 3 juegos van como retos (Trivia, Código secreto, Ordena); sin arcade
+  const arcades = [];
 
   return { pareja: P, fotos: F, media: M, acceso, notificacion, sitio, temporadas, extras, final, creditos, postCreditos, arcades };
 })();
